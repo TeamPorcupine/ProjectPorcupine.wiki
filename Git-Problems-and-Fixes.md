@@ -1,3 +1,40 @@
 Use this page for FAQ and problems with using Git and ways how to fix them for others to see and learn.
 
 [Quill's Git tutorial](https://www.youtube.com/watch?v=-N4Cghw0l2Q)
+
+
+
+## [WIP by @bjubes] Help! I added a file to my PR by accident!
+
+Many people have been having this issue, so hopefully this section can solve your problems.
+
+###Prevention
+The best way to avoid adding extra files to your pull request is to never add them to your commits. Before you create a commit, check what is going to be added by looking at what is checked off in your GUI.
+![GUI Staging Area](http://i.imgur.com/CZUQ7rH.png)
+Uncheck files that you do not want to include before you commit, and they will never end up in your PR
+
+###Removing Files 
+If your PR has additional files already, you must locate the commit where the files were added  and **rebase** your PR to remove them. Rebase is potentially destructive, so use care to follow this tutorial exactly. If you are unsure of how to rebase to fix your specific issue, don't hesitate to ask @bjubes in your PR.
+
+
+ 
+1. Rebase is easiest to do in the command line, so lets open it.
+  *On Windows open git bash by typing "git bash" into search or by right clicking inside the root of Project Porcupine and finding the git bash option in the context menu.
+  *On mac, open Terminal.exe from spotlight.
+2. use the `cd` command to change directories until you are at the root of Project Porcupine. 
+3. switch to your PR's branch by typing `git checkout <feature-branch-name>`
+4. type in `git rebase -i HEAD~3`, replacing "3" with the number of commits ago you added the files you need to remove.
+5. Vim will open a new file that will let you modify your previous commits. Vim is not very intuative, so follow along carefully.
+  * when vim opens, you cannot directly edit the text as if in a word processor like notepad. Instead you must first hit the `a' key to get into insertion mode. When you hit `a`, `--INSERT--` will appear at the bottom left of the screen.
+  * if you added files in a commit and want to delete that commit in its entirety, use the arrow keys to move the cusor to the line the commit is on and delete it. In this case I will delete `Update GIT_TUTORIAL`.
+  * if you added files in a commit and want to modify the commit, but not delete it entirely, change `pick` to `e` on that line.
+6. once you are done choosing which commits to delete or edit, hit `esc` to exit `--INSERT--` mode. To save your changes type in `:wq` (this should appear on the bottom left as you type) and hit Enter. If you messed up, delete everything in the file to abort by holding down `d` until the file is only `~`. Then save with `:wq`.
+
+7. If you deleted commits only, you are done! finalize your changes by committing `git commit -m "remove extra files"` and pushing `git push -f`. This will permanently delete the commits you selected in step 5. If you chose to edit commits, read on.
+
+8. When you save in Vim, the console will then tell you to how to proceed. 
+   remove files by using the command `git rm <filepath>` and then type `git rebase --continue` when you are done.
+   type `:wq` when the commit appears in vim.
+   keep removing, continuing, and saving the new commit unitl the rebase is done. Then go back to step 7.
+
+8. 
