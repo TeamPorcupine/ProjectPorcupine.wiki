@@ -24,6 +24,12 @@ Based upon [Microsoft Coding Conventions](https://msdn.microsoft.com/en-us/libra
 * Insert one space between the comment delimiter (//) and the comment text.
 * Do not create formatted blocks of asterisks around comments.
 
+### Implicitly Typed Local Variables
+
+Implicitly typed variables, declared with the keyword `var`, should be avoid. Explicit typing is best typing. This is a deviation from the Microsoft style.
+
+Shows best C# practices.
+
 # Naming conventions
 
 Based upon [Microsoft Naming Convention](https://msdn.microsoft.com/en-us/library/ms229045(v=vs.110).aspx), reproduced in brevity below.
