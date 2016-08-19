@@ -14,5 +14,6 @@ Implemented translation :
 
 
 Translation waiting for PR : 
+ 
     -French (#262).
     -Polish (#288).
