@@ -19,30 +19,30 @@ Translation waiting for PR :
     -Polish (#288).
     -Finnish (#183).
 
-Translation by Script : 
+Translation by Script (waiting for PR) : 
 
     -Afrikaans
     -Arabic
-    -Bosnian (Latin) )
-    -Bulgarian )
+    -Bosnian (Latin) 
+    -Bulgarian 
     -Catalan 
     -Chinese Simplified 
     -Chinese Traditional 
     -Cantonese 
     -Croatian 
-    -cs_CZ (Czech)
-    -da_DK (Danish)
-    -nl_Nl (Dutch)
-    -et_EE (Estonian )
-    -fi_FI (Finnish)
-    -fr (French )
-    -el_GR (Greek)
-    -ht (Haitian Creole)
-    -he_IL (Hebrew)
-    -hi_In (Hindi)
-    -mww (Hmong Daw)
-    -hu_HU (Hungarian)
-    -id_ID (Indonesian)
+    -Czech
+    -Danish
+    -Dutch
+    -Estonian
+    -Finnish
+    -French
+    -Greek
+    -Haitian Creole
+    -Hebrew
+    -Hindi
+    -Hmong Daw
+    -Hungarian
+    -Indonesian
     -ja_JP (Japanese)
     -sw_KE (Kiswahili)
     -ko_KR (Korean )
