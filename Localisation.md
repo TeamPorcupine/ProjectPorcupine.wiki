@@ -11,7 +11,7 @@ German | X | | #146 yes |
 Spanish | X | | #166 yes |
 Italian | X | | #233 yes |
 Kurdish | X | | #241 yes |
-
+Kurdish | X | | #241 yes |
 
 
 Translation waiting for PR : 
