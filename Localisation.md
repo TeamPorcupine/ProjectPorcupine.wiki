@@ -16,8 +16,11 @@ Polish | X | | #288 no |
 Swedish | X | | #198 no |
 European Portuguese | X | | #196 no |
 Czech | X | | #179 no |
-
-
+Czech | | X | #285 no |
+Czech | | X | #285 no |
+Czech | | X | #285 no |
+Czech | | X | #285 no |
+Czech | | X | #285 no |
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
