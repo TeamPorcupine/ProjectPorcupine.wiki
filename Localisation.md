@@ -17,6 +17,7 @@ Translation waiting for PR :
  
     -French (#262).
     -Polish (#288).
+    -Finnish (#183).
 
 Translation by Script : 
 -af_ZA (Afrikaans)
