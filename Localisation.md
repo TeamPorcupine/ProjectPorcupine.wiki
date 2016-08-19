@@ -11,17 +11,14 @@ German | X | | #146 yes |
 Spanish | X | | #166 yes |
 Italian | X | | #233 yes |
 Kurdish | X | | #241 yes |
-Kurdish | X | | #241 yes |
+Finnish | X | | #183 no |
+French | X | | #262 no |
+Polish | X | | #288 no |
+Swedish | X | | #198 no |
+European Portuguese | X | | #196 no |
+Czech | X | | #179 no |
 
 
-Translation waiting for PR : 
-
-    -Finnish             (#183).
-    -French              (#262).
-    -Polish              (#288).
-    -Swedish             (#198).
-    -European Portuguese (#196).
-    -Czech               (#179).
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
