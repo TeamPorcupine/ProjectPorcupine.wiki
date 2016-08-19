@@ -62,3 +62,15 @@ Shows best C# practices.
 # Naming conventions
 
 Based upon [Microsoft Naming Convention](https://msdn.microsoft.com/en-us/library/ms229045(v=vs.110).aspx), reproduced in brevity below.
+
+## Word Choice
+
+* ✓ DO choose easily readable identifier names.
+ * For example, a property named HorizontalAlignment is more English-readable than AlignmentHorizontal.
+* ✓ DO favor readability over brevity.
+ * The property name CanScrollHorizontally is better than ScrollableX (an obscure reference to the X-axis).
+* X DO NOT use underscores, hyphens, or any other nonalphanumeric characters.
+* X DO NOT use [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation).
+ * Hungarian notation means that _"the name of a variable or function indicates its type or intended use"_.
+ * No _cb_ prefix in callback variables, no _s__ prefix on static fields, and so on.
+ * The one exception is capital I in fron of interface names.
