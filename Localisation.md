@@ -43,27 +43,27 @@ Translation by Script (waiting for PR) :
     -Hmong Daw
     -Hungarian
     -Indonesian
-    -ja_JP (Japanese)
-    -sw_KE (Kiswahili)
-    -ko_KR (Korean )
-    -lv_LV (Latvian)
-    -lt_LT (Lithuanian)
-    -ms (Malay)
-    -mt (Maltese)
-    -yua (Yucatec Maya )
-    -no (Norwegian Bokmål)
-    -otq (Querétaro Otomi)
-    -fa_IR (Persian)
-    -pl_PL (Polish )
-    -pt_Pt (Portugese )
-    -ro_Ro (Romanian )
-    -ru_RU (Russian)
-    -sr-Cyrl_SP (Serbian (Cyrillic) )
-    -sr-Latn_SP Serbian (Latin)
-    -sk_SK (Slovak )
-    -sl_SL (Slovenian)
-    -sv_SE (Swedish)
-    -th_TH (Thai )
-    -tr_TR (Turkish )
+    -Japanese
+    -Kiswahili
+    -Korean 
+    -Latvian
+    -Lithuanian
+    -Malay
+    -Maltese
+    -Yucatec Maya
+    -Norwegian Bokmål
+    -Querétaro Otomi
+    -Persian
+    -Polish 
+    -Portuguese 
+    -Romanian
+    -Russian
+    -Serbian (Cyrillic) 
+    -Serbian (Latin)
+    -Slovak 
+    -Slovenian
+    -Swedish
+    -Thai
+    -Turkish 
 
 
