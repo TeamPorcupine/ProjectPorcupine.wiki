@@ -1,5 +1,3 @@
-# **Gameplay**
-
 This is (probably in 99% of games) the most important section of the GDD. It’s where you describe what your Gameplay (yes, with capital G), will be like.
 
 ## **GOALS**
