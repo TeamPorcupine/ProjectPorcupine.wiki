@@ -6,64 +6,64 @@ So there is a huge amount of translation so I propose to make a list of implemen
 
 Implemented translation : 
 
-    -English ([#239](https://github.com/TeamPorcupine/ProjectPorcupine/pull/#239)).
-    -German (#146).
+    -English (#239).
+    -German  (#146).
     -Spanish (#166).
     -Italian (#233).
     -Kurdish (#241).
 
 
 Translation waiting for PR : 
- 
+
+    -Finnish(#183).
     -French (#262).
     -Polish (#288).
-    -Finnish (#183).
-
+   
 Translation by Script (waiting for PR) : 
 
-    -Afrikaans
-    -Arabic
-    -Bosnian (Latin) 
-    -Bulgarian 
-    -Catalan 
-    -Chinese Simplified 
-    -Chinese Traditional 
-    -Cantonese 
-    -Croatian 
-    -Czech
-    -Danish
-    -Dutch
-    -Estonian
-    -Finnish
-    -French
-    -Greek
-    -Haitian Creole
-    -Hebrew
-    -Hindi
-    -Hmong Daw
-    -Hungarian
-    -Indonesian
-    -Japanese
-    -Kiswahili
-    -Korean 
-    -Latvian
-    -Lithuanian
-    -Malay
-    -Maltese
-    -Yucatec Maya
-    -Norwegian Bokmål
-    -Querétaro Otomi
-    -Persian
-    -Polish 
-    -Portuguese 
-    -Romanian
-    -Russian
-    -Serbian (Cyrillic) 
-    -Serbian (Latin)
-    -Slovak 
-    -Slovenian
-    -Swedish
-    -Thai
-    -Turkish 
+    -Afrikaans (#285)
+    -Arabic (#285)
+    -Bosnian (Latin) (#285)
+    -Bulgarian (#285)
+    -Catalan (#285)
+    -Chinese Simplified (#285)
+    -Chinese Traditional (#285)
+    -Cantonese (#285)
+    -Croatian (#285)
+    -Czech (#285)
+    -Danish (#285)
+    -Dutch (#285)
+    -Estonian (#285)
+    -Finnish (#285)
+    -French (#285)
+    -Greek (#285)
+    -Haitian Creole (#285)
+    -Hebrew (#285)
+    -Hindi (#285)
+    -Hmong Daw (#285)
+    -Hungarian (#285)
+    -Indonesian (#285)
+    -Japanese (#285)
+    -Kiswahili (#285)
+    -Korean (#285)
+    -Latvian (#285)
+    -Lithuanian (#285)
+    -Malay (#285)
+    -Maltese (#285)
+    -Yucatec Maya (#285)
+    -Norwegian Bokmål (#285)
+    -Querétaro Otomi (#285)
+    -Persian (#285)
+    -Polish  (#285)
+    -Portuguese  (#285)
+    -Romanian (#285)
+    -Russian (#285)
+    -Serbian (Cyrillic) (#285)
+    -Serbian (Latin) (#285)
+    -Slovak (#285)
+    -Slovenian (#285)
+    -Swedish (#285)
+    -Thai (#285)
+    -Turkish (#285)
 
 
