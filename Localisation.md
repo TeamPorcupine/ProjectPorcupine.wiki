@@ -28,53 +28,31 @@ Croatian | | X | #285 yes |
 Czech | | X | #285 yes |
 Danish | | X | #285 yes |
 Dutch | | X | #285 yes |
-Dutch | | X | #285 yes |
-Dutch | | X | #285 yes |
-Dutch | | X | #285 yes |
-   
-Translation by Script (waiting for PR) : 
-As these translations have been automatically translated the exact meaning is not
-translated across . 
-
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    - (#285)
-    -Estonian (#285)
-    -Greek (#285)
-    -Haitian Creole (#285)
-    -Hebrew (#285)
-    -Hindi (#285)
-    -Hmong Daw (#285)
-    -Hungarian (#285)
-    -Indonesian (#285)
-    -Japanese (#285)
-    -Kiswahili (#285)
-    -Korean (#285)
-    -Latvian (#285)
-    -Lithuanian (#285)
-    -Malay (#285)
-    -Maltese (#285)
-    -Yucatec Maya (#285)
-    -Norwegian Bokmål (#285)
-    -Querétaro Otomi (#285)
-    -Persian (#285)
-    -Portuguese  (#285)
-    -Romanian (#285)
-    -Russian (#285)
-    -Serbian (Cyrillic) (#285)
-    -Serbian (Latin) (#285)
-    -Slovak (#285)
-    -Slovenian (#285)
-    -Thai (#285)
-    -Turkish (#285)
-
-
+Estonian | | X | #285 yes |
+Greek | | X | #285 yes |
+Haitian Creole | | X | #285 yes |
+Hebrew | | X | #285 yes |
+Hindi | | X | #285 yes |
+Hmong Daw | | X | #285 yes |
+Hungarian | | X | #285 yes |
+Indonesian | | X | #285 yes |
+Japanese | | X | #285 yes |
+Kiswahili | | X | #285 yes |
+Korean | | X | #285 yes |
+Latvian | | X | #285 yes |
+Lithuanian | | X | #285 yes |
+Malay | | X | #285 yes |
+Maltese | | X | #285 yes |
+Yucatec Maya | | X | #285 yes |
+Norwegian Bokmål | | X | #285 yes |
+Querétaro Otomi | | X | #285 yes |
+Persian | | X | #285 yes |
+Portuguese | | X | #285 yes |
+Romanian | | X | #285 yes |
+Russian | | X | #285 yes |
+Serbian (Cyrillic) | | X | #285 yes |
+Serbian (Latin) | | X | #285 yes |
+Slovak | | X | #285 yes |
+Slovenian | | X | #285 yes |
+Thai | | X | #285 yes |
+Turkish | | X | #285 yes |
