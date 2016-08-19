@@ -1,8 +1,7 @@
 #Localisation
 
-So there is a huge amount of translation so I propose to make a list of implemented / ongoing translation here : 
+For helping translator, here is a list of current translation with PR number so we can see if they are up to date.
 
-*For helping translator,mark down on this list the language translated followed by the PR number, like English (#146), so we can see if the language file is updated for the game version. *
 
 Language | Translated |  NOT Translated (robot)| PR number and acceptation
 ------------ | ------------- |------------- |------------- |
