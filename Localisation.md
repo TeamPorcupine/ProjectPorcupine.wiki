@@ -20,6 +20,8 @@ Translation waiting for PR :
     -Polish (#288).
    
 Translation by Script (waiting for PR) : 
+As these translations have been automatically translated the exact meaning is not
+translated across . 
 
     -Afrikaans (#285)
     -Arabic (#285)
