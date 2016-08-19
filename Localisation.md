@@ -16,28 +16,38 @@ Polish | X | | #288 no |
 Swedish | X | | #198 no |
 European Portuguese | X | | #196 no |
 Czech | X | | #179 no |
-Czech | | X | #285 no |
-Czech | | X | #285 no |
-Czech | | X | #285 no |
-Czech | | X | #285 no |
-Czech | | X | #285 no |
+Afrikaans | | X | #285 yes |
+Arabic | | X | #285 yes |
+Bosnian (Latin) | | X | #285 yes |
+Bulgarian | | X | #285 yes |
+Catalan | | X | #285 yes |
+Chinese Simplified | | X | #285 yes |
+Chinese Traditional | | X | #285 yes |
+Cantonese | | X | #285 yes |
+Croatian | | X | #285 yes |
+Czech | | X | #285 yes |
+Danish | | X | #285 yes |
+Dutch | | X | #285 yes |
+Dutch | | X | #285 yes |
+Dutch | | X | #285 yes |
+Dutch | | X | #285 yes |
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
 translated across . 
 
-    -Afrikaans (#285)
-    -Arabic (#285)
-    -Bosnian (Latin) (#285)
-    -Bulgarian (#285)
-    -Catalan (#285)
-    -Chinese Simplified (#285)
-    -Chinese Traditional (#285)
-    -Cantonese (#285)
-    -Croatian (#285)
-    -Czech (#285)
-    -Danish (#285)
-    -Dutch (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
+    - (#285)
     -Estonian (#285)
     -Greek (#285)
     -Haitian Creole (#285)
