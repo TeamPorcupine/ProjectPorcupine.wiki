@@ -21,15 +21,15 @@ Translation waiting for PR :
 
 Translation by Script : 
 
-    -af_ZA (Afrikaans)
-    -ar (Arabic)
-    -bs-Latn (Bosnian (Latin) )
-    -bg_BG (Bulgarian )
-    -ca_ES (Catalan )
-    -zh-CHS_CN (Chinese Simplified )
-    -zh-CHT_CN (Chinese Traditoinal )
-    -yue (Cantonese) 
-    -hr_HR (Croatian )
+    -Afrikaans
+    -Arabic
+    -Bosnian (Latin) )
+    -Bulgarian )
+    -Catalan 
+    -Chinese Simplified 
+    -Chinese Traditional 
+    -Cantonese 
+    -Croatian 
     -cs_CZ (Czech)
     -da_DK (Danish)
     -nl_Nl (Dutch)
