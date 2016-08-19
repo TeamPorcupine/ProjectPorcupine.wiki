@@ -13,6 +13,7 @@ _Features to aim for_
 * Characters can go through an airlock to access outside areas (for construction new rooms)
 * Game starts with a bare minimum construction (One small room and airlock?) and some materials
 * System for generating, maintain and requiring an atmosphere(For now just oxygen)
+* Clothes inside the station and spacesuit outside.
 
 _Threats_
 * Enemies (Pirates, Aliens, Hostile governments, zombies, etc)
