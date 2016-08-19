@@ -1,3 +1,13 @@
 **Gameplay**
 
-Details regarding how gameplay should work
+_Features to aim for_
+
+* Everything is constructed by a character (no magical floor)
+
+* An enclosed with an atmosphere is required for normal functioning of most things
+
+* Characters can go through an airlock to access outside areas (for construction new rooms)
+
+* Game starts with a bare minimum construction (One small room and airlock?) and some materials
+
+* System for generating, maintain and requiring an atmosphere(For now just oxygen)
