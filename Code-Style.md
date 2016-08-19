@@ -41,6 +41,18 @@ Shows best C# practices.
 * Use a try-catch statement for most exception handling.
 * Simplify your code by using the using statement. If you have a try-finally statement in which the only code in the finally block is a call to the Dispose method, use a using statement instead.
 
+### Event Handling
+
+* If you are defining an event handler that you do not need to remove later, use a lambda expression.
+
+### Static Members
+
+* Call static members by using the class name: ClassName.StaticMember. This practice makes code more readable by making static access clear. Do not qualify a static member defined in a base class with the name of a derived class. While that code compiles, the code readability is misleading, and the code may break in the future if you add a static member with the same name to the derived class.
+
+### LINQ queries
+
+* Discussed in [#182](https://github.com/TeamPorcupine/ProjectPorcupine/issues/182), we might deviate here as well.
+
 # Naming conventions
 
 Based upon [Microsoft Naming Convention](https://msdn.microsoft.com/en-us/library/ms229045(v=vs.110).aspx), reproduced in brevity below.
