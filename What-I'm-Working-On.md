@@ -3,4 +3,4 @@ So the point of this page is fairly simple, it's a place for contributors to sha
 ##UI
 ###Code driven UI - https://github.com/TheAkashicTraveller/ProjectPorcupine/tree/UIcode
 I'm having a look into altering the UI to be code driven based on what Quill said in this video https://www.youtube.com/watch?v=TU0OkwE67hU so that we don't need to change the scene in order to make UI changes.
-*UI - Top Menu - Completed in fork Pull request submitted.
+* UI - Top Menu - Completed in fork Pull request submitted.
