@@ -4,13 +4,14 @@ So there is a huge amount of translation so I propose to make a list of implemen
 
 *For helping translator,mark down on this list the language translated followed by the PR number, like English (#146), so we can see if the language file is updated for the game version. *
 
-Implemented translation : 
+Language | Translated |  NOT Translated (robot)| PR number and acceptation
+------------ | ------------- |------------- |------------- |
+English | X | | #239 yes |
+German | X | | #146 yes |
+Spanish | X | | #166 yes |
+Italian | X | | #233 yes |
+Kurdish | X | | #241 yes |
 
-    -English (#239).
-    -German  (#146).
-    -Spanish (#166).
-    -Italian (#233).
-    -Kurdish (#241).
 
 
 Translation waiting for PR : 
