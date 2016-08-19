@@ -18,6 +18,7 @@ Translation waiting for PR :
     -Finnish(#183).
     -French (#262).
     -Polish (#288).
+    -Sweedish (#198).
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
