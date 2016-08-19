@@ -74,3 +74,17 @@ Based upon [Microsoft Naming Convention](https://msdn.microsoft.com/en-us/librar
  * Hungarian notation means that _"the name of a variable or function indicates its type or intended use"_.
  * No _cb_ prefix in callback variables, no _s__ prefix on static fields, and so on.
  * The one exception is capital I in fron of interface names.
+
+## Using Abbreviations and Acronyms
+
+* X DO NOT use abbreviations or contractions as part of identifier names.
+ * For example, use GetWindow rather than GetWin.
+* X DO NOT use any acronyms that are not widely accepted, and even if they are, only when necessary.
+
+## Avoiding Language-Specific Names
+
+* ✓ DO use semantically interesting names rather than language-specific keywords for type names.
+ * For example, GetLength is a better name than GetInt.
+* ✓ DO use a generic CLR type name, rather than a language-specific name, in the rare cases when an identifier has no semantic meaning beyond its type.
+* ✓ DO use a common name, such as value or item, rather than repeating the type name, in the rare cases when an identifier has no semantic meaning and the type of the parameter is not important.
+
