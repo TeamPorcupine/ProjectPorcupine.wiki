@@ -53,6 +53,12 @@ Shows best C# practices.
 
 * Discussed in [#182](https://github.com/TeamPorcupine/ProjectPorcupine/issues/182), we might deviate here as well.
 
+### Use concise style whenever possible
+
+* For arrays.
+* For delegates.
+* For object initialization. 
+
 # Naming conventions
 
 Based upon [Microsoft Naming Convention](https://msdn.microsoft.com/en-us/library/ms229045(v=vs.110).aspx), reproduced in brevity below.
