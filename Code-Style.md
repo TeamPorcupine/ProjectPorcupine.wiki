@@ -2,13 +2,13 @@
 
 Based upon [Microsoft Coding Conventions](https://msdn.microsoft.com/en-us/library/ff926074.aspx), reproduced in brevity below.
 
-### Purpose
+## Purpose
 
 * They create a consistent look to the code, so that readers can focus on content, not layout.
 * They enable readers to understand the code more quickly by making assumptions based on previous experience.
 * They facilitate copying, changing, and maintaining the code.
 
-### Layout
+## Layout
 
 * Write only one statement per line.
 * Write only one declaration per line.
@@ -16,7 +16,7 @@ Based upon [Microsoft Coding Conventions](https://msdn.microsoft.com/en-us/libra
 * Add at least one blank line between method definitions and property definitions.
 * Use parentheses to make clauses in an expression apparent.
 
-### Commenting Conventions
+## Commenting Conventions
 
 * Place the comment on a separate line, not at the end of a line of code.
 * Begin comment text with an uppercase letter.
@@ -24,19 +24,19 @@ Based upon [Microsoft Coding Conventions](https://msdn.microsoft.com/en-us/libra
 * Insert one space between the comment delimiter (//) and the comment text.
 * Do not create formatted blocks of asterisks around comments.
 
-### Language Guidelines
+## Language Guidelines
 
 Shows best C# practices.
 
-## Implicitly Typed Local Variables
+### Implicitly Typed Local Variables
 
 * Implicitly typed variables, declared with the keyword `var`, should be avoid. Explicit typing is best typing. This is a deviation from the Microsoft style.
 
-## Unsigned Data Type
+### Unsigned Data Type
 
 * In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
 
-## Exception Handling
+### Exception Handling
 
 * Use a try-catch statement for most exception handling.
 * Simplify your code by using the using statement. If you have a try-finally statement in which the only code in the finally block is a call to the Dispose method, use a using statement instead.
