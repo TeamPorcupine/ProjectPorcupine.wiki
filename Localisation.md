@@ -19,6 +19,7 @@ Translation waiting for PR :
     -French (#262).
     -Polish (#288).
     -Sweedish (#198).
+    -European Portuguese (#196)
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
