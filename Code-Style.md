@@ -24,11 +24,22 @@ Based upon [Microsoft Coding Conventions](https://msdn.microsoft.com/en-us/libra
 * Insert one space between the comment delimiter (//) and the comment text.
 * Do not create formatted blocks of asterisks around comments.
 
-### Implicitly Typed Local Variables
-
-Implicitly typed variables, declared with the keyword `var`, should be avoid. Explicit typing is best typing. This is a deviation from the Microsoft style.
+### Language Guidelines
 
 Shows best C# practices.
+
+## Implicitly Typed Local Variables
+
+* Implicitly typed variables, declared with the keyword `var`, should be avoid. Explicit typing is best typing. This is a deviation from the Microsoft style.
+
+## Unsigned Data Type
+
+* In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
+
+## Exception Handling
+
+* Use a try-catch statement for most exception handling.
+* Simplify your code by using the using statement. If you have a try-finally statement in which the only code in the finally block is a call to the Dispose method, use a using statement instead.
 
 # Naming conventions
 
