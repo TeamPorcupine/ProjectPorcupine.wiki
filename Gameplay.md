@@ -10,6 +10,6 @@ _Features to aim for_
 
 _Threats_
 * Enemies (Pirates, Aliens, Hostile governments, zombies, etc)
-* Environment (Space, Heat, Cold, Toxic gases, No oxygen, alien viruses, fires)
+* Environment (Space, Heat, Cold, Toxic gases, No oxygen, alien viruses, fires, micrometeoroid)
 
  
