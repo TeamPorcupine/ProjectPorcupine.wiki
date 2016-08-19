@@ -17,3 +17,6 @@ Translation waiting for PR :
  
     -French (#262).
     -Polish (#288).
+
+Translation by Script :  
+
