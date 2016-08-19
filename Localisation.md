@@ -15,11 +15,11 @@ Implemented translation :
 
 Translation waiting for PR : 
 
-    -Finnish(#183).
-    -French (#262).
-    -Polish (#288).
-    -Sweedish (#198).
-    -European Portuguese (#196)
+    -Finnish             (#183).
+    -French              (#262).
+    -Polish              (#288).
+    -Swedish             (#198).
+    -European Portuguese (#196).
    
 Translation by Script (waiting for PR) : 
 As these translations have been automatically translated the exact meaning is not
