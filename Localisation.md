@@ -6,7 +6,7 @@ So there is a huge amount of translation so I propose to make a list of implemen
 
 Implemented translation : 
 
-    -English (#239).
+    -English ([#239](https://github.com/TeamPorcupine/ProjectPorcupine/pull/#239)).
     -German (#146).
     -Spanish (#166).
     -Italian (#233).
