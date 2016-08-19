@@ -6,8 +6,6 @@ In short, why is the player playing your game? It’s good to add this informati
 ## **GAME MECHANICS**
 This is where you describe your proper game mechanics. Spare no words, when you circulate this GDD around your team, there has to be the least reasonable amount of doubt about what the gameplay should be like. This is a very good section to add some Artwork or Screenshots of your prototype (we prefer to prototype the mechanics and figure out if they are fun before committing resources to a game).
 
-
-
 _Features to aim for_
 
 * Everything is constructed by a character (no magical floor)
