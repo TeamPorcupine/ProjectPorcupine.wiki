@@ -3,7 +3,7 @@
 Detailed specifications regarding the UI.
 
 * Code driven UI
-
+* Progress bar in the information window when clicking on characters and machinery.
 
 
 
@@ -11,3 +11,5 @@ Detailed specifications regarding the UI.
 #**Game Controls**
 
 How should the controls work?
+
+* WASD and arrows for camera control.
