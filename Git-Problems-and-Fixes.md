@@ -4,6 +4,8 @@ Use this page for FAQ and problems with using Git and ways how to fix them for o
 
 [Quill's Updated Git Tutorial](https://www.youtube.com/watch?v=R2fl17eEpwI)
 
+[Git Commands](https://gist.github.com/TheAkashicTraveller/087e4bbe1b71990b67c09f5c4d25a8b7)
+
 ***
 #Git with GUI
 Many of you would like to skip the command line in order to help with the project.
