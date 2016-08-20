@@ -2,7 +2,7 @@
 [StyleCop](https://stylecop.codeplex.com/) analyzes C# source code to enforce a set of style and consistency rules. It has many benefits.
 
 1. It can be checked automatically. With any other style, you have to be a "human style cop" every time you review a pull request. This is boring.
-2. With any other style, there is always a gray area that's discussed endlessly. This is boring. A line according to StyleCop is only ever good or bad.
+2. With any other style, there is always a gray area that's discussed endlessly. This is boring. A line according to StyleCop is either good or bad, nothing else.
 3. Rules that we find are too rigid can be turned off, it's not an all or nothing deal.
 
 ## To install:
