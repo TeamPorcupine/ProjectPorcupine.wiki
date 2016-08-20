@@ -27,7 +27,7 @@ Cantonese | | X | #285 yes |
 Croatian | | X | #285 yes |
 Czech | | X | #285 yes |
 Danish | | X | #285 yes |
-Dutch | | X | #285 yes |
+Dutch | X | | #398 yes |
 Estonian | | X | #285 yes |
 Greek | | X | #285 yes |
 Haitian Creole | | X | #285 yes |
