@@ -10,10 +10,10 @@ German | X | | #146 yes |
 Spanish | X | | #166 yes |
 Italian | X | | #233 yes |
 Kurdish | X | | #241 yes |
-Finnish | X | | #183 no |
-French | X | | #262 no |
-Polish | X | | #288 no |
-Swedish | X | | #198 no |
+Finnish | X | | #183 yes |
+French | X | | #262 yes |
+Polish | X | | #288 yes |
+Swedish | X | | #198 yes |
 European Portuguese | X | | #196 no |
 Czech | X | | #179 no |
 Afrikaans | | X | #285 yes |
