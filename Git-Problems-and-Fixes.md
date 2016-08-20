@@ -8,7 +8,8 @@ Use this page for FAQ and problems with using Git and ways how to fix them for o
 #Git with GUI
 Many of you would like to skip the command line in order to help with the project.
 
-Here is the solution, __[Source Tree](https://www.sourcetreeapp.com)__, it's a simple way to view the project's progress, but it's only available for Mac and Windows.
+Here is the solution, __[Source Tree](https://www.sourcetreeapp.com)__, it's a simple way to view the project's progress, and it's available for Mac and Windows.
+[//]: # (removed "only avialiabe" because mac and windows are the only OS's that unity supports, so if you don't have either, you can't really contribute to the project at all )
 
 You'll have to fetch the master form TeamPorcupine (master) and then merge with your local master before you merge your "feature" branch every time you want to push. (I recommend fetch and merge and not straight up pull because if it happens that you are on the wrong branch you wouldn't lose anything).
 ###!!Tutorial Coming
