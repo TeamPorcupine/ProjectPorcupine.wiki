@@ -1,9 +1,9 @@
 So the point of this page is fairly simple, it's a place for contributors to share what they are working on so that we don't get multiple people working on the same thing. Or so that we can co-ordinate and work on the same thing collaboratively for example in the same fork before merge in into the main. 
 
 ##UI
-###Code driven UI - https://github.com/TheAkashicTraveller/ProjectPorcupine/tree/UIcode
+###Code driven UI - h@TheAkashicTraveller
 I'm having a look into altering the UI to be code driven based on what Quill said in [this video](https://www.youtube.com/watch?v=TU0OkwE67hU) so that we don't need to change the scene in order to make UI changes.
-* UI - Top Menu - Completed in fork Pull request submitted.
+
 
 ###UI Sprites loaded from the StreamingAssets folder + Tooltip .- https://github.com/frankitox16/ProjectPorcupine/tree/ui-mod
 
