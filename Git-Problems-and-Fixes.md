@@ -4,8 +4,14 @@ Use this page for FAQ and problems with using Git and ways how to fix them for o
 
 [Quill's Updated Git Tutorial](https://www.youtube.com/watch?v=R2fl17eEpwI)
 
+***
+#Git with GUI
+Many of you would like to skip the command line in order to help with the project.
 
+Here is the solution, __[Source Tree](https://www.sourcetreeapp.com)__, it's a simple way to view the project's progress, but it's only available for Mac and Windows.
 
+You'll have to fetch the master form TeamPorcupine (master) and then merge with your local master before you merge your "feature" branch every time you want to push. (I recommend fetch and merge and not straight up pull because if it happens that you are on the wrong branch you wouldn't lose anything).
+###!!Tutorial Coming
 ***
 
 ## [WIP by @bjubes] Help! I added a file to my PR by accident!
