@@ -15,7 +15,7 @@ French | X | | #262 yes |
 Polish | X | | #288 yes |
 Swedish | X | | #198 yes |
 European Portuguese | X | | #196 no |
-Czech | X | | #179 no |
+Czech | X | | #179 yes |
 Afrikaans | | X | #285 yes |
 Arabic | | X | #285 yes |
 Bosnian (Latin) | | X | #285 yes |
