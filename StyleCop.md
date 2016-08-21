@@ -18,7 +18,7 @@ StyleCop appears to be included in Visual Studio 2015 Express by default. But in
 
 ### MonoDevelop
 
-1. In the menu bar click **Tools** and then **Add-in Manager**.
+1. In the menu bar click **Tools** (or **MonoDevelop-Unity** on MacOS) and then **Add-in Manager**.
 2. Click **Gallery**.
 3. In the search box in the upper right type **StyleCop**.
 4. Should be one hit, select it and click **Install**.
