@@ -8,10 +8,10 @@ You would need Git Shell to clean this up, but using Team Explorer from hence fo
 
 Select master branch. Clean your fork by resetting to unchanged state and push it. (http://stackoverflow.com/questions/9646167/clean-up-a-fork-and-restart-it-from-the-upstream)
 
-    `git fetch TeamPorcupine master`
-    `git checkout master`
-    `git reset --hard TeamPorcupine/master`
-    `git push origin master --force`
+    git fetch TeamPorcupine master
+    git checkout master
+    git reset --hard TeamPorcupine/master
+    git push origin master --force
 
 Now to update fork cleanly using Team Explorer, make a remote merge from `TeamPorcupine/master`.
 
