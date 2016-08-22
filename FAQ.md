@@ -9,8 +9,7 @@ View the [README.md](https://github.com/TeamPorcupine/ProjectPorcupine) for more
 ***
 
 ## How was this game made?
-  Quill18 started ProjectPorcupine as a tutorial on Unity. This project has since expanded to a community wide project. Quill18's video series [Unity Base-Building Game Tutorial](https://www.youtube.com/playlist?list=PLbghT7MmckI4_VM5q3va043FgAwRim6yX) shows how the game started.
-
+  quill18 started ProjectPorcupine as a tutorial on Unity. This project has since expanded to a community wide project. quill18's video series [Unity Base-Building Game Tutorial](https://www.youtube.com/playlist?list=PLbghT7MmckI4_VM5q3va043FgAwRim6yX) shows how the game started, and will continue.
 ## How can I contribute?
   - Read the [CONTRIBUTING.md](https://github.com/TeamPorcupine/ProjectPorcupine/blob/master/CONTRIBUTING.md) file for a guide.  
     - For a video tutorial [see here.](https://www.youtube.com/watch?v=R2fl17eEpwI)
@@ -19,7 +18,7 @@ View the [README.md](https://github.com/TeamPorcupine/ProjectPorcupine) for more
 Don't worry! There's plenty of other jobs to do, such as:
  - Game Art
  - Maintaining the wiki
-
+ - Fixing text files
 And soon
  - Writing flavour text
 
