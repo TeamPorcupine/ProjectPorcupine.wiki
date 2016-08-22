@@ -6,14 +6,20 @@ Use this page for FAQ and problems with using Git and ways how to fix them for o
 
 [Git Commands](https://gist.github.com/TheAkashicTraveller/087e4bbe1b71990b67c09f5c4d25a8b7)
 
+[Official Git Documentation](https://git-scm.com/doc)
+
+[Github resources for learning Git and Github](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
+
+[Pro Git](https://git-scm.com/book/en/v2): the official git book, written by Scott Chacon and Ben Straub and published by Apress (free to read online -- dead tree version available for $)
+
 ***
 #Git with GUI
 Many of you would like to skip the command line in order to help with the project.
 
-Here is the solution, __[Source Tree](https://www.sourcetreeapp.com)__, it's a simple way to view the project's progress, and it's available for Mac and Windows.
-[//]: # (removed "only avialiabe" because mac and windows are the only OS's that unity supports, so if you don't have either, you can't really contribute to the project at all )
+Here is the solution: __[Source Tree](https://www.sourcetreeapp.com)__. It's a simple way to view the project's progress, and it's available for Mac and Windows.
+[//]: # (removed "only available" because mac and windows are the only OS's that unity supports, so if you don't have either, you can't really contribute to the project at all.)
 
-You'll have to fetch the master form TeamPorcupine (master) and then merge with your local master before you merge your "feature" branch every time you want to push. (I recommend fetch and merge and not straight up pull because if it happens that you are on the wrong branch you wouldn't lose anything).
+You'll have to fetch the master from TeamPorcupine (master) and then merge with your local master before you merge your "feature" branch every time you want to push. (I recommend fetch and merge and not straight up pull because if it happens that you are on the wrong branch you wouldn't lose anything).
 ###!!Tutorial Coming
 ***
 
@@ -28,12 +34,12 @@ The best way to avoid adding extra files to your pull request is to never add th
 ![GUI Staging Area](http://i.imgur.com/CZUQ7rH.png)
 
 
-Uncheck files that you do not want to include before you commit, and they will never end up in your PR
+Uncheck files that you do not want to include before you commit, and they will never end up in your PR.
 
 ###Removing Files 
-_Warning! this is an advanced git feature, so it may be easier to start over again in a new PR for smaller changes_
+_Warning! This is an advanced git feature, so it may be easier to start over again in a new PR for smaller changes_.
 
-If your PR has additional files already, you must locate the commit where the files were added  and **rebase** your PR to remove them. Rebase is potentially destructive, so use care to follow this tutorial exactly. If you are unsure of how to rebase to fix your specific issue, don't hesitate to ask @bjubes in your PR.
+If your PR has additional files already, you must locate the commit where the files were added  and **rebase** your PR to remove them. Rebase is potentially destructive, so use care to follow this tutorial exactly. If you are unsure of how to rebase to fix your specific issue, don't hesitate to ask @bjubes in your PR. There is additionally documentation on the [git rebase command](http://git-scm.com/docs/git-rebase) and a section in the official [git book](http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) on rewriting history for further guidance.
 
 
  
@@ -43,20 +49,20 @@ If your PR has additional files already, you must locate the commit where the fi
 2. use the `cd` command to change directories until you are at the root of Project Porcupine. 
 3. switch to your PR's branch by typing `git checkout <feature-branch-name>`
 4. type in `git rebase -i HEAD~3`, replacing "3" with the number of commits ago you added the files you need to remove.
-5. Vim will open a new file that will let you modify your previous commits. Vim is not very intuative, so follow along carefully.
-  * when vim opens, you cannot directly edit the text as if in a word processor like notepad. Instead you must first hit the `a` key to get into insertion mode. When you hit `a`, `--INSERT--` will appear at the bottom left of the screen.
+5. [Vim](http://www.vim.org/) will open a new file that will let you modify your previous commits. Vim is not very intuitive, so follow along carefully.
+  * When vim opens, you cannot directly edit the text as if in a word processor like notepad. Instead you must first hit the `a` key to get into insertion mode. When you hit `a`, `--INSERT--` will appear at the bottom left of the screen.
 
      ![Insert Mode in Vim](http://i.imgur.com/f6rnxGc.png)
 
-  * if you added files in a commit and want to delete that commit in its entirety, use the arrow keys to move the cursor to the line the commit is on and delete it. In this case I will delete `Update GIT_TUTORIAL`.
+  * If you added files in a commit and want to delete that commit in its entirety, use the arrow keys to move the cursor to the line the commit is on and delete it. In this case I will delete `Update GIT_TUTORIAL`.
 
      ![Deleting a commit](http://i.imgur.com/TSwLVB2.png)
 
-  * if you added files in a commit and want to modify the commit, but not delete it entirely, change `pick` to `e` on that line.
+  * If you added files in a commit and want to modify the commit, but not delete it entirely, change `pick` to `e` on that line.
 
       ![editing a commit](http://i.imgur.com/uNIO2VW.png)
 
-6. once you are done choosing which commits to delete or edit, hit `esc` to exit `--INSERT--` mode. To save your changes type in `:wq` (this should appear on the bottom left as you type) and hit Enter. If you messed up, delete everything in the file to abort by holding down `d` until the file is only `~`. Then save with `:wq`.
+6. Once you are done choosing which commits to delete or edit, hit `esc` to exit `--INSERT--` mode. To save your changes type in `:wq` (this should appear on the bottom left as you type) and hit Enter. If you messed up, delete everything in the file to abort by holding down `d` until the file is only `~`. Then save with `:wq`.
 
 7. If you deleted commits only, you are done! finalize your changes by committing `git commit -m "remove extra files"` and pushing `git push -f`. This will permanently delete the commits you selected in step 5. If you chose to edit commits, read on.
 
@@ -64,5 +70,5 @@ If your PR has additional files already, you must locate the commit where the fi
 
       ![Rebase edit ](http://i.imgur.com/EM3Kj99.png)
 
-9. remove files by using the command `git rm <filepath>` and then type `git rebase --continue` when you are done. type `:wq` when the commit appears in vim.
+9. Remove files by using the command `git rm <filepath>` and then type `git rebase --continue` when you are done. type `:wq` when the commit appears in vim.
 10.keep removing, continuing, and saving the new commit until the rebase is done. Then go back to step 7.
