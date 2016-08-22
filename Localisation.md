@@ -49,7 +49,7 @@ Querétaro Otomi | | X | #285 yes |
 Persian | | X | #285 yes |
 Portuguese | | X | #285 yes |
 Romanian | | X | #285 yes |
-Russian | X | | #583 no |
+Russian | X | | #583 yes |
 Serbian (Cyrillic) | | X | #285 yes |
 Serbian (Latin) | | X | #285 yes |
 Slovak | | X | #285 yes |
