@@ -13,5 +13,5 @@ Hopefully this shouldn't conflict that much with TheAkashicTraveller's work
 
 ## Furniture and Inventory
 
-### Naming standards - @racerand
+### Naming standards - @racerand, @svmnotn
 I'm working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what I've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).
