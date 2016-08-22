@@ -13,10 +13,10 @@ Add frequent questions here.
 Don't worry! There's plenty of other jobs to do, such as:
  - Game Art
  - Maintaining the wiki
- -
+
 And soon
  - Writing flavour text
- -
+
 And of course it's never too late to learn Unity and C#, 
 
   <sup>Quill's C# for beginners should be linked here eventually</sup>
