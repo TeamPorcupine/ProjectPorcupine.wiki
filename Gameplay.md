@@ -8,12 +8,12 @@ This is where you describe your proper game mechanics. Spare no words, when you 
 
 _Features to aim for_
 
--[x] Everything is constructed by a character (no magical floor)
--[ ] An enclosed with an atmosphere is required for normal functioning of most things
--[x] Characters can go through an airlock to access outside areas (for construction new rooms)
--[x] Game starts with a bare minimum construction (One small room and airlock?) and some materials
--[ ] System for generating, maintain and requiring an atmosphere(For now just oxygen)
--[ ] Clothes inside the station and spacesuit outside.
+* Everything is constructed by a character (no magical floor)
+* An enclosed with an atmosphere is required for normal functioning of most things
+* Characters can go through an airlock to access outside areas (for construction new rooms)
+* Game starts with a bare minimum construction (One small room and airlock?) and some materials
+* System for generating, maintain and requiring an atmosphere(For now just oxygen)
+* Clothes inside the station and spacesuit outside.
 
 _Threats_
 * Enemies (Pirates, Aliens, Hostile governments, zombies, etc)
