@@ -10,3 +10,8 @@ I'm having a look into altering the UI to be code driven based on what Quill sai
 Moved the UI sprites out of the Unity asset bundle and made them be loaded from the StreamingAssets folder.
 Also added a nice Tooltip for the buttons (As stated in https://github.com/TeamPorcupine/ProjectPorcupine/issues/212)
 Hopefully this shouldn't conflict that much with TheAkashicTraveller's work
+
+## Furniture and Inventory
+
+### Naming standards - @racerand
+I'm working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what I've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).
