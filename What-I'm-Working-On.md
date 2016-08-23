@@ -21,3 +21,9 @@ We're working hard on implementing a naming standard for Inventory and Furniture
 ### Health System - @FilippLeon, @gunthergun, @BeefEX ?
 
 Working on  introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreciated.
+
+## Gameplay
+
+### Trading System - @sboigelot (anyone feel welcome to join)
+
+Working on a rimworld-like trading system: build a landing pad (#428 #627), trade ship comes and land (WIP), right click on a trade ship to issue a trade job (#658) and it open the trade interface (#386). The traders are random variation on trader prototypes (#629) defined in xml.
