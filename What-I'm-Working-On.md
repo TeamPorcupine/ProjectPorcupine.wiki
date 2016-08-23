@@ -16,8 +16,8 @@ Hopefully this shouldn't conflict that much with TheAkashicTraveller's work
 ### Naming standards - @racerand, @svmnotn
 We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).
 
-## Charater
+## Character
 
 ### Health System - @FilippLeon, @gunthergun, @BeefEX ?
 
-Working on  introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreaciated.
+Working on  introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreciated.
