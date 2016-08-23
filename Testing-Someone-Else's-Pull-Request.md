@@ -1,10 +1,8 @@
 This tutorial will show you how to checkout a pull request on your own computer. This can be very helpful when you want to find bugs and test out new features before they get merged into the main project.
 
-1. Open the PR on github.com. At the top of the PR page is a number which identifies it - `123` and the name of the author's branch -`branch-name`. Copy down both of these.
-
+1. Open the PR on [Github](https://github.com/TeamPorcupine/ProjectPorcupine/pulls). At the top of the PR page is a number which identifies it - `123` and the name of the author's branch -`branch-name`. Copy down both of these.
 
 ![Pull Request Header](http://i.imgur.com/vYccn2A.png)
-
 
 2. Open git bash and ensure your working directory is clean by running `git status`
 
