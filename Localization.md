@@ -1,4 +1,4 @@
-#Localisation
+#Localization
 
 For helping translator, here is a list of current translation with PR number so we can see if they are up to date.
 
@@ -69,9 +69,9 @@ The details on how to use them:
 ## 1) TextLocalizer
 The TextLocalizer script does the localization stuff for you. It suits most cases. Simply add the script to a UI Text. Then, the text's text should be the key that should be searched for (**key**=Value). The TextLocalizer will localize automatically in the Start() method (if toggled on, defaults to true) or every time the language gets changed. The property _formatValues_ is an array that contains every value that will be formatted.
 
-For example, the array has a length 1, containing **World**. The value for the localization key is **Hello {0}**. The endresult will be: **Hello World**.
+For example, the array has a length 1, containing **World**. The value for the localization key is **Hello {0}**. The end result will be **Hello World**.
 
-This array can be changed at any given time, but after changing it the user should manually call TextLocalizer::UpdateText(...). A better way is to call the method without changing the _formatValues_ array, because it takes a params string[] formatValues. You can immediately push your new array into that method, since it will update the array automatically.
+This array can be changed at any given time, but after changing it the user should manually call TextLocalizer::UpdateText(...). A better way is to call the method without changing the _formatValues_ array because it takes a params string[] formatValues. You can immediately push your new array into that method, since it will update the array automatically.
 
 The UpdateText(...) method has a second version, UpdateTextCustom(...). This will also take a string text, which will automatically change the localization key along with the formatValues.
 
