@@ -2,10 +2,4 @@
 
 Details regarding art in game.
 
-_Sprites to make_
-* Ship (Floors,  walls, interior)
-* Background (Space, planet, stars, Meteors)
-* Characters 
-* Furniture
-* Machinery
-* Misc (Dirt, Blood staines etc.)
+Creating new artwork is now a task assigned for the version 0.1 milestone. [Issue 607](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607) is the official thread tracking the progress on this.
