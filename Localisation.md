@@ -55,7 +55,7 @@ Serbian (Latin) | | X | #285 yes |
 Slovak | | X | #285 yes |
 Slovenian | | X | #285 yes |
 Thai | | X | #285 yes |
-Turkish | | X | #285 yes |
+Turkish | X |  | #337 yes |
 
 #Using the Localization System
 There are 2 ways to use the localization system:
