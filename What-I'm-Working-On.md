@@ -18,6 +18,6 @@ We're working hard on implementing a naming standard for Inventory and Furniture
 
 ## Charater
 
-### Halth System - @FilippLeon, @gunthergun, @BeefEX ?
+### Health System - @FilippLeon, @gunthergun, @BeefEX ?
 
 Working on  introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreaciated.
