@@ -19,7 +19,7 @@ Don't worry! There's plenty of other jobs to do, such as:
  - Game Art
  - Maintaining the wiki
  - Fixing text files
-And soon
+And so on
  - Writing flavour text
 
 And of course it's never too late to learn Unity and C#,
