@@ -14,48 +14,48 @@ Finnish | X | | [#183] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1
 French | X | | [#262] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/262) |✓ |
 Polish | X | | [#288](https://github.com/TeamPorcupine/ProjectPorcupine/pull/288) |✓ |
 Swedish | X | | [#198] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/198)|✓ |
-European Portuguese | X | | [#196] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/196) |X |
-Czech | X | | #179 |✓ |
-Afrikaans | | X | #285 |✓ |
-Arabic | | X | #285 |✓ |
-Bosnian (Latin) | | X | #285 |✓ |
-Bulgarian | | X | #285 |✓ |
-Catalan | | X | #285| ✓ |
-Chinese Simplified | | X | #285 |✓ |
-Chinese Traditional | | X | #285 |✓ |
-Cantonese | | X | #285 |✓ |
-Croatian | | X | #285 |✓ |
-Czech | | X | #285 |✓ |
-Danish | | X | #285 |✓ |
-Dutch | X | | #398 |✓ |
-Estonian | | X | #285 |✓|
-Greek | | X | #285 |✓ |
-Haitian Creole | | X | #285 |✓ |
-Hebrew | | X | #285 |✓ |
-Hindi | | X | #285 |✓ |
-Hmong Daw | | X | #285| ✓ |
-Hungarian | | X | #285 |✓ |
-Indonesian | | X | #285| ✓ |
-Japanese | | X | #285| ✓ |
-Kiswahili | | X | #285| ✓ |
-Korean | | X | #285| ✓ |
-Latvian | | X | #285| ✓ |
-Lithuanian | | X | #285| ✓ |
-Malay | | X | #285| ✓|
-Maltese | | X | #285|✓ |
-Yucatec Maya | | X | #285| ✓ |
-Norwegian Bokmål | | X | #285| ✓ |
-Querétaro Otomi | | X | #285| ✓ |
-Persian | | X | #285| ✓ |
-Portuguese | | X | #285| ✓ |
-Romanian | | X | #285| ✓ |
-Russian | X | | #583| ✓ |
-Serbian (Cyrillic) | | X | #285|✓|
-Serbian (Latin) | | X | #285| ✓ |
-Slovak | | X | #285| ✓ |
-Slovenian | | X | #285| ✓|
-Thai | | X | #285| ✓ |
-Turkish | X |  | #337|✓|
+European Portuguese | X | | [#196] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/196) |❎ |
+Czech | X | | [#179] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/179) |✓ |
+Afrikaans | | X |[#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Arabic | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Bosnian (Latin) | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Bulgarian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Catalan | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Chinese Simplified | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Chinese Traditional | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Cantonese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Croatian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Czech | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Danish | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Dutch | X | | [#398](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Estonian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓|
+Greek | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Haitian Creole | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Hebrew | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)|✓ |
+Hindi | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Hmong Daw | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Hungarian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Indonesian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Japanese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Kiswahili | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Korean | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Latvian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Lithuanian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Malay | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓|
+Maltese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)|✓ |
+Yucatec Maya | | X |[#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Norwegian Bokmål | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Querétaro Otomi | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Persian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Portuguese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Romanian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Russian | X | | [#583](https://github.com/TeamPorcupine/ProjectPorcupine/pull/583)| ✓ |
+Serbian (Cyrillic) | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)|✓|
+Serbian (Latin) | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Slovak | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Slovenian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓|
+Thai | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Turkish | X |  | [#337](https://github.com/TeamPorcupine/ProjectPorcupine/pull/337)|✓|
 
 #Using the Localization System
 There are 2 ways to use the localization system:
