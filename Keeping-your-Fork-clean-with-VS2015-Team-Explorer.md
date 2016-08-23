@@ -15,13 +15,12 @@ Select master branch. Clean your fork by resetting to unchanged state and push i
 
 Now to update fork cleanly using Team Explorer:
 
-1. In remotes/TeamPorcupine/master select `fetch` by selecting it from right click menu.
-2. In local TeamPorcupine folder switch(checkout) master branch, tracking `TeamPorcupine/master`, and select `pull`
-3. Now switch to local master, tracking `origin/master`, and make a remote merge from `TeamPorcupine/master`.
+* In local TeamPorcupine folder switch(checkout) master branch, tracking `TeamPorcupine/master`, and select `pull`
+* Now switch to local master, tracking `origin/master`, and make a remote merge from `TeamPorcupine/master`.
 
 ![](http://i.imgur.com/98bQi5s.png)
 
-Then Sync it.
+* Then Sync it.
 
 ![](http://i.imgur.com/uk3h7Sw.png)
 
