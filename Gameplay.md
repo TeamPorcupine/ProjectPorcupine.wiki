@@ -1,10 +1,14 @@
 ## **GOALS**
-* Everything is constructed by a character (no magical floor) [COMPLETE]
-* An enclosed with an atmosphere is required for normal functioning of most things
-* Characters can go through an airlock to access outside areas (for construction new rooms) [COMPLETE]
-* Game starts with a bare minimum construction (One small room and airlock?) and some materials [COMPLETE]
-* System for generating, maintain and requiring an atmosphere(For now just oxygen)
-* Clothes inside the station and spacesuit outside.
+
+
+Idea | Status
+----|-----|
+Everything is constructed by a character (no magical floor) | COMPLETE ✓ |
+An enclosed with an atmosphere is required for normal functioning of most things |X|
+Characters can go through an airlock to access outside areas (for construction new rooms) | COMPLETE ✓| 
+Game starts with a bare minimum construction (One small room and airlock?) and some materials | COMPLETE ✓|
+System for generating, maintain and requiring an atmosphere(For now just oxygen) | X|
+Clothes inside the station and spacesuit outside. |X|
 
 _Threats_
 * Enemies (Pirates, Aliens, Hostile governments, zombies, etc)
