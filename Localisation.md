@@ -3,18 +3,18 @@
 For helping translator, here is a list of current translation with PR number so we can see if they are up to date.
 
 
-Language | Human Translated |  Translated by robot| PR number| Acceptation
+Language | Human Translated |  Translated by Robot| PR Number| Acceptation
 ------------ | ------------- |------------- |------------- |------|
-English | X | | #[239](https://github.com/TeamPorcupine/ProjectPorcupine/pull/239)| ✓ |
-German | X | | #146 | ✓ |
-Spanish | X | | #166 | ✓ |
-Italian | X | | #233 | ✓ |
-Kurdish | X | | #241 |✓ |
-Finnish | X | | #183 |✓ |
-French | X | | #262 |✓ |
-Polish | X | | #288 |✓ |
-Swedish | X | | #198 |✓ |
-European Portuguese | X | | #196 |X |
+English | X | | [#239](https://github.com/TeamPorcupine/ProjectPorcupine/pull/239)| ✓ |
+German | X | |[#146] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/146)| ✓ |
+Spanish | X | | [#166](https://github.com/TeamPorcupine/ProjectPorcupine/pull/166) | ✓ |
+Italian | X | | [#233] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/233) | ✓ |
+Kurdish | X | | [#241] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/241) |✓ |
+Finnish | X | | [#183] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/183) |✓ |
+French | X | | [#262] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/262) |✓ |
+Polish | X | | [#288](https://github.com/TeamPorcupine/ProjectPorcupine/pull/288) |✓ |
+Swedish | X | | [#198] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/198)|✓ |
+European Portuguese | X | | [#196] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/196) |X |
 Czech | X | | #179 |✓ |
 Afrikaans | | X | #285 |✓ |
 Arabic | | X | #285 |✓ |
