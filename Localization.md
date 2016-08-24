@@ -14,7 +14,7 @@ Finnish | X | | [#183] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1
 French | X | | [#262] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/262) |✓ |
 Polish | X | | [#288](https://github.com/TeamPorcupine/ProjectPorcupine/pull/288) |✓ |
 Swedish | X | | [#198] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/198)|✓ |
-European Portuguese | X | | [#196] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/196) |❎ |
+European Portuguese | X | | [#196] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/196) |✓ |
 Czech | X | | [#179] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/179) |✓ |
 Afrikaans | | X |[#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Arabic | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
