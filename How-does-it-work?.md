@@ -8,6 +8,35 @@ See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 
 ## Temperature
 
+### Mod level
+
+The functions:
+
+`void SetTemperature(int x, int y, float temp)`
+`void ChangeTemperature(int x, int y, float incr)`
+`float GetThermalDiffusivity(int x, int y)`
+`void SetThermalDiffusivity(int x, int y, float coeff)`
+`void ChangeThermalDiffusivity(int x, int y, float incr)`
+
+are exposed to LUA. They should be used to change the temperature and the thermal diffusivity of the objects.
+ - The "temperature" is in K, ranges from 0 (the empty space) to Infinity.
+ - The "thermal diffusivity" represents how "heat" "travels" trough the object. The value must be between 0 (no heat exchange) to 1 (maximum flow rate).
+
+In Xml, one can set the "thermal diffusivity" of an object. By default it is 1 (air, non blocking object). But it is likely for walls to have a value very close to zero (but not zero: they may leak a bit of heat).
+
+To set the thermal diffusivity you can specify the Xml parameter in "Furniture.xml":
+
+`         <Params>`
+`           <Param name="thermal_diffusivity" value="0.0" />`
+`         </Params>`
+
+TODO:
+ - register sinks and sources (via LUA or C#)
+ - an "OnTemperatureUpdate" event for temperature changes (cf. )
+
+### Dev level
+
+Temperature is mainly implemented in the standalone "Temperature" class. It is stored as an array of floats.
 
 ##[Localization](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Localization#using-the-localization-system)
 
