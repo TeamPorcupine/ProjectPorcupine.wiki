@@ -76,3 +76,34 @@ You can edit the method:
 
 Just add a new enum to OverlayDescriptor.ColorMap, and fill the switch() conditional. THe function returns an array of Colors (Color32) of size "size" with alpha channel "alpha".
 TODO
+
+
+***
+
+
+## Adding UI Dialog Box
+### How To make a new Dialog Box
+
+* Make a empty scene.
+* Make your dialog box in here then save the prefab to the Resource Folder.
+* Delete the new scene you made.
+* Open the DialogBoxManager and copy a box of code that made and input your new info there.
+
+### How to open your dialog box (from a button)
+
+* Put a script on your dialog box the derived from DialogBox.
+* Get a reference to DialogBoxManager.
+* Call that with get component your reference name for DialogBoxManager. 
+* Then the reference your script name with "." showdialog.
+* Done.
+
+***
+
+## Adding UI Buttons (Temporary)
+https://github.com/TeamPorcupine/ProjectPorcupine/pull/707 - Is a PR to do the same with menu as we did with dialog boxes.
+
+### How To make a new Button on a panel.
+
+* Make a prefab of the button
+* Save it in the resource folder
+* Now in the MenuController script instantiate the button and make the bottom menu the parent.
