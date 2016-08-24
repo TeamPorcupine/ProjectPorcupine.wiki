@@ -12,7 +12,7 @@ See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 
 ## Overlay (@FilippoLeon)
 
-An Overlay is a color map assigning to each tile a color, representing a value (oxygen level, temperature, room, etc.) Overlays can be managed via LUA and xml.
+An Overlay is a color map assigning to each tile a color, representing a value (oxygen level, temperature, room, etc.) Overlays can be managed via LUA and xml. This is done via a "color map" that assign to each value in an interval (say btw. 0 and 255) to a color. Temperature, for instance, can go from blue (cold, value 0) to red (hot, value 1000). This is a "Jet" map. The coloring of each individual room is best done with a "Random" coloring.
 
 ### Modder level
 
@@ -37,5 +37,10 @@ TODO:
  - add more colors
 
 ### Dev level 
+
+You can edit the method:
+
+`    public static Color32[] ColorMap(OverlayDescriptor.ColorMap colorMap,`
+`                                     int size = 256, byte alpha = 128)`
 
 TODO
