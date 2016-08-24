@@ -9,6 +9,8 @@ See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 ## Temperature
 
 
+##[Localization](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Localization#using-the-localization-system)
+
 
 ## Overlay (@FilippoLeon)
 
