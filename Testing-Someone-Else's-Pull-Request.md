@@ -8,6 +8,6 @@ This tutorial will show you how to checkout a pull request on your own computer.
 
 3. get a copy of the PR by typing `git fetch upstream pull/<id>/head:<branch>`. In this example you would type `git fetch upstream pull/123/head:branch-name`
 
-4. Now that you have a copy of the branch, switch to it using `git checkout branch-name'. Your directory will now be an exact copy of the PR. Be sure to tell the author about any bugs or suggestions, as you cannot add your own changes to a pull request directly.
+4. Now that you have a copy of the branch, switch to it using `git checkout branch-name`. Your directory will now be an exact copy of the PR. Be sure to tell the author about any bugs or suggestions, as you cannot add your own changes to a pull request directly.
 
 5. When you are done checking out their work, use `git checkout master` to return to your local version of Project Porcupine
