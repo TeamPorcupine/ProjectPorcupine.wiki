@@ -45,4 +45,5 @@ You can edit the method:
 `    public static Color32[] ColorMap(OverlayDescriptor.ColorMap colorMap,`
 `                                     int size = 256, byte alpha = 128)`
 
+Just add a new enum to OverlayDescriptor.ColorMap, and fill the switch() conditional. THe function returns an array of Colors (Color32) of size "size" with alpha channel "alpha".
 TODO
