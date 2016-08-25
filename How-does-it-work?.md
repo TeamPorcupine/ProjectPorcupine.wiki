@@ -12,11 +12,13 @@ See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 
 The functions:
 
-`void SetTemperature(int x, int y, float temp)`
-`void ChangeTemperature(int x, int y, float incr)`
-`float GetThermalDiffusivity(int x, int y)`
-`void SetThermalDiffusivity(int x, int y, float coeff)`
-`void ChangeThermalDiffusivity(int x, int y, float incr)`
+```
+void SetTemperature(int x, int y, float temp)
+void ChangeTemperature(int x, int y, float incr)
+float GetThermalDiffusivity(int x, int y)
+void SetThermalDiffusivity(int x, int y, float coeff)
+void ChangeThermalDiffusivity(int x, int y, float incr)
+```
 
 are exposed to LUA. They should be used to change the temperature and the thermal diffusivity of the objects.
  - The "temperature" is in K, ranges from 0 (the empty space) to Infinity.
