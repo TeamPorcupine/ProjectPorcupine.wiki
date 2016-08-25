@@ -26,15 +26,15 @@ Chinese Traditional | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcu
 Cantonese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Croatian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Czech | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
-Danish | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Danish | X | | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Dutch | X | | [#398](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
-Estonian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓|
+Estonian | X | | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓|
 Greek | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Haitian Creole | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Hebrew | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)|✓ |
 Hindi | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Hmong Daw | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
-Hungarian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
+Hungarian | X | | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285) |✓ |
 Indonesian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
 Japanese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
 Kiswahili | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
@@ -44,7 +44,7 @@ Lithuanian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull
 Malay | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓|
 Maltese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)|✓ |
 Yucatec Maya | | X |[#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
-Norwegian Bokmål | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
+Norwegian Bokmål | X | | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
 Querétaro Otomi | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
 Persian | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
 Portuguese | | X | [#285](https://github.com/TeamPorcupine/ProjectPorcupine/pull/285)| ✓ |
