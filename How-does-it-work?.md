@@ -78,6 +78,64 @@ Just add a new enum to OverlayDescriptor.ColorMap, and fill the switch() conditi
 TODO
 
 
+## Parameters (@koosemose)
+
+Parameters are an object used to store arbitrary data for an object, typically read from xml. Presently used for furniture. It can also be used for data unique to an instance of an object in Lua.
+### Modder Level
+
+Parameters are defined in XML, wrapped in a `<Params>` tag. A Parameter can either be a self-closing `<Param />`tag, representing a singular value, or an opening and closing `<Param></Param>` tag pair, enclosing other Param tags, creating a nested data structure useful for grouping related data. All Param tags must have a name, and optionally a value. Most commonly you will want a stand-alone tag to have a value, and an enclosing tag pair to have no value.
+
+An example Params structure excerpted from Furniture.xml:
+```
+        <Params>
+            <!-- <Param name="gas_name" value="O2" /> -->
+            <Param name="gas_limit" value="0.2" />
+            <Param name="gas_per_second" value="0.16" />
+            <Param name="gas_gen">
+                <Param name="O2">
+                    <Param name="gas_limit" value="0.2" />
+                </Param>
+                <Param name="N2">
+                    <Param name="gas_limit" value="0.8" />
+                </Param>
+            </Param>
+        </Params>
+```
+
+In Lua this will be accessible through your object's Parameters property. So with the previous example structure, if you have the furniture as furn, gas_per_second Parameter would be accessed as furn.Parameters["gas_per_second"], and the gas_limit for O2 would be furn.Parameters["gas_gen"]["O2"]["gas_limit"].
+
+Available functions:
+ToFloat();
+Returns the value of the Parameter as a float. Returns 0 if value is unset or is set as a non-number
+
+ToFloat(float)
+Returns the value of the Parameter as a float or returns the passed value if the value hasn't been explicitly set through a Set function, XML, or the Change function.
+
+ToString();
+Returns the value of the Parameter as a string.
+
+ToString();
+Returns the value of the Parameter as a string or returns the passed value if the value hasn't been explicitly set through a Set function, XML, or the Change function.
+
+ChangeFloatValue(float);
+Increases the value by the given amount. A negative passes will decrease the value appropriately. If the value hasn't been set or can't be treated as a float, it will be set to the passed value.
+
+SetValue(string);
+SetValue(float);
+Sets the value to the argument.
+
+ContainsKey(string);
+Returns true if the Parameter contains the key.
+
+HasContents();
+Returns true if any other Parameters have been added to the Parameter.
+
+AddParameter(Parameter);
+Adds the passed parameter with a key matching the parameter's name;
+
+## Dev Level
+
+In addition to the functions exposed to Lua Parameter has a WriteXml function to write the Parameters to a save file, and a ReadXml to read from save file or a data file. The ReadXml function, when passed the reader will return a Parameter object which will contain all Parameters defined for the object. The returned object should be stored and be accessible through a property called Parameters, to ensure all objects parameters can be access the same way. To match the current implementation in furniture, when loading from data files ReadXml should be called when the Params element is encountered, when reading from save file, it should be called when the Param tag is encountered (this will likely change in the future).
 ***
 
 
