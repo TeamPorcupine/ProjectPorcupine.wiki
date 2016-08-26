@@ -44,7 +44,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/JobQueue.cs
  - [ ] /Assets/Scripts/Models/Need.cs
  - [ ] /Assets/Scripts/Models/NeedActions.cs
- - [ ] /Assets/Scripts/Models/Parameter.cs
+ - [x] /Assets/Scripts/Models/Parameter.cs
  - [ ] /Assets/Scripts/Models/PowerSystem/LivePowerSystem.cs
  - [ ] /Assets/Scripts/Models/PowerSystem/PowerGrid.cs
  - [ ] /Assets/Scripts/Models/PowerSystem/PowerRelated.cs
