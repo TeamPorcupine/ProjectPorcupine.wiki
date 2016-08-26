@@ -1,3 +1,5 @@
+> _"Dem apples are.... apples"_ - WardBenjamin
+
 ## **GOALS**
 
 
