@@ -6,7 +6,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Controllers/BuildModeController.cs
  - [ ] /Assets/Scripts/Controllers/CameraController.cs
  - [x] /Assets/Scripts/Controllers/CharacterSpriteController.cs
- - [ ] /Assets/Scripts/Controllers/FurnitureSpriteController.cs
+ - [x] /Assets/Scripts/Controllers/FurnitureSpriteController.cs
  - [ ] /Assets/Scripts/Controllers/GameEventManager.cs
  - [ ] /Assets/Scripts/Controllers/InventorySpriteController.cs
  - [x] /Assets/Scripts/Controllers/JobSpriteController.cs
