@@ -1,8 +1,8 @@
 Claim your files here:
 
- - [ ] /Assets/Editor/LivePowerSystemTest.cs
- - [ ] /Assets/Editor/ParametersEditorTest.cs
- - [ ] /Assets/Editor/PowerGridTest.cs
+ - [x] /Assets/Editor/LivePowerSystemTest.cs
+ - [x] /Assets/Editor/ParametersEditorTest.cs
+ - [x] /Assets/Editor/PowerGridTest.cs
  - [x] /Assets/Scripts/Controllers/BuildModeController.cs
  - [x] /Assets/Scripts/Controllers/CameraController.cs
  - [x] /Assets/Scripts/Controllers/CharacterSpriteController.cs
