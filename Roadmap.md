@@ -15,5 +15,12 @@
 
 > We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).  
 
-### Character
+### Character  
+* Health System - _@FilippLeon, @gunthergun, @BeefEX_  
+
+> Working on introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreciated.  
+
 ### Gameplay 
+* Trading System - _@sboigelot (anyone feel welcome to join)_  
+
+> Working on a rimworld-like trading system: build a landing pad ([#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428), [#627](https://github.com/TeamPorcupine/ProjectPorcupine/pull/627)), trade ship comes and land (TODO), right click on a trade ship to issue a trade job ([#658](https://github.com/TeamPorcupine/ProjectPorcupine/pull/658)) and it open the trade interface ([#386](https://github.com/TeamPorcupine/ProjectPorcupine/pull/386)). The traders are random variation on trader prototypes ([#625](https://github.com/TeamPorcupine/ProjectPorcupine/pull/625)) defined in xml.
