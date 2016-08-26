@@ -66,7 +66,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/WorldGenerator.cs
  - [x] /Assets/Scripts/Pathfinding/Path_AStar.cs
  - [x] /Assets/Scripts/Pathfinding/Path_Edge.cs
- - [ ] /Assets/Scripts/Pathfinding/Path_Node.cs
+ - [x] /Assets/Scripts/Pathfinding/Path_Node.cs
  - [ ] /Assets/Scripts/Pathfinding/Path_TileGraph.cs
  - [ ] /Assets/Scripts/Pathfinding/PathfindingPriorityQueue.cs
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenu.cs
