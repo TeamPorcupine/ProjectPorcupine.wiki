@@ -20,6 +20,7 @@ Don't worry! There's plenty of other jobs to do, such as:
  - Maintaining the wiki
  - Reporting Bugs
  - Fixing text files
+ - Sound and Music
 And so on
  - Writing flavour text
 
