@@ -98,7 +98,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
  - [ ] /Assets/Scripts/UI/Overlay/OverlayMap.cs
  - [ ] /Assets/Scripts/UI/SelectionInfoTextField.cs
- - [ ] /Assets/Scripts/UI/UIMenuController.cs
+ - [x] /Assets/Scripts/UI/UIMenuController.cs
  - [x] /Assets/Scripts/Utilities/DuplicateKeyComparer.cs
  - [x] /Assets/Scripts/Utilities/LuaUtilities.cs
  - [x] /Assets/Scripts/Utilities/MathUtilities.cs
