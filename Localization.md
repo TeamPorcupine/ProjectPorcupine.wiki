@@ -1,3 +1,5 @@
+> _"String.Empty good. Me like. Go do."_ - Quill18
+
 #Localization
 
 For helping translator, here is a list of current translation with PR number so we can see if they are up to date.
