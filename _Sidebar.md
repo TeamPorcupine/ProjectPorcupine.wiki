@@ -3,7 +3,8 @@
 * [Features](Features)  
 * [Roadmap](Roadmap)  
 * [Systems](Systems)  
-* [Gameplay](Gameplay)
+* [Gameplay](Gameplay)  
+* [Frequently Asked Questions](FAQ)
 
 ## For the Contributors
 * [Git Problems and Fixes](Git-Problems-and-Fixes)  
