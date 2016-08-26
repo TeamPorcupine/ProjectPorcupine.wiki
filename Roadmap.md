@@ -2,7 +2,7 @@
 
 # Miscellaneous
 ### UI
-* **Code driven UI** - _@TheAkashicTraveller_
+* **Code driven UI** - _@TheAkashicTraveller_  
 ### Furniture and Inventory
 ### Character
 ### Gameplay 
