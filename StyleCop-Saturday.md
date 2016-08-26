@@ -91,7 +91,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/UI/InGameUI/MenuController.cs
  - [x] /Assets/Scripts/UI/LanguageDropdownUpdater.cs
  - [x] /Assets/Scripts/UI/MouseCursor.cs
- - [ ] /Assets/Scripts/UI/MouseOverFurnitureTypeText.cs
+ - [x] /Assets/Scripts/UI/MouseOverFurnitureTypeText.cs
  - [ ] /Assets/Scripts/UI/MouseOverRoomDetails.cs
  - [ ] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
  - [ ] /Assets/Scripts/UI/MouseOverTileTypeText.cs
