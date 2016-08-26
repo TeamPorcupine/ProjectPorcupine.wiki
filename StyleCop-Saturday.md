@@ -68,7 +68,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Pathfinding/Path_Edge.cs
  - [ ] /Assets/Scripts/Pathfinding/Path_Node.cs
  - [ ] /Assets/Scripts/Pathfinding/Path_TileGraph.cs
- - [x] /Assets/Scripts/Pathfinding/PathfindingPriorityQueue.cs
+ - [ ] /Assets/Scripts/Pathfinding/PathfindingPriorityQueue.cs
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenu.cs
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenuItem.cs
  - [x] /Assets/Scripts/UI/CursorInfoDisplay.cs
@@ -92,7 +92,7 @@ Claim your files here:
  - [x] /Assets/Scripts/UI/LanguageDropdownUpdater.cs
  - [x] /Assets/Scripts/UI/MouseCursor.cs
  - [x] /Assets/Scripts/UI/MouseOverFurnitureTypeText.cs
- - [ ] /Assets/Scripts/UI/MouseOverRoomDetails.cs
+ - [x] /Assets/Scripts/UI/MouseOverRoomDetails.cs
  - [ ] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
  - [ ] /Assets/Scripts/UI/MouseOverTileTypeText.cs
  - [ ] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
