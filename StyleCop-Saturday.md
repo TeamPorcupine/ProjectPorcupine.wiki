@@ -1,0 +1,110 @@
+Claim your files here:
+
+ - [ ] /Assets/Editor/LivePowerSystemTest.cs
+ - [ ] /Assets/Editor/ParametersEditorTest.cs
+ - [ ] /Assets/Editor/PowerGridTest.cs
+ - [x] /Assets/Scripts/Controllers/BuildModeController.cs
+ - [ ] /Assets/Scripts/Controllers/CameraController.cs
+ - [x] /Assets/Scripts/Controllers/CharacterSpriteController.cs
+ - [ ] /Assets/Scripts/Controllers/FurnitureSpriteController.cs
+ - [ ] /Assets/Scripts/Controllers/GameEventManager.cs
+ - [ ] /Assets/Scripts/Controllers/InventorySpriteController.cs
+ - [ ] /Assets/Scripts/Controllers/JobSpriteController.cs
+ - [ ] /Assets/Scripts/Controllers/KeyboardController.cs
+ - [ ] /Assets/Scripts/Controllers/ModsManager.cs
+ - [x] /Assets/Scripts/Controllers/MouseController.cs
+ - [ ] /Assets/Scripts/Controllers/QuestController.cs
+ - [ ] /Assets/Scripts/Controllers/SelectionInfo.cs
+ - [ ] /Assets/Scripts/Controllers/SoundController.cs
+ - [ ] /Assets/Scripts/Controllers/SpawnInventoryController.cs
+ - [ ] /Assets/Scripts/Controllers/SpriteManager.cs
+ - [ ] /Assets/Scripts/Controllers/TileSpriteController.cs
+ - [ ] /Assets/Scripts/Controllers/UIController.cs
+ - [x] /Assets/Scripts/Controllers/WorldController.cs
+ - [x] /Assets/Scripts/Localization/LocalizationDownloader.cs
+ - [ ] /Assets/Scripts/Localization/LocalizationLoader.cs
+ - [ ] /Assets/Scripts/Localization/LocalizationTable.cs
+ - [ ] /Assets/Scripts/Localization/TextLocalizer.cs
+ - [x] /Assets/Scripts/Models/Character.cs
+ - [x] /Assets/Scripts/Models/CharacterAnimation.cs
+ - [ ] /Assets/Scripts/Models/ContextMenu/ContextMenuAction.cs
+ - [ ] /Assets/Scripts/Models/ContextMenu/ContextMenuLuaAction.cs
+ - [ ] /Assets/Scripts/Models/ContextMenu/IContextActionProvider.cs
+ - [ ] /Assets/Scripts/Models/EventAction.cs
+ - [ ] /Assets/Scripts/Models/Furniture.cs
+ - [x] /Assets/Scripts/Models/FurnitureActions.cs
+ - [ ] /Assets/Scripts/Models/GameEvent.cs
+ - [x] /Assets/Scripts/Models/GameEventActions.cs
+ - [ ] /Assets/Scripts/Models/Inventory.cs
+ - [ ] /Assets/Scripts/Models/InventoryCommon.cs
+ - [ ] /Assets/Scripts/Models/InventoryManager.cs
+ - [ ] /Assets/Scripts/Models/IPowerRelated.cs
+ - [ ] /Assets/Scripts/Models/ISelectable.cs
+ - [ ] /Assets/Scripts/Models/Job.cs
+ - [ ] /Assets/Scripts/Models/JobQueue.cs
+ - [ ] /Assets/Scripts/Models/Need.cs
+ - [ ] /Assets/Scripts/Models/NeedActions.cs
+ - [ ] /Assets/Scripts/Models/Parameter.cs
+ - [ ] /Assets/Scripts/Models/PowerSystem/LivePowerSystem.cs
+ - [ ] /Assets/Scripts/Models/PowerSystem/PowerGrid.cs
+ - [ ] /Assets/Scripts/Models/PowerSystem/PowerRelated.cs
+ - [ ] /Assets/Scripts/Models/PowerSystem.cs
+ - [ ] /Assets/Scripts/Models/Quest/Quest.cs
+ - [ ] /Assets/Scripts/Models/Quest/QuestGoal.cs
+ - [ ] /Assets/Scripts/Models/Quest/QuestReward.cs
+ - [ ] /Assets/Scripts/Models/QuestActions.cs
+ - [ ] /Assets/Scripts/Models/Room.cs
+ - [ ] /Assets/Scripts/Models/Temperature.cs
+ - [x] /Assets/Scripts/Models/Tile.cs
+ - [ ] /Assets/Scripts/Models/TileType.cs
+ - [ ] /Assets/Scripts/Models/Trade/Trade.cs
+ - [ ] /Assets/Scripts/Models/Trade/TradeItem.cs
+ - [ ] /Assets/Scripts/Models/Trade/Trader.cs
+ - [ ] /Assets/Scripts/Models/Trade/TraderPotentialInventory.cs
+ - [ ] /Assets/Scripts/Models/Trade/TraderPrototype.cs
+ - [x] /Assets/Scripts/Models/World.cs
+ - [ ] /Assets/Scripts/Models/WorldGenerator.cs
+ - [ ] /Assets/Scripts/Pathfinding/Path_AStar.cs
+ - [ ] /Assets/Scripts/Pathfinding/Path_Edge.cs
+ - [ ] /Assets/Scripts/Pathfinding/Path_Node.cs
+ - [ ] /Assets/Scripts/Pathfinding/Path_TileGraph.cs
+ - [ ] /Assets/Scripts/Pathfinding/PathfindingPriorityQueue.cs
+ - [x] /Assets/Scripts/UI/ContextMenu/ContextMenu.cs
+ - [x] /Assets/Scripts/UI/ContextMenu/ContextMenuItem.cs
+ - [x] /Assets/Scripts/UI/CursorInfoDisplay.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/DialogBox.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/DialogBoxManager.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadGame.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadSaveGame.cs
+ - [x] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxSaveGame.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Options/DialogBoxOptions.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Quest/DialogBoxQuestItem.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Quest/DialogBoxQuests.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Quest/MainScreenQuestList.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Settings/DialogBoxSettings.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Trade/DialogBoxTrade.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/Trade/DialogBoxTradeItem.cs
+ - [ ] /Assets/Scripts/UI/DialogBox/YesNo/DialogBoxAreYouSure.cs
+ - [ ] /Assets/Scripts/UI/FurnitureBuildMenu.cs
+ - [ ] /Assets/Scripts/UI/InGameUI/ConstructionMenu.cs
+ - [ ] /Assets/Scripts/UI/InGameUI/FloorMenu.cs
+ - [ ] /Assets/Scripts/UI/InGameUI/MenuController.cs
+ - [ ] /Assets/Scripts/UI/LanguageDropdownUpdater.cs
+ - [ ] /Assets/Scripts/UI/MouseCursor.cs
+ - [ ] /Assets/Scripts/UI/MouseOverFurnitureTypeText.cs
+ - [ ] /Assets/Scripts/UI/MouseOverRoomDetails.cs
+ - [ ] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
+ - [ ] /Assets/Scripts/UI/MouseOverTileTypeText.cs
+ - [ ] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
+ - [ ] /Assets/Scripts/UI/Overlay/OverlayMap.cs
+ - [ ] /Assets/Scripts/UI/SelectionInfoTextField.cs
+ - [ ] /Assets/Scripts/UI/UIMenuController.cs
+ - [x] /Assets/Scripts/Utilities/DuplicateKeyComparer.cs
+ - [ ] /Assets/Scripts/Utilities/LuaUtilities.cs
+ - [ ] /Assets/Scripts/Utilities/MathUtilities.cs
+ - [ ] /Assets/Scripts/Utilities/ModUtils.cs
+ - [ ] /Assets/Scripts/Utilities/SetSortingLayer.cs
+ - [ ] /Assets/Scripts/Utilities/Settings.cs
+ - [ ] /Assets/Scripts/Utilities/SimplePool.cs
+ - [ ] /Assets/Scripts/Utilities/TextScaling.cs
+ - [ ] /Assets/Scripts/Utilities/VisualPath.cs
