@@ -1,5 +1,5 @@
 ## The Game:
-* [The Game](Project-Porcupine---The-Game)  
+* [Home](Home)  
 * [Features](Features)  
 * [Roadmap](Roadmap)  
     * [Milestone 0.1](Milestone-0.1)
