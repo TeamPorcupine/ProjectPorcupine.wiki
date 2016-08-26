@@ -67,7 +67,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Pathfinding/Path_AStar.cs
  - [x] /Assets/Scripts/Pathfinding/Path_Edge.cs
  - [x] /Assets/Scripts/Pathfinding/Path_Node.cs
- - [ ] /Assets/Scripts/Pathfinding/Path_TileGraph.cs
+ - [x] /Assets/Scripts/Pathfinding/Path_TileGraph.cs
  - [ ] /Assets/Scripts/Pathfinding/PathfindingPriorityQueue.cs
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenu.cs
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenuItem.cs
