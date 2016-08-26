@@ -9,6 +9,8 @@
 * [Git Problems and Fixes](Git-Problems-and-Fixes)  
 * [Art](Art)  
 * [How Does it Work](How-does-it-work%3F)  
-* [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)
+* [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)  
+* [Localization}(Localization)  
+*
 
 
