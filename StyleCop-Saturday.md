@@ -105,6 +105,6 @@ Claim your files here:
  - [x] /Assets/Scripts/Utilities/ModUtils.cs
  - [x] /Assets/Scripts/Utilities/SetSortingLayer.cs
  - [x] /Assets/Scripts/Utilities/Settings.cs
- - [ ] /Assets/Scripts/Utilities/SimplePool.cs
+ - [x] /Assets/Scripts/Utilities/SimplePool.cs
  - [x] /Assets/Scripts/Utilities/TextScaling.cs
  - [x] /Assets/Scripts/Utilities/VisualPath.cs
