@@ -103,7 +103,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Utilities/LuaUtilities.cs
  - [x] /Assets/Scripts/Utilities/MathUtilities.cs
  - [x] /Assets/Scripts/Utilities/ModUtils.cs
- - [ ] /Assets/Scripts/Utilities/SetSortingLayer.cs
+ - [x] /Assets/Scripts/Utilities/SetSortingLayer.cs
  - [x] /Assets/Scripts/Utilities/Settings.cs
  - [ ] /Assets/Scripts/Utilities/SimplePool.cs
  - [x] /Assets/Scripts/Utilities/TextScaling.cs
