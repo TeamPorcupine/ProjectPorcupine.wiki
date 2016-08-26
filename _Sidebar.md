@@ -14,6 +14,7 @@
 * [Localization](Localization)  
 * [StyleCop](StyleCop)
 * [How to Test a Pull Request](How-to-Test-a-Pull-Request)  
-* [Ideas](Ideas)
+* [Ideas](Ideas)  
+* [Standards and Conventions](Standards-and-Conventions)
 
 
