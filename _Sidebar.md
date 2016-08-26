@@ -13,6 +13,7 @@
 * [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)  
 * [Localization](Localization)  
 * [StyleCop](StyleCop)
-* [How to Test a Pull Request](How-to-Test-a-Pull-Request)
+* [How to Test a Pull Request](How-to-Test-a-Pull-Request)  
+* [Ideas](Ideas)
 
 
