@@ -2,7 +2,7 @@
 * [The Game](Project-Porcupine---The-Game)  
 * [Features](Features)  
 * [Roadmap](Roadmap)  
-    * [Milestone-0.1](Milestone-0.1)
+    * [Milestone 0.1](Milestone-0.1)
 * [Systems](Systems)  
 * [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
