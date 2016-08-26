@@ -8,7 +8,9 @@
 
 * UI Sprites loaded from the StreamingAssets folder + Tooltip
 
-> Moved the UI sprites out of the Unity asset bundle and made them be loaded from the StreamingAssets folder. Also added a nice Tooltip for the buttons (As stated in https://github.com/TeamPorcupine/ProjectPorcupine/issues/212) Hopefully this shouldn't conflict that much with TheAkashicTraveller's work
+> Moved the UI sprites out of the Unity asset bundle and made them be loaded from the StreamingAssets folder. Also added a nice Tooltip for the buttons (As stated in https://github.com/TeamPorcupine/ProjectPorcupine/issues/212) Hopefully this shouldn't conflict that much with TheAkashicTraveller's work  
+
+* Progress bar in the information window when clicking on characters and machinery.
 
 ### Furniture and Inventory  
 * Naming standards - _@racerand, @svmnotn_  
