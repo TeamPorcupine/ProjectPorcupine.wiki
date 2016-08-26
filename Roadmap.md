@@ -13,7 +13,7 @@
 ### Furniture and Inventory  
 * Naming standards - _@racerand, @svmnotn_  
 
-> We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in #505.  
+> We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).  
 
 ### Character
 ### Gameplay 
