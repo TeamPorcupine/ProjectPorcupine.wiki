@@ -21,8 +21,8 @@ Don't worry! There's plenty of other jobs to do, such as:
  - Reporting Bugs
  - Fixing text files
  - Sound and Music
-And so on
  - Writing flavour text
+ - And so on...
 
 And of course it's never too late to learn Unity and C#,
 
