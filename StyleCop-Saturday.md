@@ -102,7 +102,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Utilities/DuplicateKeyComparer.cs
  - [x] /Assets/Scripts/Utilities/LuaUtilities.cs
  - [x] /Assets/Scripts/Utilities/MathUtilities.cs
- - [ ] /Assets/Scripts/Utilities/ModUtils.cs
+ - [x] /Assets/Scripts/Utilities/ModUtils.cs
  - [ ] /Assets/Scripts/Utilities/SetSortingLayer.cs
  - [x] /Assets/Scripts/Utilities/Settings.cs
  - [ ] /Assets/Scripts/Utilities/SimplePool.cs
