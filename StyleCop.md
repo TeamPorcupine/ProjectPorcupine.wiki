@@ -1,3 +1,4 @@
+> "You **Agree** with StyleCop?" - Mizipzor
 
 [StyleCop](https://stylecop.codeplex.com/) analyzes C# source code to enforce a set of style and consistency rules. It has many benefits.
 
