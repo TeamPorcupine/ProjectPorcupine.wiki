@@ -9,7 +9,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Controllers/FurnitureSpriteController.cs
  - [ ] /Assets/Scripts/Controllers/GameEventManager.cs
  - [ ] /Assets/Scripts/Controllers/InventorySpriteController.cs
- - [ ] /Assets/Scripts/Controllers/JobSpriteController.cs
+ - [x] /Assets/Scripts/Controllers/JobSpriteController.cs
  - [x] /Assets/Scripts/Controllers/KeyboardController.cs
  - [ ] /Assets/Scripts/Controllers/ModsManager.cs
  - [x] /Assets/Scripts/Controllers/MouseController.cs
