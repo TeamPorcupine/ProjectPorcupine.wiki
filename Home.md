@@ -1,6 +1,13 @@
-Welcome to the ProjectPorcupine wiki!
+## The Game:
+* [The Game](Project-Porcupine---The-Game)  
+* [Features](Features)  
+* [Roadmap](Roadmap)  
+* [Systems](Systems)  
+* [Gameplay](Gameplay)
 
-These pages are publicly editable.
-
-# What is Project Porcupine
-Project Porcupine is an open source base-building game by quill18, a popular strategy YouTuber. See the [README](https://github.com/TeamPorcupine/ProjectPorcupine/blob/master/README.md) for more information.
+## For the Contributors
+* [Git Problems and Fixes](Git-Problems-and-Fixes)  
+* [Art](Art)  
+* [How Does it Work](How-does-it-work%3F)  
+* [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)  
+* [Localization](Localization)  
