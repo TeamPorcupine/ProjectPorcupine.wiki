@@ -100,8 +100,8 @@ Claim your files here:
  - [ ] /Assets/Scripts/UI/SelectionInfoTextField.cs
  - [ ] /Assets/Scripts/UI/UIMenuController.cs
  - [x] /Assets/Scripts/Utilities/DuplicateKeyComparer.cs
- - [ ] /Assets/Scripts/Utilities/LuaUtilities.cs
- - [ ] /Assets/Scripts/Utilities/MathUtilities.cs
+ - [x] /Assets/Scripts/Utilities/LuaUtilities.cs
+ - [x] /Assets/Scripts/Utilities/MathUtilities.cs
  - [ ] /Assets/Scripts/Utilities/ModUtils.cs
  - [ ] /Assets/Scripts/Utilities/SetSortingLayer.cs
  - [ ] /Assets/Scripts/Utilities/Settings.cs
