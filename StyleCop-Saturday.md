@@ -107,4 +107,4 @@ Claim your files here:
  - [x] /Assets/Scripts/Utilities/Settings.cs
  - [ ] /Assets/Scripts/Utilities/SimplePool.cs
  - [ ] /Assets/Scripts/Utilities/TextScaling.cs
- - [ ] /Assets/Scripts/Utilities/VisualPath.cs
+ - [x] /Assets/Scripts/Utilities/VisualPath.cs
