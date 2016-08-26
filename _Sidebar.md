@@ -6,6 +6,8 @@
 * [Gameplay](Gameplay)
 
 ## For the Contributors
-[Git Problems and Fixes](Git-Problems-and-Fixes)  
-[Art](Art)  
+* [Git Problems and Fixes](Git-Problems-and-Fixes)  
+* [Art](Art)  
+* [How Does it Work](How-does-it-work%3F)
+
 
