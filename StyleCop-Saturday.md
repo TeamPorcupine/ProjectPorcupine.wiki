@@ -93,8 +93,8 @@ Claim your files here:
  - [x] /Assets/Scripts/UI/MouseCursor.cs
  - [x] /Assets/Scripts/UI/MouseOverFurnitureTypeText.cs
  - [x] /Assets/Scripts/UI/MouseOverRoomDetails.cs
- - [ ] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
- - [ ] /Assets/Scripts/UI/MouseOverTileTypeText.cs
+ - [x] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
+ - [x] /Assets/Scripts/UI/MouseOverTileTypeText.cs
  - [ ] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
  - [ ] /Assets/Scripts/UI/Overlay/OverlayMap.cs
  - [ ] /Assets/Scripts/UI/SelectionInfoTextField.cs
