@@ -10,6 +10,10 @@
 
 > Moved the UI sprites out of the Unity asset bundle and made them be loaded from the StreamingAssets folder. Also added a nice Tooltip for the buttons (As stated in https://github.com/TeamPorcupine/ProjectPorcupine/issues/212) Hopefully this shouldn't conflict that much with TheAkashicTraveller's work
 
-### Furniture and Inventory
+### Furniture and Inventory  
+* Naming standards - _@racerand, @svmnotn_  
+
+> We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in #505.  
+
 ### Character
 ### Gameplay 
