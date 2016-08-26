@@ -49,10 +49,10 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/PowerSystem/PowerGrid.cs
  - [ ] /Assets/Scripts/Models/PowerSystem/PowerRelated.cs
  - [ ] /Assets/Scripts/Models/PowerSystem.cs
- - [ ] /Assets/Scripts/Models/Quest/Quest.cs
- - [ ] /Assets/Scripts/Models/Quest/QuestGoal.cs
- - [ ] /Assets/Scripts/Models/Quest/QuestReward.cs
- - [ ] /Assets/Scripts/Models/QuestActions.cs
+ - [x] /Assets/Scripts/Models/Quest/Quest.cs
+ - [x] /Assets/Scripts/Models/Quest/QuestGoal.cs
+ - [x] /Assets/Scripts/Models/Quest/QuestReward.cs
+ - [x] /Assets/Scripts/Models/QuestActions.cs
  - [ ] /Assets/Scripts/Models/Room.cs
  - [ ] /Assets/Scripts/Models/Temperature.cs
  - [x] /Assets/Scripts/Models/Tile.cs
