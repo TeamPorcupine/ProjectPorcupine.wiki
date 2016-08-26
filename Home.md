@@ -11,7 +11,6 @@ Project Porcupine was created to serve two purposes:
 
 # More on Project Porcupine
 ## The Game:
-* [The Game](Project-Porcupine---The-Game)  
 * [Features](Features)  
 * [Roadmap](Roadmap)  
     * [Milestone 0.1](Milestone-0.1)
