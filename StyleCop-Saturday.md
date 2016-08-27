@@ -77,7 +77,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadGame.cs
  - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadSaveGame.cs
  - [x] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxSaveGame.cs
- - [ ] /Assets/Scripts/UI/DialogBox/Options/DialogBoxOptions.cs
+ - [x] /Assets/Scripts/UI/DialogBox/Options/DialogBoxOptions.cs
  - [x] /Assets/Scripts/UI/DialogBox/Quest/DialogBoxQuestItem.cs
  - [x] /Assets/Scripts/UI/DialogBox/Quest/DialogBoxQuests.cs
  - [x] /Assets/Scripts/UI/DialogBox/Quest/MainScreenQuestList.cs
