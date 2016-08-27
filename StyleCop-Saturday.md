@@ -36,7 +36,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/GameEvent.cs
  - [x] /Assets/Scripts/Models/GameEventActions.cs
  - [x] /Assets/Scripts/Models/Inventory.cs
- - [ ] /Assets/Scripts/Models/InventoryCommon.cs
+ - [x] /Assets/Scripts/Models/InventoryCommon.cs
  - [x] /Assets/Scripts/Models/InventoryManager.cs
  - [x] /Assets/Scripts/Models/IPowerRelated.cs
  - [x] /Assets/Scripts/Models/ISelectable.cs
