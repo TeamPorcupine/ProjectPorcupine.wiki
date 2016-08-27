@@ -18,7 +18,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Controllers/SoundController.cs
  - [x] /Assets/Scripts/Controllers/SpawnInventoryController.cs
  - [x] /Assets/Scripts/Controllers/SpriteManager.cs
- - [ ] /Assets/Scripts/Controllers/TileSpriteController.cs
+ - [x] /Assets/Scripts/Controllers/TileSpriteController.cs
  - [x] /Assets/Scripts/Controllers/UIController.cs
  - [x] /Assets/Scripts/Controllers/WorldController.cs
  - [x] /Assets/Scripts/Localization/LocalizationDownloader.cs
