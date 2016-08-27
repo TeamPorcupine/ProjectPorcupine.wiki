@@ -38,9 +38,9 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/Inventory.cs
  - [ ] /Assets/Scripts/Models/InventoryCommon.cs
  - [ ] /Assets/Scripts/Models/InventoryManager.cs
- - [ ] /Assets/Scripts/Models/IPowerRelated.cs
- - [ ] /Assets/Scripts/Models/ISelectable.cs
- - [ ] /Assets/Scripts/Models/Job.cs
+ - [x] /Assets/Scripts/Models/IPowerRelated.cs
+ - [x] /Assets/Scripts/Models/ISelectable.cs
+ - [x] /Assets/Scripts/Models/Job.cs
  - [ ] /Assets/Scripts/Models/JobQueue.cs
  - [ ] /Assets/Scripts/Models/Need.cs
  - [ ] /Assets/Scripts/Models/NeedActions.cs
