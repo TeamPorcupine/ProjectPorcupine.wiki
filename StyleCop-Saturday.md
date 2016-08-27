@@ -57,8 +57,8 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/Temperature.cs
  - [x] /Assets/Scripts/Models/Tile.cs
  - [ ] /Assets/Scripts/Models/TileType.cs
- - [ ] /Assets/Scripts/Models/Trade/Trade.cs
- - [ ] /Assets/Scripts/Models/Trade/TradeItem.cs
+ - [x] /Assets/Scripts/Models/Trade/Trade.cs
+ - [x] /Assets/Scripts/Models/Trade/TradeItem.cs
  - [x] /Assets/Scripts/Models/Trade/Trader.cs
  - [ ] /Assets/Scripts/Models/Trade/TraderPotentialInventory.cs
  - [ ] /Assets/Scripts/Models/Trade/TraderPrototype.cs
