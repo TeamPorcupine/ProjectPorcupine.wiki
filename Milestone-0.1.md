@@ -26,7 +26,7 @@
 
 - [ ] [Pipes and Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/issues/704) - _@SteelFall_  
 
-## New Job System(tm)  
+## [New Job System(tm)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/726)  
 
 - [X] Replace Condition with Needs  
 
