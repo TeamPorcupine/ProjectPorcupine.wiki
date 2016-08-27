@@ -95,8 +95,8 @@ Claim your files here:
  - [x] /Assets/Scripts/UI/MouseOverRoomDetails.cs
  - [x] /Assets/Scripts/UI/MouseOverRoomIndexText.cs
  - [x] /Assets/Scripts/UI/MouseOverTileTypeText.cs
- - [ ] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
- - [ ] /Assets/Scripts/UI/Overlay/OverlayMap.cs
+ - [x] /Assets/Scripts/UI/Overlay/OverlayDescriptor.cs
+ - [x] /Assets/Scripts/UI/Overlay/OverlayMap.cs
  - [x] /Assets/Scripts/UI/SelectionInfoTextField.cs
  - [x] /Assets/Scripts/UI/UIMenuController.cs
  - [x] /Assets/Scripts/Utilities/DuplicateKeyComparer.cs
