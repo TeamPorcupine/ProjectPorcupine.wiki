@@ -41,7 +41,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/IPowerRelated.cs
  - [x] /Assets/Scripts/Models/ISelectable.cs
  - [x] /Assets/Scripts/Models/Job.cs
- - [ ] /Assets/Scripts/Models/JobQueue.cs
+ - [x] /Assets/Scripts/Models/JobQueue.cs
  - [ ] /Assets/Scripts/Models/Need.cs
  - [ ] /Assets/Scripts/Models/NeedActions.cs
  - [x] /Assets/Scripts/Models/Parameter.cs
