@@ -1,9 +1,9 @@
 # [Milestone 0.1](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)  
 
 ### Debug  
-* [Add ULogChannel, ULogWarningChannel and ULogErrorChannel to ModUtils](https://github.com/TeamPorcupine/ProjectPorcupine/issues/711) - _@mikejbrown_  [#723](https://github.com/TeamPorcupine/ProjectPorcupine/pull/723)  
+- [ ] [Add ULogChannel, ULogWarningChannel and ULogErrorChannel to ModUtils](https://github.com/TeamPorcupine/ProjectPorcupine/issues/711) - _@mikejbrown_  [#723](https://github.com/TeamPorcupine/ProjectPorcupine/pull/723)  
 
-
+- [ ] [No deconstruction of walls under pressure](https://github.com/TeamPorcupine/ProjectPorcupine/issues/685) - _@mikejbrown_ [#701](https://github.com/TeamPorcupine/ProjectPorcupine/pull/701)
 
 
 ### Artwork  
