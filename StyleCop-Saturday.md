@@ -45,9 +45,9 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/Need.cs
  - [ ] /Assets/Scripts/Models/NeedActions.cs
  - [x] /Assets/Scripts/Models/Parameter.cs
- - [ ] /Assets/Scripts/Models/PowerSystem/LivePowerSystem.cs
- - [ ] /Assets/Scripts/Models/PowerSystem/PowerGrid.cs
- - [ ] /Assets/Scripts/Models/PowerSystem/PowerRelated.cs
+ - [x] /Assets/Scripts/Models/PowerSystem/LivePowerSystem.cs
+ - [x] /Assets/Scripts/Models/PowerSystem/PowerGrid.cs
+ - [x] /Assets/Scripts/Models/PowerSystem/PowerRelated.cs
  - [ ] /Assets/Scripts/Models/PowerSystem.cs
  - [x] /Assets/Scripts/Models/Quest/Quest.cs
  - [x] /Assets/Scripts/Models/Quest/QuestGoal.cs
