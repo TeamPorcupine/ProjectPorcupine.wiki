@@ -1,5 +1,4 @@
 # [Milestone 0.1](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)  
-
 ## Debug  
 - [X] [Add ULogChannel, ULogWarningChannel and ULogErrorChannel to ModUtils](https://github.com/TeamPorcupine/ProjectPorcupine/issues/711) - _@mikejbrown_  [#723](https://github.com/TeamPorcupine/ProjectPorcupine/pull/723)  
 
@@ -21,7 +20,11 @@
 
 - [ ] Generate initial construction
 
-- [ ] Expand atmosphere system. (Flow air between rooms)
+- [ ] Expand atmosphere system. (Flow air between rooms)  
+
+## Furniture and Inventory
+
+- [ ] [Pipes and Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/issues/704) - _@SteelFall_
 
 ## [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
 - [X] Character - _@Tranberry_ [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
