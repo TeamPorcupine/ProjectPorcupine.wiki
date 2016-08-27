@@ -73,7 +73,7 @@ Claim your files here:
  - [x] /Assets/Scripts/UI/ContextMenu/ContextMenuItem.cs
  - [x] /Assets/Scripts/UI/CursorInfoDisplay.cs
  - [x] /Assets/Scripts/UI/DialogBox/DialogBox.cs
- - [ ] /Assets/Scripts/UI/DialogBox/DialogBoxManager.cs
+ - [x] /Assets/Scripts/UI/DialogBox/DialogBoxManager.cs
  - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadGame.cs
  - [ ] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxLoadSaveGame.cs
  - [x] /Assets/Scripts/UI/DialogBox/FileSaveLoad/DialogBoxSaveGame.cs
