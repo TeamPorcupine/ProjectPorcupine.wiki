@@ -11,11 +11,11 @@ Claim your files here:
  - [x] /Assets/Scripts/Controllers/InventorySpriteController.cs
  - [x] /Assets/Scripts/Controllers/JobSpriteController.cs
  - [x] /Assets/Scripts/Controllers/KeyboardController.cs
- - [ ] /Assets/Scripts/Controllers/ModsManager.cs
+ - [x] /Assets/Scripts/Controllers/ModsManager.cs
  - [x] /Assets/Scripts/Controllers/MouseController.cs
- - [ ] /Assets/Scripts/Controllers/QuestController.cs
- - [ ] /Assets/Scripts/Controllers/SelectionInfo.cs
- - [ ] /Assets/Scripts/Controllers/SoundController.cs
+ - [x] /Assets/Scripts/Controllers/QuestController.cs
+ - [x] /Assets/Scripts/Controllers/SelectionInfo.cs
+ - [x] /Assets/Scripts/Controllers/SoundController.cs
  - [x] /Assets/Scripts/Controllers/SpawnInventoryController.cs
  - [ ] /Assets/Scripts/Controllers/SpriteManager.cs
  - [ ] /Assets/Scripts/Controllers/TileSpriteController.cs
