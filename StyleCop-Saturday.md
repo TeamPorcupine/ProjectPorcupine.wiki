@@ -59,7 +59,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/TileType.cs
  - [ ] /Assets/Scripts/Models/Trade/Trade.cs
  - [ ] /Assets/Scripts/Models/Trade/TradeItem.cs
- - [ ] /Assets/Scripts/Models/Trade/Trader.cs
+ - [x] /Assets/Scripts/Models/Trade/Trader.cs
  - [ ] /Assets/Scripts/Models/Trade/TraderPotentialInventory.cs
  - [ ] /Assets/Scripts/Models/Trade/TraderPrototype.cs
  - [x] /Assets/Scripts/Models/World.cs
