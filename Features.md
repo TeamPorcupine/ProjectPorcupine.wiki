@@ -11,7 +11,7 @@ Those are:
 * An airlock so you can lock down the oxygen within your base.
 * A stockpile where charakters can store materials.
 * A power generator that uses uranium to produce power.
-* An oxygen generator that uses power to fill the room he is in with oxygen.
+* An oxygen generator that uses power to fill the room it is in with oxygen.
 * A mining drone station that lets resources appear.
 * A cloning pod so you can get some more workers out there.
 * A metal smelter so you can turn your ore into plates.
