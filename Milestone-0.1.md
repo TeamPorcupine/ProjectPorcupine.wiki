@@ -7,7 +7,7 @@
 
 
 ### [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
-- [X] Character
+- [X] Character - @Tranberry [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
 
 - [X] Metal Smelter
 
