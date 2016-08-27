@@ -24,7 +24,23 @@
 
 ## Furniture and Inventory
 
-- [ ] [Pipes and Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/issues/704) - _@SteelFall_
+- [ ] [Pipes and Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/issues/704) - _@SteelFall_  
+
+## New Job System(tm)  
+
+- [X] Replace Condition with Needs  
+
+- [X] Split into 1 class per file
+
+- [ ] Create XML tag allowing for multiple inputs and outputs, plus provide the machine max and output ratio (use inventory prefab max stack size as default max)
+
+- [ ] Need to take walking into account. I.e. if you need ice and steel, go fetch one, drop it off, fetch second, drop it off. Different path from being able to carry both.
+
+- [ ] Add code that can figure out if we need to drop off inventory or can pick up more
+
+- [ ] Let the Character modify cost for path and action
+
+- [ ] Integrate into game (Sounds easy!)  
 
 ## [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
 - [X] Character - _@Tranberry_ [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
