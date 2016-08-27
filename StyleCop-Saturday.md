@@ -56,7 +56,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/Models/Room.cs
  - [ ] /Assets/Scripts/Models/Temperature.cs
  - [x] /Assets/Scripts/Models/Tile.cs
- - [ ] /Assets/Scripts/Models/TileType.cs
+ - [x] /Assets/Scripts/Models/TileType.cs
  - [x] /Assets/Scripts/Models/Trade/Trade.cs
  - [x] /Assets/Scripts/Models/Trade/TradeItem.cs
  - [x] /Assets/Scripts/Models/Trade/Trader.cs
