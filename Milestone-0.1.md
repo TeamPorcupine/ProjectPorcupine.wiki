@@ -71,5 +71,6 @@
 
 - [ ] Uranium
 
+### Miscellaneous
 
-###
+ - [ ] [Git branch naming conventions (git-flow)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694)
