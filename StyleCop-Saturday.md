@@ -30,7 +30,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/ContextMenu/ContextMenuAction.cs
  - [x] /Assets/Scripts/Models/ContextMenu/ContextMenuLuaAction.cs
  - [x] /Assets/Scripts/Models/ContextMenu/IContextActionProvider.cs
- - [ ] /Assets/Scripts/Models/EventAction.cs
+ - [x] /Assets/Scripts/Models/EventAction.cs
  - [x] /Assets/Scripts/Models/Furniture.cs
  - [x] /Assets/Scripts/Models/FurnitureActions.cs
  - [ ] /Assets/Scripts/Models/GameEvent.cs
