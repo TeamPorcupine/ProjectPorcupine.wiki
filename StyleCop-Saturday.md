@@ -63,7 +63,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/Trade/TraderPotentialInventory.cs
  - [x] /Assets/Scripts/Models/Trade/TraderPrototype.cs
  - [x] /Assets/Scripts/Models/World.cs
- - [ ] /Assets/Scripts/Models/WorldGenerator.cs
+ - [x] /Assets/Scripts/Models/WorldGenerator.cs
  - [x] /Assets/Scripts/Pathfinding/Path_AStar.cs
  - [x] /Assets/Scripts/Pathfinding/Path_Edge.cs
  - [x] /Assets/Scripts/Pathfinding/Path_Node.cs
