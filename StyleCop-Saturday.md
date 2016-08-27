@@ -8,7 +8,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Controllers/CharacterSpriteController.cs
  - [x] /Assets/Scripts/Controllers/FurnitureSpriteController.cs
  - [x] /Assets/Scripts/Controllers/GameEventManager.cs
- - [ ] /Assets/Scripts/Controllers/InventorySpriteController.cs
+ - [x] /Assets/Scripts/Controllers/InventorySpriteController.cs
  - [x] /Assets/Scripts/Controllers/JobSpriteController.cs
  - [x] /Assets/Scripts/Controllers/KeyboardController.cs
  - [ ] /Assets/Scripts/Controllers/ModsManager.cs
