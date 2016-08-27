@@ -53,7 +53,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/Quest/QuestGoal.cs
  - [x] /Assets/Scripts/Models/Quest/QuestReward.cs
  - [x] /Assets/Scripts/Models/QuestActions.cs
- - [ ] /Assets/Scripts/Models/Room.cs
+ - [x] /Assets/Scripts/Models/Room.cs
  - [ ] /Assets/Scripts/Models/Temperature.cs
  - [x] /Assets/Scripts/Models/Tile.cs
  - [x] /Assets/Scripts/Models/TileType.cs
