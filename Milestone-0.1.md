@@ -2,6 +2,10 @@
 ## Debug  
 - [X] [Add ULogChannel, ULogWarningChannel and ULogErrorChannel to ModUtils](https://github.com/TeamPorcupine/ProjectPorcupine/issues/711) - _@mikejbrown_  [#723](https://github.com/TeamPorcupine/ProjectPorcupine/pull/723)  
 
+## Bugfixes
+
+- [X] [Fix Load/Save](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694) - _@koosemose_  
+
 ## [Feature set: Building the base](https://github.com/TeamPorcupine/ProjectPorcupine/issues/49)  
 
 - [ ] Character able to walk on empty tiles
