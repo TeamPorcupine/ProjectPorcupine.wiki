@@ -6,25 +6,34 @@
 - [X] [No deconstruction of walls under pressure](https://github.com/TeamPorcupine/ProjectPorcupine/issues/685) - _@mikejbrown_ [#701](https://github.com/TeamPorcupine/ProjectPorcupine/pull/701)
 
 
-### Artwork  
-- [ ] 
+### [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
+- [X] Character
 
-- [ ] 
+- [X] Metal Smelter
 
-- [ ] 
+- [X] O2 Generator
 
-- [ ] 
+- [X] Wall
 
-- [ ] 
+- [X] Door
 
-- [ ] 
+- [X] Floor
 
-- [ ] 
+- [ ] Cloning Pod
 
-- [ ] 
+- [ ] Power Cell Press
 
+- [X] Power Generator
 
+- [ ] Copper Wire
 
+- [ ] Raw Iron
+
+- [ ] Steel Plate
+
+- [ ] Ice
+
+- [ ] Uranium
 
 
 ###
