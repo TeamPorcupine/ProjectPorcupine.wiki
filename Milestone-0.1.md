@@ -4,7 +4,7 @@
 
 ## Bugfixes
 
-- [X] [Fix Load/Save](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694) - _@koosemose_  
+- [ ] [Fix Load/Save](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694) - _@koosemose_  
 
 ## [Feature set: Building the base](https://github.com/TeamPorcupine/ProjectPorcupine/issues/49)  
 
