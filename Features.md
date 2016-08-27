@@ -1,7 +1,7 @@
 > _"reduce bloat"_ - Quill18  
 
 
-# Furniture
+# Constructables
 
 There are currently 13 things you can build in Project Porcupine.
 
