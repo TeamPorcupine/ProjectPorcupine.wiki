@@ -85,7 +85,7 @@ Claim your files here:
  - [ ] /Assets/Scripts/UI/DialogBox/Trade/DialogBoxTrade.cs
  - [ ] /Assets/Scripts/UI/DialogBox/Trade/DialogBoxTradeItem.cs
  - [ ] /Assets/Scripts/UI/DialogBox/YesNo/DialogBoxAreYouSure.cs
- - [ ] /Assets/Scripts/UI/FurnitureBuildMenu.cs
+ - [x] /Assets/Scripts/UI/FurnitureBuildMenu.cs
  - [x] /Assets/Scripts/UI/InGameUI/ConstructionMenu.cs
  - [x] /Assets/Scripts/UI/InGameUI/FloorMenu.cs
  - [x] /Assets/Scripts/UI/InGameUI/MenuController.cs
