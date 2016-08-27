@@ -22,9 +22,9 @@ Claim your files here:
  - [x] /Assets/Scripts/Controllers/UIController.cs
  - [x] /Assets/Scripts/Controllers/WorldController.cs
  - [x] /Assets/Scripts/Localization/LocalizationDownloader.cs
- - [ ] /Assets/Scripts/Localization/LocalizationLoader.cs
- - [ ] /Assets/Scripts/Localization/LocalizationTable.cs
- - [ ] /Assets/Scripts/Localization/TextLocalizer.cs
+ - [x] /Assets/Scripts/Localization/LocalizationLoader.cs
+ - [x] /Assets/Scripts/Localization/LocalizationTable.cs
+ - [x] /Assets/Scripts/Localization/TextLocalizer.cs
  - [x] /Assets/Scripts/Models/Character.cs
  - [x] /Assets/Scripts/Models/CharacterAnimation.cs
  - [x] /Assets/Scripts/Models/ContextMenu/ContextMenuAction.cs
