@@ -33,7 +33,7 @@ Claim your files here:
  - [x] /Assets/Scripts/Models/EventAction.cs
  - [x] /Assets/Scripts/Models/Furniture.cs
  - [x] /Assets/Scripts/Models/FurnitureActions.cs
- - [ ] /Assets/Scripts/Models/GameEvent.cs
+ - [x] /Assets/Scripts/Models/GameEvent.cs
  - [x] /Assets/Scripts/Models/GameEventActions.cs
  - [ ] /Assets/Scripts/Models/Inventory.cs
  - [ ] /Assets/Scripts/Models/InventoryCommon.cs
