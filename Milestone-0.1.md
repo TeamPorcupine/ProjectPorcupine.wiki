@@ -8,6 +8,8 @@
 
 ## [Feature set: Building the base](https://github.com/TeamPorcupine/ProjectPorcupine/issues/49)  
 
+> "Don't be a jerk. Find some work!" - abackwood
+
 - [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949)  
 > System is up, no implementation yet.
 
