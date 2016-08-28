@@ -10,7 +10,7 @@
 
 > "Don't be a jerk. Find some work!" - abackwood
 
-- [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949)  
+- [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949) [#968](https://github.com/TeamPorcupine/ProjectPorcupine/pull/968)
 > System is up, no implementation yet.
 
 - [X] Character able to walk on empty tiles
