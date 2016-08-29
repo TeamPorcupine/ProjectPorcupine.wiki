@@ -1,7 +1,13 @@
 # Coding  
 ## Naming
 ## Lua
+To log from lua use 
+`ULog`, `ULogWarning`, `ULogError` (uses a default channel) or 
+`ULogChannel`, `ULogWarningChannel`, `ULogErrorChannel` lets you specify a channel.
+
 ## C Sharp
+Use UberLogger instead of Unity's standard by using the following commands 
+`Debug.ULogChannel`, `Debug.ULogWarningChannel`, `Debug.ULogErrorChannel` instead of `Debug.Log`.
 
 # Music
 We cannot accept any uncompressed audio files. Please make sure any audio files is .OGG  
