@@ -1,5 +1,5 @@
 > _"You **Agree** with StyleCop?"_ - Mizipzor  
-> _"StyleCop isn't important"_ - Mizipzor (still slandering)
+> _"StyleCop **isn't** important"_ - Mizipzor (still slandering)
 
 [StyleCop](https://stylecop.codeplex.com/) analyzes C# source code to enforce a set of style and consistency rules. It has many benefits.
 
