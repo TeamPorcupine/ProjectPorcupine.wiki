@@ -2,8 +2,8 @@
 ## Naming
 ## Lua
 To log from lua use 
-`ULog`, `ULogWarning`, `ULogError` (uses a default channel) or 
-`ULogChannel`, `ULogWarningChannel`, `ULogErrorChannel` lets you specify a channel.
+`ModUtils.ULog`, `ModUtils.ULogWarning`, `ModUtils.ULogError` (uses a default channel) or 
+`ModUtils.ULogChannel`, `ModUtils.ULogWarningChannel`, `ModUtils.ULogErrorChannel` lets you specify a channel.
 
 ## C Sharp
 Use UberLogger instead of Unity's standard by using the following commands 
