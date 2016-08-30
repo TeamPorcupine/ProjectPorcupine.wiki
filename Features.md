@@ -32,7 +32,7 @@ Power Generator | #78 | | #722 |
 Oxygen Generator | Before Time | | #679 |
 Mining Drone | Before Time | | Before Time |
 Cloning Pod | #253 | #688 | #1005 |
-Metal Smelter | | | #679 |
+Metal Smelter | #245 | | #679 |
 Heater | #340 | | #340 |
 Power Cell Press | #370 | | #370 |
 Small Landing Pad | #428 | | #428 |
