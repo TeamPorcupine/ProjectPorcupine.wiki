@@ -5,7 +5,7 @@
     * [Milestone 0.1](Milestone-0.1)
 * [Systems](Systems)
 * [Gameplay](Gameplay)
-* [Game Design Document](Game-Design-Doc)
+* [Design Document](Design-Doc)
 * [Frequently Asked Questions](FAQ)
 
 ## For the Contributors
