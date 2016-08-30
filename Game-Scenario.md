@@ -8,3 +8,4 @@ When starting to play, a number of scenarios will be available for play. This do
 * Likelihood of resources being found in the wild.
 * Thermal conditions (Likely related to sunlight)
 * Effectiveness of producing resources
+* Objective Conditions- When this is met, the scenario is successful.
