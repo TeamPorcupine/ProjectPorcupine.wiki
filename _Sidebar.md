@@ -1,11 +1,11 @@
 ## The Game:
 * [Home](Home)  
-* [Features](Features)  
+* [Features](Features)
+* [Design Document](Design-Doc)
 * [Roadmap](Roadmap)  
     * [Milestone 0.1](Milestone-0.1)
 * [Systems](Systems)
 * [Gameplay](Gameplay)
-* [Design Document](Design-Doc)
 * [Frequently Asked Questions](FAQ)
 
 ## For the Contributors
