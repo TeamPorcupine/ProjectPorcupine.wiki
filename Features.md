@@ -25,16 +25,16 @@ Those are:
 Name | First Added | Last Modified | Current Sprite Added
 ----|----|----|----|
 Steel Wall | Before Time | Before Time? | #722 |
-Door | Before Time | | |
-Airlock | | | |
-Stockpile | Before Time | | |
-Power Generator | | | |
+Door | Before Time | | #766 |
+Airlock | #166 | #976 | #166 |
+Stockpile | Before Time | | #969 |
+Power Generator | #78 | | #722 |
 Oxygen Generator | Before Time | | #679 |
 Mining Drone | Before Time | | Before Time |
-Cloning Pod | | | |
+Cloning Pod | #253 | #688 | #1005 |
 Metal Smelter | | | #679 |
-Heater | | | |
-Power Cell Press | | | |
-Small Landing Pad | | | |
+Heater | #340 | | #340 |
+Power Cell Press | #370 | | #370 |
+Small Landing Pad | #428 | | #428 |
 Oxygen Compressor | #751 | #763 | #790 |
 Solar Panel | #947 | #947 | #947 |
