@@ -6,10 +6,10 @@
 There are currently 13 things you can build in Project Porcupine.
 
 Those are: 
-* A steel wall to seal of your base.
+* A steel wall to seal off your base.
 * A door you can use inside your base.
 * An airlock so you can lock down the oxygen within your base.
-* A stockpile where charakters can store materials.
+* A stockpile where characters can store materials.
 * A power generator that uses uranium to produce power.
 * An oxygen generator that uses power to fill the room it is in with oxygen.
 * A mining drone station that lets resources appear.
