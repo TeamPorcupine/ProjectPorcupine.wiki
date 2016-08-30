@@ -30,7 +30,7 @@ Airlock | | | |
 Stockpile | Before Time | | |
 Power Generator | | | |
 Oxygen Generator | Before Time | | #679 |
-Mining Drone | Before Time | | |
+Mining Drone | Before Time | | Before Time |
 Cloning Pod | | | |
 Metal Smelter | | | #679 |
 Heater | | | |
