@@ -54,9 +54,11 @@
 ## [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
 - [X] Character - _@Tranberry_ [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
 
-- [X] Metal Smelter
+- [X] Metal Smelter - _@TheRiven_ [#679](https://github.com/TeamPorcupine/ProjectPorcupine/pull/679)
 
-- [X] O2 Generator
+- [X] O2 Generator - _@TheRiven_ [#679](https://github.com/TeamPorcupine/ProjectPorcupine/pull/679)
+
+- [X] O2 Compressor - _@TheRiven_ [#790](https://github.com/TeamPorcupine/ProjectPorcupine/pull/790)
 
 - [X] Wall
 
@@ -72,9 +74,9 @@
 
 - [ ] Copper Wire
 
-- [ ] Raw Iron
+- [X] Raw Iron - _@TheRiven_ [#1028](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1028)
 
-- [ ] Steel Plate
+- [X] Steel Plate - _@TheRiven_ [#1028](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1028)
 
 - [ ] Ice
 
