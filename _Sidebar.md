@@ -3,8 +3,8 @@
 * [Features](Features)  
 * [Roadmap](Roadmap)  
     * [Milestone 0.1](Milestone-0.1)
-* [Systems](Systems)  
-* [Gameplay](Gameplay)  
+* [Systems](Systems)
+* [Gameplay](Gameplay)
 * [Game Design Document](Game-Design-Doc)
 * [Frequently Asked Questions](FAQ)
 
