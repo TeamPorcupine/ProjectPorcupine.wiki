@@ -1,6 +1,3 @@
-> _"You **Agree** with StyleCop?"_ - Mizipzor  
-> _"StyleCop **isn't** important"_ - Mizipzor (still slandering)
-
 [StyleCop](https://stylecop.codeplex.com/) analyzes C# source code to enforce a set of style and consistency rules. It has many benefits.
 
 1. It can be checked automatically. With any other style, you have to be a "human style cop" every time you review a pull request. This is boring.
