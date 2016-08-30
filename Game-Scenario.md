@@ -2,7 +2,7 @@ When starting to play, a number of scenarios will be available for play. This do
 
 # Parameters Included
 
-* External Atmosphere
+* External Atmosphere (Affects outside room environment, and producing resources.
 * Sunlight
 * External trade sources, including max/min distances and the time of approach.
 * Likelihood of resources being found in the wild.
