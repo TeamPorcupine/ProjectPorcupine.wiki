@@ -1,0 +1,1 @@
+## **For some rudimentary information see Artwork section on [Standards and Conventions](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Standards-and-Conventions#artwork)**
