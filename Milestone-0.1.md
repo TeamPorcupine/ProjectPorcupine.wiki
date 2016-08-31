@@ -71,7 +71,7 @@
 
 - [X] Floor
 
-- [ ] Cloning Pod
+- [X] Cloning Pod - _@longtomjr_ [#1005](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1005)
 
 - [ ] Power Cell Press
 
