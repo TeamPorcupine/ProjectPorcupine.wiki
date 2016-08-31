@@ -36,3 +36,9 @@ These are aimed at sprite changes, but a similar guideline - within common sense
 Our pixels per unit is 64. That means that each tile is 64 x 64. If you make a sprite, keep it a factor of 64 if it is larger than one tile.
 
 ![Pixel Per Unit Example](http://i.imgur.com/jwCTaAM.png)
+
+## Shading and Lighting Tips
+
+To help everyone's sprites work together try to make the 'world light' come from north/up, this way sprites won't feel inverted (a box won't turn into a hole and pits won't be hills). 
+
+![Light direction - North good, West not so good](http://i.imgur.com/yIqbL52.png)
