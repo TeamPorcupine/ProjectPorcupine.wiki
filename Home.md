@@ -30,3 +30,4 @@ Project Porcupine was created to serve two purposes:
 * [Ideas](Ideas)  
 * [Standards and Conventions](Standards-and-Conventions)
 * [How can non-programmers help?](How-To-Help-Non-Programmer)
+* [Organizing a team](Team-Organization)
