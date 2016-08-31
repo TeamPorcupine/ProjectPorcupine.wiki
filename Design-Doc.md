@@ -1,4 +1,4 @@
-This is the Game Design Document, including linked in pages. This is based on the format discussed at [http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?page=2](Gamasutra).
+This is the Game Design Document, including linked in pages. This is based on the format discussed at [Gamasutra](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?page=2).
 
 # Concept
 
