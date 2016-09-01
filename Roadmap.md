@@ -31,7 +31,7 @@
 ### Gameplay 
 * Trading System - _@sboigelot (anyone feel welcome to join)_  
 
-> Working on a rimworld-like trading system: build a landing pad ([#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428), [#627](https://github.com/TeamPorcupine/ProjectPorcupine/pull/627)), trade ship comes and land (TODO), right click on a trade ship to issue a trade job ([#658](https://github.com/TeamPorcupine/ProjectPorcupine/pull/658)) and it open the trade interface ([#386](https://github.com/TeamPorcupine/ProjectPorcupine/pull/386)). The traders are random variation on trader prototypes ([#625](https://github.com/TeamPorcupine/ProjectPorcupine/pull/625)) defined in xml.
+> Working on a rimworld-like trading system: build a landing pad, trade ship comes and land, right click on a trade ship to issue a trade job and it open the trade interface. The traders are random variation on trader prototypes defined in xml. More info about the status available on the issue [#1075](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1075). 
 
 * Quest System - _@sboigelot (anyone feel welcome to join)_  
 
