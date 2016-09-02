@@ -32,7 +32,7 @@ Stockpile | Before Time | | #969 |
 Power Generator | #78 | | #722 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/3c4c1d03b40c6535538a1ca0952f3ba8403295a6/Assets/StreamingAssets/Images/Furniture/Power%20Generator.png)
 Oxygen Generator | Before Time | | #679 |
 Mining Drone | Before Time | | Before Time |
-Cloning Pod | #253 | #688 | #1005 | (https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/85215f7670c91cbd0f26bff1d780316c9edeb4d5/Assets/StreamingAssets/Images/Furniture/cloning_pod.png)
+Cloning Pod | #253 | #688 | #1005 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/85215f7670c91cbd0f26bff1d780316c9edeb4d5/Assets/StreamingAssets/Images/Furniture/cloning_pod.png)
 Metal Smelter | #245 | | #679 |
 Heater | #340 | | #340 |
 Power Cell Press | #370 | | #370 |
