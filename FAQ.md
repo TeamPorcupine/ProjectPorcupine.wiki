@@ -24,6 +24,10 @@ Don't worry! There's plenty of other jobs to do, such as:
  - Writing flavour text
  - And so on...
 
-And of course it's never too late to learn Unity and C#,
+And of course it's never too late to learn Unity and C#!
 
-  <sup>Quill's C# for beginners should be linked here eventually</sup>
+Quill18 has started a tutorial series called "C# for Complete Beginners" on his YouTube channel. The episodes can be found here:
+
+* [Tutorial #1 - Initial Program & Variables!](https://www.youtube.com/watch?v=eycAAKpoJxA)
+* [Tutorial #2 - Conditionals (If/Else) and Simple Loops (While)](https://www.youtube.com/watch?v=n0aHlWbaD-g)
+* more to come...
