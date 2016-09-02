@@ -36,7 +36,7 @@ Cloning Pod | #253 | #688 | #1005 | ![](https://raw.githubusercontent.com/TeamPo
 Metal Smelter | #245 | | #679 |
 Heater | #340 | | #340 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/37257ba1e273c4e3792424db71f3be0183ff6e7f/Assets/StreamingAssets/Images/Furniture/Heater.png)
 Power Cell Press | [#370](https://github.com/TeamPorcupine/ProjectPorcupine/pull/370) | | [#370](https://github.com/TeamPorcupine/ProjectPorcupine/pull/370) |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/e9206c1f732dda916019f0653a707ac8fe8a8f88/Assets/StreamingAssets/Images/Furniture/Power%20Cell%20Press.png)
-Small Landing Pad | #428 | | #428 |
+Small Landing Pad | [#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428) | | [#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428) | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/836fd761ba604046fde87dd6052a4c84c28b0ce4/Assets/StreamingAssets/Images/Furniture/Small%20Landing%20Pad.png)
 Oxygen Compressor | #751 | #763 | #790 |
 Solar Panel | #947 | #947 | #947 |
 Simple Bed | #1057 | #1057 | #1057 |
