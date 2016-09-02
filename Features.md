@@ -23,13 +23,13 @@ Those are:
 
 # Furniture types
 
-Name | First Added | Last Modified | Current Sprite Added
-----|----|----|----|
+Name | First Added | Last Modified | Current Sprite Added | Sprite
+----|----|----|----|----|
 Steel Wall | Before Time | Before Time? | #722 |
 Door | Before Time | | #766 |
 Airlock | #166 | #976 | #166 |
 Stockpile | Before Time | | #969 |
-Power Generator | #78 | | #722 |
+Power Generator | #78 | | #722 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/3c4c1d03b40c6535538a1ca0952f3ba8403295a6/Assets/StreamingAssets/Images/Furniture/Power%20Generator.png)
 Oxygen Generator | Before Time | | #679 |
 Mining Drone | Before Time | | Before Time |
 Cloning Pod | #253 | #688 | #1005 |
