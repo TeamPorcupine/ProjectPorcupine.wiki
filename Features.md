@@ -18,7 +18,8 @@ Those are:
 * A heater so your people aren't cold in the space that is dark and full of terrors.
 * A power cell press so you can get your uranium ready for the generator. __This is currently not working__
 * A small landing pad so you can trade with aliens.
-* And finally an oxygen compressor to store and release oxygen as needed.
+* An oxygen compressor to store and release oxygen as needed.
+* A Simple bed
 
 # Furniture types
 
@@ -38,3 +39,4 @@ Power Cell Press | #370 | | #370 |
 Small Landing Pad | #428 | | #428 |
 Oxygen Compressor | #751 | #763 | #790 |
 Solar Panel | #947 | #947 | #947 |
+Simple Bed | #1057 | #1057 | #1057 |
