@@ -2,8 +2,10 @@ This is the Game Design Document, including linked in pages. This is based on th
 
 # Concept
 
-Project Porcuipine is a base-building game, in space.
+Project Porcupine is a base-building game, in space.
 
 # Summary
 
-You provide for the needs of your base, building an incrementally larger base as your resources support it. There are a number of [scenarios](Game-Scenario) that you can enter. Each scenario will have some condition which when you meet it, you can continue on to the next scenario. You provide by the needs of your astronauts, who in turn make the base bigger. You will have the option to trade with other worlds, although the distance between these worlds, along with the transportation costs, will vary.
+You provide for the needs of your base, building an incrementally larger base as your resources support it. You will eventually require a resource that you don't have. You [collect resources](Resources) in order to build your base. There are 3 major areas of play that have been identified, building in an [asteroid](Asteroid_base) field, [orbiting around a planet](orbiting_base), and [building on a planet itself](planet_base). Each of these will have pros and cons.  You may be able to move your base, or send expeditions to collect needed resources.
+
+There may be a number of [scenarios](Game-Scenario) that you can enter. 
