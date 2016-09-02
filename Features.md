@@ -35,7 +35,7 @@ Mining Drone | Before Time | | Before Time |
 Cloning Pod | #253 | #688 | #1005 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/85215f7670c91cbd0f26bff1d780316c9edeb4d5/Assets/StreamingAssets/Images/Furniture/cloning_pod.png)
 Metal Smelter | #245 | | #679 |
 Heater | #340 | | #340 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/37257ba1e273c4e3792424db71f3be0183ff6e7f/Assets/StreamingAssets/Images/Furniture/Heater.png)
-Power Cell Press | #370 | | #370 |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/e9206c1f732dda916019f0653a707ac8fe8a8f88/Assets/StreamingAssets/Images/Furniture/Power%20Cell%20Press.png)
+Power Cell Press |  | |  |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/e9206c1f732dda916019f0653a707ac8fe8a8f88/Assets/StreamingAssets/Images/Furniture/Power%20Cell%20Press.png)
 Small Landing Pad | #428 | | #428 |
 Oxygen Compressor | #751 | #763 | #790 |
 Solar Panel | #947 | #947 | #947 |
