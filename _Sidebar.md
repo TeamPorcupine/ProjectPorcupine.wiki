@@ -1,15 +1,15 @@
 ## The Game:
-* [Home](Home)  
 * [Features](Features)
 * [Design Document](Design-Doc)
 * [Roadmap](Roadmap)  
     * [Milestone 0.1](Milestone-0.1)
-* [Systems](Systems)
-* [Gameplay](Gameplay)
+* [Systems](Systems)  
+* [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
 
 ## For the Contributors
 * [Git Problems and Fixes](Git-Problems-and-Fixes)  
+* [Art](Art)  
 * [How Does it Work](How-does-it-work%3F)  
 * [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)  
 * [Localization](Localization)  
@@ -18,3 +18,5 @@
 * [Ideas](Ideas)  
 * [Standards and Conventions](Standards-and-Conventions)
 * [How can non-programmers help?](How-To-Help-Non-Programmer)
+* [Organizing a team](Team-Organization)
+* [Other Tools and Related Projects](OtherTools)
