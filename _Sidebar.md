@@ -20,3 +20,4 @@
 * [How can non-programmers help?](How-To-Help-Non-Programmer)
 * [Organizing a team](Team-Organization)
 * [Other Tools and Related Projects](OtherTools)
+* [Gameplay Discussions](Gameplay-Discussions)
