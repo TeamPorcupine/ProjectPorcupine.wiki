@@ -23,6 +23,17 @@
 
 > We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).  
 
+* Hauling Revamp - _@crafty-geek, assistance welcome_
+
+> Attempting to revamp how hauling jobs work, to:
+  * Make characters prefer filling up stockpile slots with some of the same item to putting it down on an empty slot
+  * Minimize/optimize the search space for dump-inventory type tasks
+  * Make characters prefer to carry full loads in one trip, rather than making many trips carrying partial loads
+  * Make characters look around their path for nearby to-be-stockpiled inventories of whatever they're carrying, and if there's room in their personal inventory, grab the stuff.
+   * Considering other cases where "targets-of-opportunity" pathfinding might be useful; potential refactor into the pathfinding code rather than the inventory manager...
+
+> See #1090
+
 ### Character  
 * Health System - _@FilippLeon, @gunthergun, @BeefEX_  
 
