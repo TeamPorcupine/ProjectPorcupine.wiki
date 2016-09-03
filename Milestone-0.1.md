@@ -15,8 +15,8 @@
 
 > "Don't be a jerk. Find some work!" - abackwood
 
-- [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949) [#968](https://github.com/TeamPorcupine/ProjectPorcupine/pull/968)
-> System is up, no implementation yet.
+- [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949) [#968](https://github.com/TeamPorcupine/ProjectPorcupine/pull/968) [#1079](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1079)
+> New power system is in place. Next would be save/load but I would prefer to wait with it before we finished or data format discussion.
 
 - [X] Character able to walk on empty tiles
 
