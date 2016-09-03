@@ -1,7 +1,7 @@
 # [Milestone 0.1](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)  
 ## Game Design
 - [ ] [Basic Storyline Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/431)
-- [ ] [Outside Enviroment Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023)
+- [X] [Outside Enviroment Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023)
 - [ ] [Time Flow Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1030)
 
 ## Debug  
