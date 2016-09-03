@@ -25,7 +25,7 @@
 - [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurise?)
 > Airlock doors can be pressure locked, Air pump to depressureize/repressurize airlock room in PR, need room logic to ease communication between doors and pump.
 
-- [ ] Atmosphere requirement for some buildings
+- [ ] Atmosphere requirement for some buildings - [#1111](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1111) @mbstraus
 
 - [X] [No deconstruction of walls under pressure](https://github.com/TeamPorcupine/ProjectPorcupine/issues/685) - _@mikejbrown_ [#701](https://github.com/TeamPorcupine/ProjectPorcupine/pull/701)
 
