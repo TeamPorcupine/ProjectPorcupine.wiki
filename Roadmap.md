@@ -32,7 +32,7 @@
   * Make characters look around their path for nearby to-be-stockpiled inventories of whatever they're carrying, and if there's room in their personal inventory, grab the stuff.
    * Considering other cases where "targets-of-opportunity" pathfinding might be useful; potential refactor into the pathfinding code rather than the inventory manager...
 
-> See #1090
+> See [#1090](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1090)
 
 ### Character  
 * Health System - _@FilippLeon, @gunthergun, @BeefEX_  
