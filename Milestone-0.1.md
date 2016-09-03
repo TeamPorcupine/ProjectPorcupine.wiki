@@ -1,7 +1,7 @@
 # [Milestone 0.1](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)  
 ## Game Design
 - [ ] [Basic Storyline Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/431)
-- [X] [Outside Enviroment Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023)
+- [X] [Outside Environment Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023)
 - [ ] [Time Flow Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1030)
 
 ## Debug  
@@ -22,8 +22,8 @@
 
 - [X] Character build floor incl. job creation for floor building
 
-- [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurise?)
-> Airlock doors can be pressure locked, Air pump to depressureize/repressurize airlock room in PR, need room logic to ease communication between doors and pump.
+- [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurize?)
+> Airlock doors can be pressure locked, Air pump to depressurize/re-pressurize airlock room in PR, need room logic to ease communication between doors and pump.
 
 - [ ] Atmosphere requirement for some buildings - [#1111](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1111) @mbstraus
 
