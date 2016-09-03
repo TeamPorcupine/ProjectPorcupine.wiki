@@ -23,6 +23,7 @@
 - [X] Character build floor incl. job creation for floor building
 
 - [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurise?)
+> Airlock doors can be pressure locked, Air pump to depressureize/repressurize airlock room in PR, need room logic to ease communication between doors and pump.
 
 - [ ] Atmosphere requirement for some buildings
 
