@@ -24,8 +24,26 @@ Here is the solution: __[Source Tree](https://www.sourcetreeapp.com)__. It's a s
 You'll have to fetch the master from TeamPorcupine (master) and then merge with your local master before you merge your "feature" branch every time you want to push. (I recommend fetch and merge and not straight up pull because if it happens that you are on the wrong branch you wouldn't lose anything).
 ###!!Tutorial Coming
 ***
+# Troubles with Travis
+Now that we have integrated with Travis, there will be times when your Pull Request will fail to build in travis, and will be shamefully marked with a red X for all to see. If your PR failed to build in travis one of the following happened:
+* Your Pull Request has a compilation error
+* Your Pull Request causes a unit test to fail (or you wrote a new unit test that fails)
+* Travis is being dumb <- most likely option
 
-## [WIP by @bjubes] Help! I added a file to my PR by accident!
+To see which occurred, click on the red x, and show detail so you are taken to the build on travis-ci.org. Read the log output and see what the last few messages are. 
+- `Results file not found!` -  you have a compilation error.
+- `1 unit test failed!` - your PR breaks a unit test. obviously.
+- `No output has been received in the last __` - Travis being dumb.
+
+Remember, Travis checks your PR after it is merged into master, so if it detects an error that you don't have, make sure to rebase your branch on top of the latest version of master. You can check unit tests by going to `Window > Editor Test Runner` in Unity.
+
+When you fix your error, commit your changes as normal and Travis will retry the build.
+
+If your build failed due to Travis being dumb, then you don't have to change your code. Instead you can either continue pushing commits if you are still working, or simply close and reopen your PR. Either will cause Travis to rebuild your PR. Hopefully Travis will actually work the second time around.
+
+For any further questions on Travis and CI Builds, ask @bjubes
+
+## Help! I added a file to my PR by accident!
 
 Many people have been having this issue, so hopefully this section can solve your problems.
 
