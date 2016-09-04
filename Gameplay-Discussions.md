@@ -9,3 +9,19 @@ This system works on having randomly generated corporations that have certain tr
 These factions/corporations will also have relationships with each other depending on their traits (moral and ethics?). This means that if you help FactionA, FactionB might launch raids against you or maybe just raise their prices, depending on their traits.  
 
 This should give you an idea of how this system might work.
+
+#Open discussions
+
+- [ ] #1098 - [Game Design, Discussion, Feedback Requested] Meterides, random space junk, etc crashing in to the base
+- [ ] #1040 - Improving character statistics 
+- [ ] #1030 - [Discussion] Time 
+- [ ] #1029 - Character Consumables
+- [ ] #1019 - Seasons like system (Beta Angle) 
+- [ ] #996 - Gameplay: What level of micromanagement do we want?
+- [ ] #776 - [Discussion] Economy (with connected story element
+- [ ] #613 - Orbital height as a game mechanic? 
+- [ ] #536 - Discussion] Technology research 
+- [ ] #521 - Starting furniture/ ship size 
+- [ ] #431 - [Discussion] Storyline! 
+- [ ] #283 - New Characters
+- [ ] #103 - Idea: Pirates
