@@ -12,22 +12,22 @@ This should give you an idea of how this system might work.
 
 #Open discussions
 
-- [ ] #1098 - [Game Design, Discussion, Feedback Requested] Meterides, random space junk, etc crashing in to the base
-- [ ] #1060 - Mining
-- [ ] #1040 - Improving character statistics 
-- [ ] #1030 - [Discussion] Time 
-- [ ] #1029 - Character Consumables
-- [ ] #1023 - Where is this game set? 
-- [ ] #1019 - Seasons like system (Beta Angle) 
-- [ ] #996 - Gameplay: What level of micromanagement do we want?
-- [ ] #776 - [Discussion] Economy (with connected story element
-- [ ] #613 - Orbital height as a game mechanic? 
-- [ ] #536 - Discussion] Technology research 
-- [ ] #521 - Starting furniture/ ship size 
-- [ ] #431 - [Discussion] Storyline! 
-- [ ] #283 - New Characters
-- [ ] #103 - Idea: Pirates
+- [ ] [#1098](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1098) - [Game Design, Discussion, Feedback Requested] Meterides, random space junk, etc crashing in to the base
+- [ ] [#1060](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1060) - Mining
+- [ ] [#1040](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1040) - Improving character statistics 
+- [ ] [#1030](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1030) - [Discussion] Time 
+- [ ] [#1029](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1029) - Character Consumables
+- [ ] [#1023](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023) - Where is this game set? 
+- [ ] [#1019](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1019) - Seasons like system (Beta Angle) 
+- [ ] [#996](https://github.com/TeamPorcupine/ProjectPorcupine/issues/996) - Gameplay: What level of micromanagement do we want?
+- [ ] [#776](https://github.com/TeamPorcupine/ProjectPorcupine/issues/776) - [Discussion] Economy (with connected story element
+- [ ] [#613](https://github.com/TeamPorcupine/ProjectPorcupine/issues/613) - Orbital height as a game mechanic? 
+- [ ] [#536](https://github.com/TeamPorcupine/ProjectPorcupine/issues/536) - Discussion] Technology research 
+- [ ] [#521](https://github.com/TeamPorcupine/ProjectPorcupine/issues/521) - Starting furniture/ ship size 
+- [ ] [#431](https://github.com/TeamPorcupine/ProjectPorcupine/issues/431) - [Discussion] Storyline! 
+- [ ] [#283](https://github.com/TeamPorcupine/ProjectPorcupine/issues/283) - New Characters
+- [ ] [#103](https://github.com/TeamPorcupine/ProjectPorcupine/issues/103) - Idea: Pirates
 
 #Closed discussions
 
-- [ ] #387 - [Discussion] Multiplayer, yes or no? 
+- [ ] [#387](https://github.com/TeamPorcupine/ProjectPorcupine/issues/387) - [Discussion] Multiplayer, yes or no? 
