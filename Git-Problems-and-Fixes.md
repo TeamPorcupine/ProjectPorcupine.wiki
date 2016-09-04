@@ -41,7 +41,7 @@ When you fix your error, commit your changes as normal and Travis will retry the
 
 If your build failed due to Travis being dumb, then you don't have to change your code. Instead you can either continue pushing commits if you are still working, or simply close and reopen your PR. Either will cause Travis to rebuild your PR. Hopefully Travis will actually work the second time around.
 
-For any further questions on Travis and CI Builds, ask @bjubes
+For any further questions on Travis and CI Builds, ask **@bjubes** on the discord help channel.
 
 ## Help! I added a file to my PR by accident!
 
