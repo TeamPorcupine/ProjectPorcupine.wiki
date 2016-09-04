@@ -13,9 +13,11 @@ This should give you an idea of how this system might work.
 #Open discussions
 
 - [ ] #1098 - [Game Design, Discussion, Feedback Requested] Meterides, random space junk, etc crashing in to the base
+- [ ] #1060
 - [ ] #1040 - Improving character statistics 
 - [ ] #1030 - [Discussion] Time 
 - [ ] #1029 - Character Consumables
+- [ ] #1023
 - [ ] #1019 - Seasons like system (Beta Angle) 
 - [ ] #996 - Gameplay: What level of micromanagement do we want?
 - [ ] #776 - [Discussion] Economy (with connected story element
@@ -23,5 +25,6 @@ This should give you an idea of how this system might work.
 - [ ] #536 - Discussion] Technology research 
 - [ ] #521 - Starting furniture/ ship size 
 - [ ] #431 - [Discussion] Storyline! 
+- [ ] #387
 - [ ] #283 - New Characters
 - [ ] #103 - Idea: Pirates
