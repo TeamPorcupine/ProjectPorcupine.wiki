@@ -25,9 +25,9 @@ This should give you an idea of how this system might work.
 - [ ] [#536](https://github.com/TeamPorcupine/ProjectPorcupine/issues/536) - Discussion] Technology research 
 - [ ] [#521](https://github.com/TeamPorcupine/ProjectPorcupine/issues/521) - Starting furniture/ ship size 
 - [ ] [#431](https://github.com/TeamPorcupine/ProjectPorcupine/issues/431) - [Discussion] Storyline! 
-- [ ] [#283](https://github.com/TeamPorcupine/ProjectPorcupine/issues/283) - New Characters
-- [ ] [#103](https://github.com/TeamPorcupine/ProjectPorcupine/issues/103) - Idea: Pirates
 
 #Closed discussions
 
-- [ ] [#387](https://github.com/TeamPorcupine/ProjectPorcupine/issues/387) - [Discussion] Multiplayer, yes or no? 
+- [X] [#387](https://github.com/TeamPorcupine/ProjectPorcupine/issues/387) - [Discussion] Multiplayer, yes or no? 
+- [X] [#283](https://github.com/TeamPorcupine/ProjectPorcupine/issues/283) - New Characters
+- [X] [#103](https://github.com/TeamPorcupine/ProjectPorcupine/issues/103) - Idea: Pirates
