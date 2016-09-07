@@ -11,3 +11,21 @@ Project Porcupine is a base-building game, in space.
 You provide for the needs of your base, building an incrementally larger base as your resources support it. You will eventually require a resource that you don't have. You [collect resources](Resources) in order to build your base. There are 3 major areas of play that have been identified, building in an [asteroid](Asteroid_base) field, [orbiting around a planet](orbiting_base), and [building on a planet itself](planet_base). Each of these will have pros and cons.  You may be able to move your base, or send expeditions to collect needed resources.
 
 There may be a number of [scenarios](Game-Scenario) that you can enter. 
+
+# Features
+## Pirates ( Tentative 0.3 build)
+
+* Pirates could be of many forms. These include:
+
+* The traditional large ship blasting you to get you to surrender so they can steal all of your stuff.
+* Sneaky pirates- Using a small, hard to detect ship, they sneak on board your ship.
+* They could be residents of your station already, tourists or the likes.
+* They could come in as a trade ship, but instead raid the ship.
+
+What will they do?
+
+* Steal stuff
+* Most won't be set to destroy anything that doesn't give them an advantage, either in stealing more stuff or in leaving safely.
+* Some will be bent on sabotage (Corporate raiders)
+* Kidnap people (Hostages?)
+* Assault passengers, if they fail check, will leave them either hurt or demoralized (And maybe even if they win, to a lesser extent)
