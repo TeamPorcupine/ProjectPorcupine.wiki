@@ -15,7 +15,7 @@ There may be a number of [scenarios](Game-Scenario) that you can enter.
 # Features
 ## Pirates ( Tentative 0.3 build)
 
-* Pirates could be of many forms. These include:
+Pirates can come to the ship in many ways. These include
 
 * The traditional large ship blasting you to get you to surrender so they can steal all of your stuff.
 * Sneaky pirates- Using a small, hard to detect ship, they sneak on board your ship.
