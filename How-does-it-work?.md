@@ -2,6 +2,12 @@ See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 
 ## Furniture
 
+### Furniture animation
+Furniture animation states are added in Data/Furniture.xml. The first animation is used as placeholder image, when placing furniture, as well as default animation when placed.
+
+Switching states from Lua, can be done using furniture.SetAnimationState("idle"). 
+If the state is already "idle", the animation isn't interrupted, so this can be called frequently. 
+
 ## Power system
 
 ## Needs system
