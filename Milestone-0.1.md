@@ -1,4 +1,4 @@
-# [Milestone 0.1](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)  
+# Milestone 0.1
 
 [Milestone 01 in Issue Tracker](https://github.com/TeamPorcupine/ProjectPorcupine/milestone/1)
 
