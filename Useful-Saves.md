@@ -4,7 +4,7 @@ For each entry please include:
 * your name on Github,
 * a link to the save (probably best to use a [gist](https://gist.github.com/)),
 * the date,
-* a reference to the version of the game you used to make your save (e.g. either a SHA1 hash of a commit on master, or a link to a commit on your own fork),
+* a reference to the version of the game you used to make your save (e.g. either a SHA1 hash of a commit on master, commit number on master, or a link to a commit on your own fork),
 * links to any relevant issues / pull requests,
 * and a brief description.
 
