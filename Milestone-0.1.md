@@ -5,7 +5,6 @@
 ## Game Design
 - [ ] [Basic Storyline Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/431)
 - [X] [Outside Environment Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1023)
-- [-] [Time Flow Determined](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1030) (Delayed until later baselines
 
 ## Debug  
 - [X] [Add ULogChannel, ULogWarningChannel and ULogErrorChannel to ModUtils](https://github.com/TeamPorcupine/ProjectPorcupine/issues/711) - _@mikejbrown_  [#723](https://github.com/TeamPorcupine/ProjectPorcupine/pull/723)  
