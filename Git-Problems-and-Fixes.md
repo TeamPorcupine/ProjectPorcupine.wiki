@@ -14,6 +14,8 @@ Use this page for FAQ and problems with using Git and ways how to fix them for o
 
 [Pro Git](https://git-scm.com/book/en/v2): the official git book, written by Scott Chacon and Ben Straub and published by Apress (free to read online -- dead tree version available for $)
 
+[ohshitgit.com](http://ohshitgit.com/)
+
 ***
 #Git with GUI
 Many of you would like to skip the command line in order to help with the project.
