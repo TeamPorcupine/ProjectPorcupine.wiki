@@ -1,4 +1,4 @@
-Asteroids provide plenty of resources, although they tend to be in small amounts. These resources can be mined, and sent elsewhere at a profit for things that are difficult to manufacture in a space base. There are two primary models discussed for how to get resources at an asteroid based, namely the Move Ship and the Expedition models
+Asteroids provide plenty of resources, although they tend to be in small amounts. These resources can be mined, and sent elsewhere at a profit for things that are difficult to manufacture in a space base. There are two primary models discussed for how to get resources at an asteroid based, namely the Move Ship and the Expedition models. The current thinking is to allow for both models to occur, as they complement each other nicely, although a decision might be made at a future date to support one or the other.
 
 # Move Ship
 
