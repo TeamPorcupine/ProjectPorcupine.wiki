@@ -70,6 +70,8 @@
 
 - [X] Door
 
+- [ ] Airlock Door
+
 - [X] Floor
 
 - [X] Cloning Pod - _@longtomjr_ [#1005](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1005)
