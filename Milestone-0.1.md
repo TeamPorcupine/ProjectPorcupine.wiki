@@ -66,7 +66,7 @@
 
 - [X] O2 Compressor - _@TheRiven_ [#790](https://github.com/TeamPorcupine/ProjectPorcupine/pull/790)
 
-- [X] Wall _@spool5520 @Dormanil_ [#722](https://github.com/TeamPorcupine/ProjectPorcupine/pull/722) [#1123](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1123)
+- [X] Wall - _@spool5520 @Dormanil_ [#722](https://github.com/TeamPorcupine/ProjectPorcupine/pull/722) [#1123](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1123)
 
 - [X] Door
 
@@ -76,9 +76,9 @@
 
 - [X] Cloning Pod - _@longtomjr_ [#1005](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1005)
 
-- [X] Power Cell Press _@dusho_ [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084)
+- [X] Power Cell Press - _@dusho_ [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084)
 
-- [X] Power Generator _@tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
+- [X] Power Generator - _@tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
 
 - [ ] Copper Wire
 
