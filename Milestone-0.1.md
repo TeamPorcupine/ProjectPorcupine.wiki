@@ -78,7 +78,7 @@
 
 - [X] Door _@longtomjr_ [#733}(https://github.com/TeamPorcupine/ProjectPorcupine/pull/733)
 
-- [ ] Airlock Door _@Yurgeta_ [#1329](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1329)
+- [X] Airlock Door _@Yurgeta_ [#1329](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1329)
 
 - [X] Floor
 
