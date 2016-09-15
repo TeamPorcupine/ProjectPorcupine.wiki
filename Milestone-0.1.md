@@ -76,7 +76,7 @@
 
 - [X] Cloning Pod - _@longtomjr_ [#1005](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1005)
 
-- [ ] Power Cell Press
+- [X] Power Cell Press _@dusho_ [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084)
 
 - [X] Power Generator
 
