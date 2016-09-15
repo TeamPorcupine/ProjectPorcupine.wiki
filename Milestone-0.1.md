@@ -86,7 +86,7 @@
 
 - [X] Steel Plate - _@TheRiven_ [#1028](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1028)
 
-- [ ] Ice
+- [X] Ice - _@TheRiven_ [#1316](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1316)
 
 - [X] Uranium - _@TheRiven_ [#1042](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1042)
 
