@@ -47,15 +47,23 @@
 
 - [X] Split into 1 class per file
 
-- [ ] Create XML tag allowing for multiple inputs and outputs, plus provide the machine max and output ratio (use inventory prefab max stack size as default max)
+- [X] Create XML tag allowing for multiple inputs and outputs, plus provide the machine max and output ratio (use inventory prefab max stack size as default max)
 
-- [ ] Need to take walking into account. I.e. if you need ice and steel, go fetch one, drop it off, fetch second, drop it off. Different path from being able to carry both.
+- [X] Need to take walking into account. I.e. if you need ice and steel, go fetch one, drop it off, fetch second, drop it off. Different path from being able to carry both.
 
 - [ ] Add code that can figure out if we need to drop off inventory or can pick up more
 
 - [ ] Let the Character modify cost for path and action
 
-- [ ] Integrate into game (Sounds easy!)  
+- [X] Integrate into InventoryManager  
+
+- [X] Add support for changes to InventoryManager that hasn't happened yet  
+
+- [ ] Move jobs to rooms
+
+- [ ] Create job manager
+
+- [ ] Be able to batch and sort jobs intelligently
 
 ## [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
 - [X] Character - _@Tranberry_ [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
