@@ -78,7 +78,7 @@
 
 - [X] Power Cell Press _@dusho_ [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084)
 
-- [X] Power Generator
+- [X] Power Generator _@tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
 
 - [ ] Copper Wire
 
