@@ -39,7 +39,11 @@
 
 ## Furniture and Inventory
 
-- [ ] [Pipes and Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/issues/704) - _@SteelFall_  
+- [X] [Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1338)
+
+- [ ] [Pipes] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1299)
+
+> The basic system for utilities (pipes and cables) has been implemented. Functionality to connect grids is still needed, along with a Gas/Liquids (fluids) system.
 
 ## [New Job System(tm)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/726)  
 
