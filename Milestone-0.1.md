@@ -76,7 +76,7 @@
 
 - [X] Wall - _@spool5520 @Dormanil_ [#722](https://github.com/TeamPorcupine/ProjectPorcupine/pull/722) [#1123](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1123)
 
-- [X] Door _@longtomjr_ [#733}(https://github.com/TeamPorcupine/ProjectPorcupine/pull/733)
+- [X] Door _@longtomjr_ [#733](https://github.com/TeamPorcupine/ProjectPorcupine/pull/733)
 
 - [X] Airlock Door _@Yurgeta_ [#1329](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1329)
 
