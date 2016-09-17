@@ -30,9 +30,9 @@ are exposed to LUA. They should be used to change the temperature and the therma
  - The "temperature" is in K, ranges from 0 (the empty space) to Infinity.
  - The "thermal diffusivity" represents how "heat" "travels" trough the object. The value must be between 0 (no heat exchange) to 1 (maximum flow rate).
 
-In Xml, one can set the "thermal diffusivity" of an object. By default it is 1 (air, non blocking object). But it is likely for walls to have a value very close to zero (but not zero: they may leak a bit of heat).
+In XML, one can set the "thermal diffusivity" of an object. By default it is 1 (air, non blocking object). But it is likely for walls to have a value very close to zero (but not zero: they may leak a bit of heat).
 
-To set the thermal diffusivity you can specify the Xml parameter in "Furniture.xml":
+To set the thermal diffusivity you can specify the XML parameter in "Furniture.xml":
 
 `         <Params>`
 `           <Param name="thermal_diffusivity" value="0.0" />`
