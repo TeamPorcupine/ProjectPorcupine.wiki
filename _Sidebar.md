@@ -1,4 +1,4 @@
-## The Game:
+### The Game:
 * [Features](Features)
 * [Design Document](Design-Doc)
 * [Roadmap](Roadmap)  
@@ -7,18 +7,7 @@
 * [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
 
-## For the Contributors
-* [Git Problems and Fixes](Git-Problems-and-Fixes)  
-* [Art](Art)  
-* [How Does it Work](How-does-it-work%3F)  
-* [Keeping your Fork clean with VS2015 Team-Explorer](Keeping-your-Fork-clean-with-VS2015-Team-Explorer)  
-* [Localization](Localization)  
-* [StyleCop](StyleCop)
-* [How to Test a Pull Request](How-to-Test-a-Pull-Request)  
-* [Ideas](Ideas)  
-* [Standards and Conventions](Standards-and-Conventions)
-* [How can non-programmers help?](How-To-Help-Non-Programmer)
-* [Organizing a team](Team-Organization)
-* [Other Tools and Related Projects](OtherTools)
-* [Gameplay Discussions](Gameplay-Discussions)
-* [Useful Saves](Useful-Saves)
+### [Contributors' Portal](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal)
+* [Important Links](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#important-links)
+* [Guides and Helpful Pages](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#guides-and-helpful-pages)
+* [Game Design](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#gamedesign)
