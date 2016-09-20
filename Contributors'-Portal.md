@@ -4,6 +4,7 @@
 * [Useful Saves](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Useful-Saves)
 * [Localization](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Localization)
 * [Art](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Art)
+* [Contributing Guidelines(https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributing-Guidelines)
 
 ## Guides and Helpful Pages
 ### Git
