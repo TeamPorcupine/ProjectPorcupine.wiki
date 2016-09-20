@@ -5,3 +5,4 @@
 * Read and **follow** [CONTRIBUTING.md](https://github.com/TeamPorcupine/ProjectPorcupine/blob/master/CONTRIBUTING.md).
 * If you are looking for something to do, see the [**current Milestone.**](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Milestones)
 * Any questions? See [FAQ.](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/FAQ)
+* If you need to look anything up on the wiki, use the [Contributors' Portal](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal). I recommend bookmarking this page. 
