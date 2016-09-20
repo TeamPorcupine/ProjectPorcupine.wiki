@@ -9,6 +9,8 @@ Project Porcupine was created to serve two purposes:
 
 **However, our true ultimate goal is to produce a community-developed base building game in a similar style to Dwarf Fortress or RimWorld!**  
 
+[View the trailer on YouTube!](https://youtu.be/UIKgPoq1b2s)
+
 # More on Project Porcupine
 ## The Game:
 * [Features](Features)
