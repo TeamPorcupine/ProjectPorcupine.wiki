@@ -90,7 +90,7 @@
 
 - [X] Power Cell Press - _@dusho_ [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084)
 
-- [X] Power Generator - _@tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
+- [X] Power Generator - _@Tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
 
 - [ ] Copper Wire
 
@@ -102,7 +102,7 @@
 
 - [X] Uranium - _@TheRiven_ [#1042](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1042)
 
-- [ ] Vents - 
+- [X] Vents - _@Tranberry_ https://github.com/TeamPorcupine/ProjectPorcupine/pull/1379
 
 ### Miscellaneous
 
