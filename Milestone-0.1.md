@@ -102,7 +102,7 @@
 
 - [X] Uranium - _@TheRiven_ [#1042](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1042)
 
-- [X] Vents - _@Tranberry_ https://github.com/TeamPorcupine/ProjectPorcupine/pull/1379
+- [X] Vents - _@Tranberry_ [#1379](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1379)
 
 ### Miscellaneous
 
