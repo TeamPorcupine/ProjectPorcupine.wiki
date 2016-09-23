@@ -1,7 +1,7 @@
 > _"Dem apples are.... apples"_ - WardBenjamin
 
 ## **GOALS**
-
+### ## 
 
 Idea | Status
 ----|-----|
@@ -18,6 +18,8 @@ _Threats_
 
 ## **GAME MECHANICS**
 You start in a room with an airlock with no resources, you must go mining in the asteroids, where you get raw metal. You smelt the metal to get refined metal. You can also get resources with the mining drone. The oxygen generator is used to create oxygen, however, it requires to be powered by uranium.
+
+### 
 
 ## **CURRENT SHORTCUTS**
 
