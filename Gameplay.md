@@ -19,7 +19,10 @@ _Threats_
 ## **GAME MECHANICS**
 You start in a room with an airlock with no resources, you must go mining in the asteroids, where you get raw metal. You smelt the metal to get refined metal. You can also get resources with the mining drone. The oxygen generator is used to create oxygen, however, it requires to be powered by uranium.
 
-### 
+### **BATTLE**
+* Weapons and armor decrease movement speed of characters and increase fatigue.
+* Allows direct control of units.
+* "Battle Plans" (New UI) can be created which tell units which weapon/armor to pick up (potentially from a locker), then where to go (zone/region).
 
 ## **CURRENT SHORTCUTS**
 
