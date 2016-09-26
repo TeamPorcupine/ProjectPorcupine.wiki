@@ -36,4 +36,5 @@ Quill18 has started a tutorial series called "C# for Complete Beginners" on his 
 * [Tutorial #4 - Class Encapsulation](https://www.youtube.com/watch?v=Z_Y_v8AsISU)
 * [Tutorial #5 - Sub-Classes & Inheritance](https://www.youtube.com/watch?v=eKT3EveuVuE)
 * [Tutorial #6 - Screen Blinks & Frame Rate](https://www.youtube.com/watch?v=kgHcQ0aWnMk)
+* [Tutorial #7 - Timing, and Death!](https://www.youtube.com/watch?v=SgpgnD7F6FA)
 * more to come...
