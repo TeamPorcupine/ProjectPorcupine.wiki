@@ -15,15 +15,15 @@
 
 > "Don't be a jerk. Find some work!" - abackwood
 
-- [ ] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949) [#968](https://github.com/TeamPorcupine/ProjectPorcupine/pull/968) [#1079](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1079)
+- [X] [Live Power System](https://github.com/TeamPorcupine/ProjectPorcupine/issues/602) - _@Grenkin1988_ [#949](https://github.com/TeamPorcupine/ProjectPorcupine/pull/949) [#968](https://github.com/TeamPorcupine/ProjectPorcupine/pull/968) [#1079](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1079)
 > New power system is in place. Next would be save/load but I would prefer to wait with it before we finished or data format discussion.
-
+> Further enhancements of power and integration with utilities can take place for 0.2 _@koosemose_
 - [X] Character able to walk on empty tiles
 
 - [X] Character build floor incl. job creation for floor building
 
 - [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurize?)
-> Airlock doors can be pressure locked, Air pump to depressurize/re-pressurize airlock room is in, need room logic to ease communication between doors and pump.
+> Final step in PR #1441
 
 - [ ] Atmosphere requirement for some buildings
 
@@ -33,17 +33,17 @@
 
 - [ ] Job logic to handle bringing material for multiple constructions (Don't bring stuff for only one floor tile on each trip outside.
 
-- [ ] Generate initial construction
+- [X] Generate initial construction
+> Further analyzation of what this even means and what we want our initial starting space to look like can come in later versions.
 
-- [ ] Expand atmosphere system. (Flow air between rooms)  
+- [X] Expand atmosphere system. (Flow air between rooms)  
 
 ## Furniture and Inventory
 
 - [X] [Vents] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1338)
 
-- [ ] [Pipes] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1299)
-
-> The basic system for utilities (pipes and cables) has been implemented. Functionality to connect grids is still needed, along with a Gas/Liquids (fluids) system.
+- [X] [Pipes] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1299)
+> Integration with power, and development of other systems to use Utilities will come in 0.2
 
 ## [New Job System(tm)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/726)  
 
@@ -55,9 +55,11 @@
 
 - [X] Need to take walking into account. I.e. if you need ice and steel, go fetch one, drop it off, fetch second, drop it off. Different path from being able to carry both.
 
-- [ ] Add code that can figure out if we need to drop off inventory or can pick up more
+- [X] Add code that can figure out if we need to drop off inventory or can pick up more
+> This seems a little unclear exactly what's meant, but it seems it is fulfilled by the character FSM
 
 - [ ] Let the Character modify cost for path and action
+> This may need to be delayed until further progress on our pathfinding algorithm
 
 - [X] Integrate into InventoryManager  
 
