@@ -92,7 +92,7 @@
 
 - [X] Power Generator - _@Tranberry_ [#1158](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1158)
 
-- [ ] Copper Wire
+- [X] Copper Wire - _@dusho_ [1439](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1439)
 
 - [X] Raw Iron - _@TheRiven_ [#1028](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1028)
 
