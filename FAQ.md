@@ -28,7 +28,7 @@ Don't worry! There's plenty of other jobs to do, such as:
 
 And of course it's never too late to learn Unity and C#!
 
-Quill18 has started a tutorial series called "C# for Complete Beginners" on his YouTube channel. The episodes can be found here:
+Quill18 has a tutorial series called "C# for Complete Beginners" on his YouTube channel. The episodes can be found here:
 
 * [Tutorial #1 - Initial Program & Variables!](https://www.youtube.com/watch?v=eycAAKpoJxA)
 * [Tutorial #2 - Conditionals (If/Else) and Simple Loops (While)](https://www.youtube.com/watch?v=n0aHlWbaD-g)
@@ -37,4 +37,4 @@ Quill18 has started a tutorial series called "C# for Complete Beginners" on his 
 * [Tutorial #5 - Sub-Classes & Inheritance](https://www.youtube.com/watch?v=eKT3EveuVuE)
 * [Tutorial #6 - Screen Blinks & Frame Rate](https://www.youtube.com/watch?v=kgHcQ0aWnMk)
 * [Tutorial #7 - Timing, and Death!](https://www.youtube.com/watch?v=SgpgnD7F6FA)
-* more to come...
+* [Tutorial #8 - Arrays!](https://www.youtube.com/watch?v=o1c7PYHhmow)
