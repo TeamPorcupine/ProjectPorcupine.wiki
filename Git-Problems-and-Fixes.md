@@ -111,3 +111,7 @@ If your PR has additional files already, you must locate the commit where the fi
 9. Remove files by using the command `git rm <filepath>` and then type `git rebase --continue` when you are done. type `:wq` when the commit appears in vim.
 
 10.keep removing, continuing, and saving the new commit until the rebase is done. Then go back to step 7.
+
+###I have a mess on my hands!
+
+![Pretty flowchart for resolving a git mess, from http://ndpsoftware.com/git-cheatsheet.html](http://justinhileman.info/article/git-pretty/git-pretty.png)
