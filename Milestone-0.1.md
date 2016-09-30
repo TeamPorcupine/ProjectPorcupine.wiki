@@ -108,4 +108,4 @@
 
 ### Miscellaneous
 
- - [ ] [Git branch naming conventions (git-flow)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694)
+ - [X] [Git branch naming conventions (git-flow)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/694)
