@@ -37,9 +37,25 @@ To see which occurred, click on the red x, and show detail so you are taken to t
 - `1 unit test failed!` - your PR breaks a unit test. obviously.
 - `No output has been received in the last __` - Travis being dumb.
 
-Remember, Travis checks your PR after it is merged into master, so if it detects an error that you don't have, make sure to rebase your branch on top of the latest version of master. You can check unit tests by going to `Window > Editor Test Runner` in Unity.
+Remember, Travis checks your PR after it is merged into master, so if it detects an error that you don't have, make sure to merge the latest version of master into your branch. You can check unit tests by going to `Window > Editor Test Runner` in Unity.
 
 When you fix your error, commit your changes as normal and Travis will retry the build.
+
+You can also run the Travis script locally by running
+```sh
+$ ./Scripts/test.sh
+```
+from the command line. You cannot have the Unity editor open for this to work, however. If you get a complaint that it cannot find your Unity, find the Unity executable wherever you installed it on your system and run
+```sh
+$ export unityPath="/path/to/your/Unity.exe"
+```
+then try `test.sh`.
+
+You can set `test.sh` to run automatically before pushing. This makes sure that you _never_ push code that causes Travis builds to fail. To set this up run
+```sh
+$ cp Scripts/test.sh .git/hooks/pre-push
+```
+If tests are failing and for some reason you want to push anyway you can do `git push --no-verify`.
 
 If your build failed due to Travis being dumb, then you don't have to change your code. Instead you can either continue pushing commits if you are still working, or simply close and reopen your PR. Either will cause Travis to rebuild your PR. Hopefully Travis will actually work the second time around.
 
