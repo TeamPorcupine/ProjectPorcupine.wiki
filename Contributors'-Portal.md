@@ -9,6 +9,7 @@
 ## Guides and Helpful Pages
 ### Git
 * [Git Problems and Fixes](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Git-Problems-and-Fixes)
+* [Git Workflow Tips and Tricks](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Git-workflow-tips-and-tricks)
 * [Testing PRs](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-to-Test-a-Pull-Request)
 * [VS 2016 Team Explorer](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Keeping-your-Fork-clean-with-VS2015-Team-Explorer)
 
