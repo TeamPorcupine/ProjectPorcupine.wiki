@@ -45,32 +45,6 @@
 - [X] [Pipes] (https://github.com/TeamPorcupine/ProjectPorcupine/pull/1299)
 > Integration with power, and development of other systems to use Utilities will come in 0.2
 
-## [New Job System(tm)](https://github.com/TeamPorcupine/ProjectPorcupine/issues/726)  
-
-- [X] Replace Condition with Needs  
-
-- [X] Split into 1 class per file
-
-- [X] Create XML tag allowing for multiple inputs and outputs, plus provide the machine max and output ratio (use inventory prefab max stack size as default max)
-
-- [X] Need to take walking into account. I.e. if you need ice and steel, go fetch one, drop it off, fetch second, drop it off. Different path from being able to carry both.
-
-- [X] Add code that can figure out if we need to drop off inventory or can pick up more
-> This seems a little unclear exactly what's meant, but it seems it is fulfilled by the character FSM
-
-- [ ] Let the Character modify cost for path and action
-> This may need to be delayed until further progress on our pathfinding algorithm
-
-- [X] Integrate into InventoryManager  
-
-- [X] Add support for changes to InventoryManager that hasn't happened yet  
-
-- [ ] Move jobs to rooms
-
-- [ ] Create job manager
-
-- [ ] Be able to batch and sort jobs intelligently
-
 ## [Artwork](https://github.com/TeamPorcupine/ProjectPorcupine/issues/607)  
 - [X] Character - _@Tranberry_ [#684](https://github.com/TeamPorcupine/ProjectPorcupine/pull/684)
 
