@@ -12,6 +12,11 @@ You provide for the needs of your base, building an incrementally larger base as
 
 There may be a number of [scenarios](Game-Scenario) that you can enter. 
 
+# Sound
+
+excel document for organizing all the sounds for the game.
+https://docs.google.com/spreadsheets/d/1TXwJnrMUbtvmQkYY0zqw5KlBm-eqd-JOlEiWSUjAbOo/edit?usp=sharing
+
 # Features
 ## Pirates ( Tentative 0.3 build)
 
