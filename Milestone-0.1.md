@@ -22,7 +22,7 @@
 
 - [X] Character build floor incl. job creation for floor building
 
-- [ ] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurize?)
+- [X] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurize?)
 > Final step in PR #1441
 
 - [ ] Atmosphere requirement for some buildings
