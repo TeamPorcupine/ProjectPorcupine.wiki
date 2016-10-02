@@ -31,8 +31,6 @@
 
 - [ ] Path-finding logic to handle differentiating between inside and outside (Only exit the airlock when required)
 
-- [ ] Job logic to handle bringing material for multiple constructions (Don't bring stuff for only one floor tile on each trip outside.
-
 - [X] Generate initial construction
 > Further analyzation of what this even means and what we want our initial starting space to look like can come in later versions.
 
