@@ -29,8 +29,6 @@
 
 - [X] [No deconstruction of walls under pressure](https://github.com/TeamPorcupine/ProjectPorcupine/issues/685) - _@mikejbrown_ [#701](https://github.com/TeamPorcupine/ProjectPorcupine/pull/701)
 
-- [ ] Path-finding logic to handle differentiating between inside and outside (Only exit the airlock when required)
-
 - [X] Generate initial construction
 > Further analyzation of what this even means and what we want our initial starting space to look like can come in later versions.
 
