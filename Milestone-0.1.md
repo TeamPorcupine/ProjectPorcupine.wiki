@@ -25,7 +25,7 @@
 - [X] Airlocks, (different door from internal doors or a small room with two doors that we frequently depressurize?)
 > Final step in PR #1441
 
-- [ ] Atmosphere requirement for some buildings
+- [X] Atmosphere requirement for some buildings
 
 - [X] [No deconstruction of walls under pressure](https://github.com/TeamPorcupine/ProjectPorcupine/issues/685) - _@mikejbrown_ [#701](https://github.com/TeamPorcupine/ProjectPorcupine/pull/701)
 
