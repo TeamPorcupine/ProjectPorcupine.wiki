@@ -1,6 +1,7 @@
 > _"Oof, that's a tough call"_ - Quill 18  
 
-# [Milestone 0.1](Milestone-0.1)  
+# [Milestone 0.2](Milestone-0.2)
+# [Milestone 0.1](Milestone-0.1) (now closed)  
 
 # Miscellaneous - Unofficial
 ### UI
