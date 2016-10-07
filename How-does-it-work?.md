@@ -146,6 +146,41 @@ Adds the passed parameter with a key matching the parameter's name;
 In addition to the functions exposed to Lua Parameter has a WriteXml function to write the Parameters to a save file, and a ReadXml to read from save file or a data file. The ReadXml function, when passed the reader will return a Parameter object which will contain all Parameters defined for the object. The returned object should be stored and be accessible through a property called Parameters, to ensure all objects parameters can be access the same way. To match the current implementation in furniture, when loading from xml files ReadXml should be called when the Params element is encountered.
 ***
 
+## [WIP] Adding external (moddable) UI Dialog Box (@frankitox16)
+### How to make the Dialog Box
+A custom dialog box consists in 2 files, each one with the same name (doesn't need to be the same as the Dialog Box's title): your_name.xml and your_name.lua
+#### The XML File
+The XML file should contain:
+
+ * The base object:
+`   <DialogBoxLuaInformation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">`
+
+ * A `<Title>` tag, that will represent the Dialog Box's name too:
+`<Title>Test</Title>`
+
+ * Multiple `<Content>` tags, which determine the "Controls" (images, text, buttons...) of the Dialog Box
+Each Content must have:
+     + A "type" argument that can vary from "Image","Button","Input","Text" (So, if we wanted to add some text we would add: `<Content type="Text">`)
+     + A `<Position>` tag with <x>,<y> and <z> child nodes, that would indicate the position of "Control" from the top-left corner
+
+          `<Position>
+           <x>150</x>
+           <y>-50</y>
+           <z>0</0>
+          </Position>`
+     + A `<Size>` tag, with <x> and <y> nodes, that would mean width and height respectively
+     + A `<Data xsi:type="xsd:string">` element with
+         +Text displayed if it's a `<Content type="Text">`
+         +Image path inside StreamingAssets folder if it's a `<Content type="Image">`
+         +Button name if it's a `<Content type="Button">` (this name will be used in LUA to call OnClick functions)
+         +Nothing if it's a `<Content type="Input">`
+ * There must be a list of `<Buttons>` elements, to indicate which buttons should be displayed (Yes, No, OK, Cancel)
+ * And an `<Actions>` tag, which contains the LUA functions that will be called
+Available events are "OnShow" and "OnClosed" for the dialog, "On<ButtonName>Clicked" for every button.
+Eg:
+    <Actions>
+      <Action event="OnClosed" functionName="Testing_DialogClosed" />
+    </Actions>
 
 ## Adding UI Dialog Box
 ### How To make a new Dialog Box
