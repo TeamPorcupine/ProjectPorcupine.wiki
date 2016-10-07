@@ -150,6 +150,9 @@ In addition to the functions exposed to Lua Parameter has a WriteXml function to
 ### How to make the Dialog Box
 A custom dialog box consists in 2 files, each one with the same name (doesn't need to be the same as the Dialog Box's title): your_name.xml and your_name.lua
 #### The XML File
+
+![Image](http://i.imgur.com/IWAjmXo.png)
+
 The XML file should contain:
 
  * The base object:
