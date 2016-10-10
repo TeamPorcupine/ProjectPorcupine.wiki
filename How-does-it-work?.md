@@ -161,10 +161,10 @@ The XML file should contain:
  * A `<Title>` tag, that will represent the Dialog Box's name too:
 `<Title>Test</Title>`
 
- * Multiple `<Content>` tags, which determine the "Controls" (images, text, buttons...) of the Dialog Box
+ * Multiple `<Control>` tags, which determine the "Controls" (images, text, buttons...) of the Dialog Box
 Each Content must have:
      + A "name" argument that identifies the control.
-     + A "type" argument that can vary from "Image","Button","Input","Text" (So, if we wanted to add some text we would add: `<Content name="myText" type="Text">`)
+     + A "type" argument that can vary from "Image","Button","Input","Text" (So, if we wanted to add some text we would add: `<Control name="myText" type="Text">`)
      + A `<Position>` tag with <x>,<y> and <z> child nodes, that would indicate the position of "Control" from the top-left corner
 
           `<Position>
@@ -193,7 +193,7 @@ So, as a template you can use:
 <?xml version="1.0" encoding="Windows-1252"?>
 <ModDialogBoxInformation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Title>Testing</Title>
-  <Content name="Img1" type="Image">
+  <Control name="Img1" type="Image">
     <Position>
       <x>100</x>
       <y>-50</y>
@@ -204,7 +204,7 @@ So, as a template you can use:
       <y>50</y>
     </Size>
     <Data xsi:type="xsd:string">UI\DialogBoxes\img\test.jpg</Data>
-  </Content>
+  </Control>
   <Buttons>Yes</Buttons>
   <Buttons>No</Buttons>
   <Buttons>Cancel</Buttons>
