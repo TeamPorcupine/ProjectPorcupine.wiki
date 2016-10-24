@@ -4,14 +4,26 @@
 # [Milestone 0.1](Milestone-0.1) (now closed)  
 
 # Miscellaneous - Unofficial
-### UI
+
+## Pathfinding
+
+### Finding Closest Inventory
+* 10/24/16 - New search algorithm discussed.
+
+> When a job requires materials that a character needs to pick up from some location that is undetermined: The system should find the X number of closest tiles that hold that inventory, calculated as the bird flies. Then use the A* pathfinding algorithm to narrow down those options to the one fastest. 
+              
+## Stockpiles
+
+
+
+## UI
 * Modular UI - _@Dustinwloring1988_
 
 > Since this is differnt then code driven UI I put it in a differnt section. Moving all UI objects out of the scene and loading them in at runtime. This way there easyer to change without modifing the scene. We still have a couple to go.
 
 * Progress bar in the information window when clicking on characters and machinery.
 
-### Furniture and Inventory  
+## Furniture and Inventory  
 * Naming standards - _@racerand, @svmnotn_  
 
 > We're working hard on implementing a naming standard for Inventory and Furniture, and would like comments on what we've done so far in [#505](https://github.com/TeamPorcupine/ProjectPorcupine/pull/505).  
@@ -27,12 +39,12 @@
 
 > See [#1090](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1090)
 
-### Character  
+## Character  
 * Health System - _@FilippLeon, @gunthergun, @BeefEX_  
 
 > Working on introducing Health system (https://github.com/TeamPorcupine/ProjectPorcupine/issues/544). Volunteers/Suggestions appreciated.  
 
-### Gameplay 
+## Gameplay 
 * Trading System - _@sboigelot (anyone feel welcome to join)_  
 
 > Working on a rimworld-like trading system: build a landing pad, trade ship comes and land, right click on a trade ship to issue a trade job and it open the trade interface. The traders are random variation on trader prototypes defined in xml. More info about the status available on the issue [#1075](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1075). 
