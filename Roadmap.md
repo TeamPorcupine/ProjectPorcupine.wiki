@@ -10,7 +10,13 @@
 ### Finding Closest Inventory
 * 10/24/16 - New search algorithm discussed.
 
-> When a job requires materials that a character needs to pick up from some location that is undetermined: The system should find the X number of closest tiles that hold that inventory, calculated as the bird flies. Then use the A* pathfinding algorithm to narrow down those options to the one fastest. 
+> When a job requires materials that a character needs to pick up from some location that is undetermined:
+(NOTE: This is based on the location of the character.
+1. Search the current room for that inventory, if found return tile.
+2. Determine which rooms connect to this one based on doorways.
+3. Search those rooms for inventory (might need to determine which room is closer as a later improvement.)
+4. Repeat.
+5. If after searching a room a doorway leads outside. The system should find the X number of closest tiles that hold that inventory, calculated as the bird flies from some point in that room. Then use the A* pathfinding algorithm to narrow down those options to the one fastest. 
               
 ## Stockpiles
 
