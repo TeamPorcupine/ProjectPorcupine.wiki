@@ -1,6 +1,6 @@
 ## The Game:
 * [Features](Features)
-* [Game Summary](Design-Doc)
+* [Design Document](Design-Doc)
 * [Roadmap](Roadmap)
     * [Milestone 0.2](Milestone-0.2)
     * [Milestone 0.1](Milestone-0.1) (now closed)
