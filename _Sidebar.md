@@ -6,6 +6,7 @@
 * [Systems](Systems)  
 * [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
+* [Design Document](Design document)
 
 ## Contributors' Portal
 * [Important Links](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#important-links)
