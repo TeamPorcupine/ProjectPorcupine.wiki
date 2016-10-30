@@ -23,6 +23,7 @@
 ## GameDesign 
 ### More on the Game)
 * [Design Document](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Design-Document)
+* [Design Document Summary](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Design-Document-Summary)
 * [Gameplay](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Gameplay)
 * [How does it work?](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-does-it-work%3F)
 * [Features](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Features)
