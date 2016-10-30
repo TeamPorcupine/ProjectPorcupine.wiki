@@ -3,10 +3,10 @@ For an in-depth description of the Approved Features go here: [Design Document](
 # Approved
 
 * Circle icon for tile being hovered over/currently in selection.
+* Gear
 * Rebindable Hotkeys - [#13](https://github.com/TeamPorcupine/ProjectPorcupine/issues/13)
 * Auto-Replace of some objects when placing a different object - [#23](https://github.com/TeamPorcupine/ProjectPorcupine/pull/23)
 * Allow ships to dock [#1063](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1063)
-
 
 # Not Approved
 
