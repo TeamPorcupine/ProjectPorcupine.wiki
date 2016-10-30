@@ -1,5 +1,5 @@
 This is where we list all design decisions that have been proposed and/or agreed upon. 
-
+For an in-depth description of the Approved Features go here: * [Design Document](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Design-Document)
 # Approved
 
 * Circle icon for tile being hovered over/currently in selection.
