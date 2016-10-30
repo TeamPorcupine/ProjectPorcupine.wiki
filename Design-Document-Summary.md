@@ -5,7 +5,7 @@ This is where we list all design decisions that have been proposed and/or agreed
 * Circle icon for tile being hovered over/currently in selection.
 * Rebindable Hotkeys - [#13](https://github.com/TeamPorcupine/ProjectPorcupine/issues/13)
 * Auto-Replace of some objects when placing a different object - [#23](https://github.com/TeamPorcupine/ProjectPorcupine/pull/23)
-
+* Allow ships to dock [#1063](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1063)
 
 
 # Not Approved
@@ -24,8 +24,8 @@ This is where we list all design decisions that have been proposed and/or agreed
 
 ### Other
 * Technology - [#44](https://github.com/TeamPorcupine/ProjectPorcupine/issues/44), [#536](https://github.com/TeamPorcupine/ProjectPorcupine/issues/536)
-
-
+* Trading (we want it, but the details need work) - [#88](https://github.com/TeamPorcupine/ProjectPorcupine/issues/88), [#776](https://github.com/TeamPorcupine/ProjectPorcupine/issues/776), [#1075](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1075)
+* Multiplayer (concurrent players) [#387](https://github.com/TeamPorcupine/ProjectPorcupine/issues/387)
 
 
 
