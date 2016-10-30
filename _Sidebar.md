@@ -11,4 +11,3 @@
 * [Guides and Helpful Pages](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#guides-and-helpful-pages)
 * [Game Design](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#gamedesign)
 * [Design Document Summary](Design Document Summary)
-* [Design Document](Design Document)
