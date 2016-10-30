@@ -1,5 +1,5 @@
 ## The Game:
-* [Features](Features)
+* [Game Summary](Features)
 * [Design Document](Design-Doc)
 * [Roadmap](Roadmap)
     * [Milestone 0.2](Milestone-0.2)
