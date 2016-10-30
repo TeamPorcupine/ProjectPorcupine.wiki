@@ -21,8 +21,7 @@
 * [Adding Placeholder Art](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Adding-new-art-with-your-new-feature)
 
 ## GameDesign 
-### More on the Game
-* [Systems](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Systems)
+### More on the Game)
 * [Gameplay](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Gameplay)
 * [How does it work?](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-does-it-work%3F)
 * [Features](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Features)
