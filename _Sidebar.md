@@ -3,7 +3,6 @@
 * [Roadmap](Roadmap)
     * [Milestone 0.2](Milestone-0.2)
     * [Milestone 0.1](Milestone-0.1) (now closed)
-* [Systems](Systems)  
 * [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
 * [Design Document](Design document)
