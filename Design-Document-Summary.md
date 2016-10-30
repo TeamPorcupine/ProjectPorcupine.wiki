@@ -21,6 +21,7 @@ For an in-depth description of the Approved Features go here: [Design Document](
 
 * General Conversation -  [#1589](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1589)
 * QC being exploitative & a trade partner - [#776](https://github.com/TeamPorcupine/ProjectPorcupine/issues/776)
+* QC Ticker - [#982](https://github.com/TeamPorcupine/ProjectPorcupine/issues/982)
 
 ### Other
 * Technology - [#44](https://github.com/TeamPorcupine/ProjectPorcupine/issues/44), [#536](https://github.com/TeamPorcupine/ProjectPorcupine/issues/536)
