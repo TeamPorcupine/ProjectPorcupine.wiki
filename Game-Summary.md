@@ -16,21 +16,3 @@ There may be a number of [scenarios](Game-Scenario) that you can enter.
 
 excel document for organizing all the sounds for the game.
 https://docs.google.com/spreadsheets/d/1TXwJnrMUbtvmQkYY0zqw5KlBm-eqd-JOlEiWSUjAbOo/edit?usp=sharing
-
-# Features
-## Pirates ( Tentative 0.3 build)
-
-Pirates can come to the ship in many ways. These include
-
-* The traditional large ship blasting you to get you to surrender so they can steal all of your stuff.
-* Sneaky pirates- Using a small, hard to detect ship, they sneak on board your ship.
-* They could be residents of your station already, tourists or the likes.
-* They could come in as a trade ship, but instead raid the ship.
-
-What will they do?
-
-* Steal stuff
-* Most won't be set to destroy anything that doesn't give them an advantage, either in stealing more stuff or in leaving safely.
-* Some will be bent on sabotage (Corporate raiders)
-* Kidnap people (Hostages?)
-* Assault passengers, if they fail check, will leave them either hurt or demoralized (And maybe even if they win, to a lesser extent)
