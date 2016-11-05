@@ -31,11 +31,11 @@ Airlock | #166 | #976 | #166 |
 Stockpile | Before Time | | #969 |
 Power Generator | #78 | | #722 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/3c4c1d03b40c6535538a1ca0952f3ba8403295a6/Assets/StreamingAssets/Images/Furniture/Power%20Generator.png)
 Oxygen Generator | Before Time | | #679 |
-Mining Drone | Before Time | | Before Time |
+Mining Drone | Before Time | | #1352 |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/master/Assets/StreamingAssets/Images/Furniture/Mining%20Drone%20Station.png)
 Cloning Pod | #253 | #688 | #1005 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/85215f7670c91cbd0f26bff1d780316c9edeb4d5/Assets/StreamingAssets/Images/Furniture/cloning_pod.png)
 Metal Smelter | #245 | | #679 |
 Heater | #340 | | #340 | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/37257ba1e273c4e3792424db71f3be0183ff6e7f/Assets/StreamingAssets/Images/Furniture/Heater.png)
-Power Cell Press | [#370](https://github.com/TeamPorcupine/ProjectPorcupine/pull/370) | | [#370](https://github.com/TeamPorcupine/ProjectPorcupine/pull/370) |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/e9206c1f732dda916019f0653a707ac8fe8a8f88/Assets/StreamingAssets/Images/Furniture/Power%20Cell%20Press.png)
+Power Cell Press | [#370](https://github.com/TeamPorcupine/ProjectPorcupine/pull/370) | | [#1084](https://github.com/TeamPorcupine/ProjectPorcupine/pull/1084) |![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/master/Assets/StreamingAssets/Images/Furniture/Power%20Cell%20Press.png)
 Small Landing Pad | [#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428) | | [#428](https://github.com/TeamPorcupine/ProjectPorcupine/pull/428) | ![](https://raw.githubusercontent.com/TeamPorcupine/ProjectPorcupine/836fd761ba604046fde87dd6052a4c84c28b0ce4/Assets/StreamingAssets/Images/Furniture/Small%20Landing%20Pad.png)
 Oxygen Compressor | #751 | #763 | #790 |
 Solar Panel | #947 | #947 | #947 |
