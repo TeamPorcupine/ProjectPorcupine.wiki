@@ -31,6 +31,22 @@ function gitpr-done ()
 	git branch -D ${cb}
 	git pull --ff-only upstream master && git push origin master --no-verify
 }
+
+# Fetch upstream then merge into current branch
+function gitMerge () 
+{
+	git fetch upstream master
+	git merge upstream/master
+}
+
+# Add Files, Commit, then push to current branch
+# Call Like gitDone "Commit Message"
+function gitDone () 
+{
+	git add .
+	git commit -m "$1"
+	git push
+}
 ```
 
 Reverting a failed merge
