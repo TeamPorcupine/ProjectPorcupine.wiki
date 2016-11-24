@@ -46,6 +46,13 @@ function gitDone ()
 	git commit -m "$1"
 	git push
 }
+
+# Add all code files (this should avoid weird commits)
+function gitAddCode () 
+{
+	git add *.cs
+	git add *.lua
+}
 ```
 
 Reverting a failed merge
