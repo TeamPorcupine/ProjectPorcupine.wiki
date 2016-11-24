@@ -43,7 +43,6 @@ function gitMerge ()
 # Call Like gitDone "Commit Message"
 function gitDone () 
 {
-	git add .
 	git commit -m "$1"
 	git push
 }
