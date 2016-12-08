@@ -21,7 +21,7 @@ Save to test broken save/load code
   - Relevant issues/PRs: [#813](https://github.com/TeamPorcupine/ProjectPorcupine/issues/813)
   - Description: There was a report of an exception thrown on saving. I made this save to show that saving works, but loading doesn't. Using the save others were able to find errors in the xml handling code and eventually fix the bug (see the PR).
 
-StressTest, testing handling large amount of animating furniture (or any test that needs lots of fast updating furniture
+StressTest, testing handling large amount of animating furniture (or any test that needs lots of fast updating furniture)
 -------------------------------------
   - Author: [@koosemose](https://github.com/koosemose)
   - Save file: https://gist.github.com/koosemose/0fc1cd920af39b3b9fb8a7a6ee666d35
