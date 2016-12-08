@@ -14,7 +14,7 @@
 * [VS 2016 Team Explorer](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Keeping-your-Fork-clean-with-VS2015-Team-Explorer)
 
 ### Tools
-* [UnityDebugger](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/UberLogger)
+* [UnityDebugger](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/UnityDebugger)
 * [StyleCop](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/StyleCop)
 
 ### Other
