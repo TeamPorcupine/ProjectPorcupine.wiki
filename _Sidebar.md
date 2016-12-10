@@ -1,5 +1,5 @@
 ## The Game:
-* [Features](Features)
+* [Features](Features) and [Feature Hit List](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Feature-Hit-List)
 * [Roadmap](Roadmap)
     * [Milestone 0.2](Milestone-0.2)
     * [Milestone 0.1](Milestone-0.1) (now closed)
