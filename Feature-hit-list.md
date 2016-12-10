@@ -1,4 +1,4 @@
-For features we can't **YET** implement :D.  This is either due to systems that require on other systems to be built, or Unity (*glares*) lacking certain features.  If they ever become possible an issue then feel free to create the issue :D.
+For features we can't **YET** implement :D.  This is either due to systems that require on other systems to be built, or Unity (*glares*) lacking certain features.  If they ever become possible then feel free to create the issue :D.
 
 Please them in format:
 Short name: Explanation of what it does.  Explanation of why we can't implement it.
