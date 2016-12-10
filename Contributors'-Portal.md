@@ -5,6 +5,7 @@
 * [Localization](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Localization)
 * [Art](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Art)
 * [Contributing Guidelines](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributing-Guidelines)
+* [Feature Hit List](https://github.com/TeamPorcupine/ProjectPorcupine/wiki)
 
 ## Guides and Helpful Pages
 ### Git
