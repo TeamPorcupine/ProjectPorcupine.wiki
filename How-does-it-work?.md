@@ -1,3 +1,5 @@
+**Note** this is going to take a moderately long time to complete, so I'll probably remove 90% then slowly add more since the majority of it is outdated.
+
 See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
 
 ## Furniture
