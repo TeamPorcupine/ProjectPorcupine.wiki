@@ -1,13 +1,21 @@
 # Coding  
 ## Naming
-## Lua
+Follow the [C# Conventions](https://msdn.microsoft.com/en-us/library/ff926074.aspx) for all submitted C# code.  Basically its Upper Camel Case for functions, interfaces (which also start with an I), properties and structs/classes, with Lower Camel Case for variables and everything else (basically).  You should install [StyleCop](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/StyleCop) since it'll automatically tell you exactly where and why certain bits of code fail to meet these standards.  You can find more information [here](https://github.com/TeamPorcupine/ProjectPorcupine/blob/master/CONTRIBUTING.md#style-guidelines)
+
+For LUA code follow the [LUA Conventions](http://lua-users.org/wiki/LuaStyleGuide), we use very similar conventions to C# just to keep it easy.  Nothing will automatically scan and indicate errors, but we are much less strict on formatting of LUA since it is modded and is very subject to change.
+
+If you submit a PR please put [WIP] in the title if it isn't 'finished', put [Feedback] if you want feedback, if it is a small change put [Small], if it is purely art/music put [Art] or [Music] respectively (if it is art + code then don't put [Art] and same for music, that tag is ONLY if it is purely just more art and music).
+
+Every bit of code submitted for a PR has to be properly documented before it will be accepted, this includes summaries for every public exposed class, function, property, variable... along with parameters for functions and return summaries if a function returns something.  Pressing the '/' key three times on visual studio or mono develop will automatically include a summary tag (for you to fill out) and parameters/return summaries (if it is a function that has those things and again for you to fill out).  Please just do this, otherwise it is very difficult to understand your thinking later on :D.
+
+## Logging in LUA
 To log from lua use 
 `ModUtils.ULog`, `ModUtils.ULogWarning`, `ModUtils.ULogError` (uses a default channel) or 
 `ModUtils.ULogChannel`, `ModUtils.ULogWarningChannel`, `ModUtils.ULogErrorChannel` lets you specify a channel.
 
-## C Sharp
-Use UberLogger instead of Unity's standard by using the following commands 
-`Debug.ULogChannel`, `Debug.ULogWarningChannel`, `Debug.ULogErrorChannel` instead of `Debug.Log`.
+## Logging in C#
+Use UnityDebugger.Debugger instead of Unity's standard by using the following commands 
+`UnityDebugger.Debugger.Log`, `UnityDebugger.Debugger.LogWarning`, `UnityDebugger.Debugger.LogError` instead of `Debug.Log`, `Debug.LogWarning`, and `Debug.LogError` respectively.  Note there is also a format variant.  More info [here](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/UnityDebugger)
 
 # Music
 We cannot accept any uncompressed audio files. Please make sure any audio files is .OGG  
