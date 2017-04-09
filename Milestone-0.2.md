@@ -1,4 +1,4 @@
-The task list and timeline for version 0.2 is still being finalized.
+Milestone 0.2 has been reached.
 Please see the [planning issue](https://github.com/TeamPorcupine/ProjectPorcupine/issues/1465) for details.
 
 The [Kanban board for v0.2 is available here](https://github.com/TeamPorcupine/ProjectPorcupine/projects/1).
