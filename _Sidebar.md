@@ -1,8 +1,8 @@
 ## The Game:
 * [Features](Features)
 * [Roadmap](Roadmap)
-    * [Milestone 0.2](Milestone-0.2)
-    * [Milestone 0.1](Milestone-0.1) (now closed)
+    * [Milestone 0.2](Milestone-0.2) (reached)
+    * [Milestone 0.1](Milestone-0.1) (reached)
 * [Gameplay](Gameplay)  
 * [Frequently Asked Questions](FAQ)
 
@@ -10,4 +10,4 @@
 * [Important Links](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#important-links)
 * [Guides and Helpful Pages](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#guides-and-helpful-pages)
 * [Game Design](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#gamedesign)
-* [Design Document Summary](Design Document Summary)
+* [Design Document Summary](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/Contributors'-Portal#design-document-summary)
