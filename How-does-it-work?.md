@@ -1,20 +1,108 @@
 **Note** this is going to take a moderately long time to complete, so I'll probably remove 90% then slowly add more since the majority of it is outdated.
 
-See https://github.com/TeamPorcupine/ProjectPorcupine/issues/601.
+This will detail the 'thinking' for each system and how it operates with reference to either wikipedia or similar articles (for simplicity).  This won't cover the modding 'hooks' or how to mod, that'll be in a seperate [section](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-do-I-mod-Project-Porcupine%3F).  Once offline documentation comes online (most likely through sandcastle), that'll also act as a way to find specific details of functions/variables/properties.
 
-## Furniture
+## Major Systems
+### Furniture
 
-### Furniture animation
+#### Furniture animation
 Furniture animation states are added in Data/Furniture.xml. The first animation is used as placeholder image, when placing furniture, as well as default animation when placed.
 
 Switching states from Lua, can be done using furniture.SetAnimationState("idle"). 
 If the state is already "idle", the animation isn't interrupted, so this can be called frequently. 
 
-## Power system
+***
+### Utility System
 
-## Needs system
+#### Power
 
-## Temperature
+#### Fluid
+
+***
+### People Systems
+
+#### Needs
+
+#### Health
+
+#### Gear
+
+***
+### Atmosphere
+
+#### Gases
+
+#### Temperature
+
+#### Pressure
+
+***
+## World Generation
+
+### World Generation
+
+### Asteroid Generation
+***
+## Trade
+
+### Trade Ships
+
+### Trading
+
+### Currency
+***
+## Pathfinding
+
+### Room Based
+
+### Heuristic Methods
+
+### 'Find Search'
+***
+## Localization
+
+### Text Localizer
+
+### Localizer Repo
+
+### Structure of document
+***
+## Events
+
+### Scheduler
+***
+## Jobs
+
+### Job Finding
+
+### Job Priorities
+***
+## Questing
+***
+## Time System
+
+### Scheduling
+
+### World Time
+***
+***
+## Utility Tools
+
+### Context Menu
+
+### Performance HUD
+
+### Settings Menu
+
+### Developer Console
+
+### Developer Mode
+
+
+
+***
+**NOTE** from this point onwards these are mostly mod level stuff and will be moved over and most of them have changed a lot and aren't 'relevant' any more.
+
 
 ### Mod level
 
